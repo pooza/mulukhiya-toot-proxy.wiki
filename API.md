@@ -1,6 +1,6 @@
 ## POST /api/v1/statuses
 
-POSTされた内容（トゥート）に対してハンドラを順次実行する。  
+POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行する。  
 その結果によって改変されたトゥートをMastodon本体にPOST、Mastodon本体からの
 レスポンスをユーザーに返す。
 
@@ -32,4 +32,4 @@ Server: thin
 {"request":{"path":"/about","params":{}},"response":{"message":"mulukhiya-toot-proxy 1.0.0"}}
 ```
 
-200が返されることを監視に使用することを想定。
+200が返されることを、監視に利用することを想定。
