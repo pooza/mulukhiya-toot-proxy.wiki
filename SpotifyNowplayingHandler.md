@@ -1,5 +1,5 @@
 - 本文中に `#nowplaying アーティスト名 曲名\n` パターンを含んだトゥートに対して、
-  Spotifyのリンクを挿入。
+  Spotifyの再生リンクを挿入。
 - アンダースコア名 spotify_nowplaying
 - ハッシュタグの大文字小文字を区別しない為、実際には `#NowPlaying` でも可。
 - 複数の `#nowplaying` がある場合は、その先頭のもののみ処理する。
