@@ -11,4 +11,4 @@
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
 - [[/amazon/access_key|設定ファイル#amazonaccess_key]]
-- [[/amazon/secret_key|設定ファイル#secret_key]]
+- [[/amazon/secret_key|設定ファイル#amazonsecret_key]]
