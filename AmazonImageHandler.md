@@ -6,6 +6,6 @@
 - amazonが5回エラー返してきたら、ユーザーには503を返す。
 
 ## 関連する設定項目
-/amazon/associate_tag
-/amazon/access_key
-/amazon/secret_key
+- /amazon/associate_tag
+- /amazon/access_key
+- /amazon/secret_key
