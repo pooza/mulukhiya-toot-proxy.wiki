@@ -9,7 +9,7 @@
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
-- /amazon/affiliate
+- [[/amazon/affiliate|設定ファイル#amazonaffiliate]]
 
 ## 対象とするパターン
 URLに以下のパターンが含まれる場合は、不要な部分を削除。
