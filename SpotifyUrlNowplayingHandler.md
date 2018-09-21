@@ -17,6 +17,6 @@
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
 - [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
 - [[/spotify/language|設定ファイル#spotifylanguage]]
-- /amazon/associate_tag
-- /amazon/access_key
-- /amazon/secret_key
+- [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
+- [[/amazon/access_key|設定ファイル#amazonaccess_key]]
+- [[/amazon/secret_key|設定ファイル#amazonsecret_key]]
