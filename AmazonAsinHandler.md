@@ -2,7 +2,7 @@
 - アンダースコア名 amazon_asin
 - amazonの商品URLは、ブラウザには通常非常に長いものが表示されるが、
   ASINだけを残して不要な部分全てを削除する。
-- `/amazon/affiliate` と `/amazon/associate_tag` が設定されていたら、末尾に加える。
+- `/amazon/affiliate` が `true` なら、 `/amazon/associate_tag` で設定されたタグを末尾に加える。
 - 処理の対象は、ドメイン名をドットで区切って、いずれかの要素が `amazon` 文字列
   であるURL。  
   雑な判定だが、セキュリティ上の懸念があるわけでもないので、当面は変更の予定なし。
