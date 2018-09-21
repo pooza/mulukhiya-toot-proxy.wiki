@@ -6,5 +6,5 @@
 - アーティスト名は省略できるが、検索の精度が落ちる。可能な限り省略しないことを推奨。
 
 ## 関連する設定項目
-- /spotify/client_id
-- /spotify/client_secret
+- [[/spotify/client_id|設定ファイル#spotifyclient_id]]
+- [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
