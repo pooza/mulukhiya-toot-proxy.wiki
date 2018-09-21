@@ -1,5 +1,4 @@
 - `#nowplaying Spotifyの楽曲URL\n` パターンを含んだトゥートに対して、Spotifyの楽曲情報等を追記。
-- アンダースコア名 spotify_url_nowplaying
 - Spotifyでの曲名、アーティスト名を追記。
 - amazonの商品URLがもしあれば追記。
 - そのトラックが存在しない場合等は、503を返す。
@@ -8,6 +7,9 @@
 - 設定ファイルにて[[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]が `true` に設定されている場合は、
   アーティスト名をハッシュタグにする。この場合、Mastodon本体から返されるtags配列も
   破棄するので、リスクも含め利用を検討すること。
+
+## アンダースコア名
+spotify_url_nowplaying
 
 ## 他のハンドラとの関係
 - [[AmazonAsinHandler]] より前の実行を推奨。
