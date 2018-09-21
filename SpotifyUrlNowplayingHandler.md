@@ -1,4 +1,4 @@
-- `#nowplaying Spotifyの楽曲URL\n` パターンを含んだトゥートに対して、Spotifyの楽曲情報等を挿入。
+- `#nowplaying Spotifyの楽曲URL\n` パターンを含んだトゥートに対して、Spotifyの楽曲情報等を追記。
 - アンダースコア名 spotify_url_nowplaying
 - Spotifyでの曲名、アーティスト名を追記。
 - amazonの商品URLがもしあれば追記。
