@@ -8,7 +8,7 @@
   雑な判定だが、セキュリティ上の懸念があるわけでもないので、当面は変更の予定なし。
 
 ## 関連する設定項目
-- /amazon/associate_tag
+- [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
 - /amazon/affiliate
 
 ## 対象とするパターン
