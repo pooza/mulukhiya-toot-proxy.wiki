@@ -15,7 +15,7 @@ amazon_asin
 - [[/amazon/affiliate|設定ファイル#amazonaffiliate]]
 
 ## 対象とするパターン
-URLに以下のパターンが含まれる場合は、不要な部分を削除。
+amazonURLのうち、以下のパターンが含まれるものを対象とする。
 - /dp/__ASIN__
 - /gp/product/__ASIN__
 - /exec/obidos/ASIN/__ASIN__
