@@ -11,8 +11,8 @@ amazonで、例えば[HUGっと！プリキュア](http://www.toei-anim.co.jp/tv
 
 ### ■amazonの商品URLが短くなる。
 
-商品URLに必要なのは、本来 `/dp/B07DFD6GY2` だけで、ほかの大半の部分は不要なのです。  
-`B07DFD6GY2` をamazonではASINと呼んでいますが、ASINだけのURLのほうがわかりやすいですよね。
+上の例でいえば、商品URLに必要なのは本来 `/dp/B07DFD6GY2` だけで、ほかの大半の部分は不要なのです。  
+`B07DFD6GY2` をamazonではASINと呼んでいますが、ASINだけのURLのほうが断然わかりやすいですよね。
 
 なお、amazonのページでも、商品ではないページには手を加えません。
 
