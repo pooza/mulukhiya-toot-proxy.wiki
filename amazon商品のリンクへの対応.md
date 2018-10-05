@@ -2,7 +2,8 @@ amazonで、例えば[HUGっと！プリキュア](http://www.toei-anim.co.jp/tv
 
 `https://www.amazon.co.jp/HUG%E3%81%A3%E3%81%A8-%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2-%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%AA%E3%82%8A%E3%81%8D%E3%82%8ADX-%EF%BC%BB1-%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%82%BD%E3%83%BC%E3%83%89-%E3%82%A8%E3%83%BC%E3%83%AB%E3%82%BF%E3%82%AF%E3%83%88%EF%BC%BD/dp/B07DFD6GY2/ref=sr_1_1_sspa?ie=UTF8&qid=1538704215&sr=8-1-spons&keywords=%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%82%BD%E3%83%BC%E3%83%89&psc=1`
 
-このURLをそのまま貼ってトゥートすると、モロヘイヤが動作しているインスタンスではこうなります。
+このURLをそのまま貼ってトゥートすると、モロヘイヤが動作しているインスタンスではこうなります。  
+いろいろな変化があることにお気づきでしょうか。
 
 ![_2018-10-05_10-53-03](https://user-images.githubusercontent.com/995262/46512138-5366f380-c88d-11e8-9299-2e2021a14ce9.png)
 
