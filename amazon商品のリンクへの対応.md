@@ -6,7 +6,7 @@ amazonで、例えば[HUGっと！プリキュア](http://www.toei-anim.co.jp/tv
 
 ![_2018-10-05_10-53-03](https://user-images.githubusercontent.com/995262/46512138-5366f380-c88d-11e8-9299-2e2021a14ce9.png)
 
-モロヘイヤが導入されることにより、以下の機能が追加されます。
+インスタンスにモロヘイヤが導入されることにより、以下の機能が追加されます。
 
 ### ■amazonの商品URLが短くなる。
 
