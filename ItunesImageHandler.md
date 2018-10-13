@@ -9,5 +9,5 @@ itunes_image
 - [[AmazonImageHandler]][[SpotifyImageHandler]]よりあとの実行を推奨。iTunes Storeの画像は小さく、優先順位を低くしたほうがよい。
 
 ## 関連する設定項目
-- [[/spotify/client_id|設定ファイル#spotifyclient_id]]
-- [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
+- [[/itunes/country|設定ファイル#itunescountry]]
+- [[/itunes/lang|設定ファイル#ituneslang]]
