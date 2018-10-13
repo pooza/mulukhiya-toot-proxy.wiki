@@ -5,7 +5,7 @@
 spotify_image
 
 ## 他のハンドラとの関係
-- SpotifyNowplayingHandlerがSpotifyの再生URLを追加するので、それ以降の実行を推奨。
+- [[SpotifyNowplayingHandler]]がSpotifyの再生URLを追加するので、それ以降の実行を推奨。
 
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
