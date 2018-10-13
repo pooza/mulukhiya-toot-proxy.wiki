@@ -20,6 +20,7 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
   - [[CanonicalHandler]]
   - [[ItunesNowplayingHandler]]
   - [[ShortenedUrlHandler]]
+  - [[SpotifyImageHandler]]
   - [[SpotifyNowplayingHandler]]
   - [[SpotifyUrlNowplayingHandler]]
   - [[UrlNormalizeHandler]]
