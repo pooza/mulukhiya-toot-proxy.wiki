@@ -10,4 +10,3 @@ spotify_image
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
 - [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
-- [[/spotify/language|設定ファイル#spotifylanguage]]
