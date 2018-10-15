@@ -23,3 +23,5 @@ spotify_url_nowplaying
 - [[/amazon/access_key|設定ファイル#amazonaccess_key]]
 - [[/amazon/secret_key|設定ファイル#amazonsecret_key]]
 - [[/amazon/country|設定ファイル#amazoncountry]]
+- [[/itunes/country|設定ファイル#itunescountry]]
+- [[/itunes/lang|設定ファイル#ituneslang]]
