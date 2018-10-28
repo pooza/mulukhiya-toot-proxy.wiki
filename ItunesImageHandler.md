@@ -5,6 +5,9 @@
 ## アンダースコア名
 itunes_image
 
+## スーパークラス
+[[ImageHandler]]
+
 ## 他のハンドラとの関係
 - [[ItunesNowplayingHandler]]よりあとの実行を推奨。このハンドラがリンクを追加した結果に対して処理したほうがよい。
 - [[AmazonImageHandler]]や[[SpotifyImageHandler]]よりあとの実行を推奨。iTunes Storeの画像は小さく、優先順位を低くしたほうがよい。
