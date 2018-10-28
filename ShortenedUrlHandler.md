@@ -7,7 +7,7 @@
 [[UrlHandler]]
 
 ## アンダースコア名
-shortened_url
+`shortened_url`
 
 ## 他のハンドラとの関係
 - なるべく早い実行を推奨。
