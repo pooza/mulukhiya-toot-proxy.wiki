@@ -7,7 +7,7 @@
 [[UrlHandler]]
 
 ## アンダースコア名
-url_normalize
+`url_normalize`
 
 ## 他のハンドラとの関係
 - [[ShortenedUrlHandler]] の実行後、なるべく早い実行を推奨。
