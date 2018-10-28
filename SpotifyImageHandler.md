@@ -4,7 +4,7 @@
 [[ImageHandler]]
 
 ## アンダースコア名
-spotify_image
+`spotify_image`
 
 ## 他のハンドラとの関係
 - [[SpotifyNowplayingHandler]]がSpotifyの再生URLを追加するので、それ以降の実行を推奨。
