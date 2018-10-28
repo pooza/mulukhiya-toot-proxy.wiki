@@ -3,9 +3,6 @@
 - amazonの商品URLがもしあれば追記。
 - Spotifyの再生URLがもしあれば追記。
 - そのトラックが存在しない場合等は、502を返す。
-- 設定ファイルにて[[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]が `true` に設定されている場合は、
-  アーティスト名をハッシュタグにする。この場合、Mastodon本体から返されるtags配列も
-  破棄するので、リスクも含め利用を検討すること。
 
 ## スーパークラス
 [[NowplayingHandler]]
