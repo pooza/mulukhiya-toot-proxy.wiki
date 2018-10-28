@@ -8,7 +8,7 @@
 [[NowplayingHandler]]
 
 ## アンダースコア名
-itunes_url_nowplaying
+`itunes_url_nowplaying`
 
 ## 他のハンドラとの関係
 - [[AmazonAsinHandler]] より前の実行を推奨。
