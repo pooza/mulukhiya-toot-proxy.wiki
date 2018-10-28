@@ -3,6 +3,9 @@
   例えば、Twitterにbit.lyの短縮URLを貼ってツイートした場合、t.co→bit.ly→本来のURLという
   リダイレクトが発生するが、この場合にも元のURLに戻すことが出来る。
 
+## スーパークラス
+[[UrlHandler]]
+
 ## アンダースコア名
 shortened_url
 
