@@ -19,4 +19,5 @@ shortened_url
 - youtu.be
 - git.io
 - spoti.fi
+- apple.co
 
