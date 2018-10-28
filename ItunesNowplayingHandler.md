@@ -5,7 +5,7 @@
 [[NowplayingHandler]]
 
 ## アンダースコア名
-itunes_nowplaying
+`itunes_nowplaying`
 
 ## 関連する設定項目
 - [[/itunes/country|設定ファイル#itunescountry]]
