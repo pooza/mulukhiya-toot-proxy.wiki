@@ -1,4 +1,4 @@
-- リンク先ページに以下のような記述があった場合、本文中のリンクをhref属性が指すURLに置き換える。  
+- リンク先ページに以下のような記述があった場合、本文中のリンクをhrefが指すURLに置き換える。  
 
 ```
 <link rel="canonical" href="https://example.com/hoge">
