@@ -2,7 +2,7 @@
 - Spotifyでの曲名、アーティスト名を追記。
 - amazonの商品URLがもしあれば追記。
 - Apple Musicの再生URLがもしあれば追記。
-- そのトラックが存在しない場合等は、503を返す。
+- そのトラックが存在しない場合等は、502を返す。
 - 設定ファイルにて[[/spotify/language|設定ファイル#spotifylanguage]]が `ja` 等に設定されている場合は、
   アーティスト名や曲名を日本語にする。
 - 設定ファイルにて[[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]が `true` に設定されている場合は、
