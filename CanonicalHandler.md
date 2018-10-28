@@ -9,4 +9,4 @@
 [[UrlHandler]]
 
 ## アンダースコア名
-canonical
+`canonical`
