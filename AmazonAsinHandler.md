@@ -11,7 +11,7 @@
 [[UrlHandler]]
 
 ## アンダースコア名
-amazon_asin
+`amazon_asin`
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
