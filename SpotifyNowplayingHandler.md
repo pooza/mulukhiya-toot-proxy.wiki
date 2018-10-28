@@ -6,7 +6,7 @@
 [[NowplayingHandler]]
 
 ## アンダースコア名
-spotify_nowplaying
+`spotify_nowplaying`
 
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
