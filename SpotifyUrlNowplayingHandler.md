@@ -3,8 +3,6 @@
 - amazonの商品URLがもしあれば追記。
 - Apple Musicの再生URLがもしあれば追記。
 - そのトラックが存在しない場合等は、502を返す。
-- 設定ファイルにて[[/spotify/language|設定ファイル#spotifylanguage]]が `ja` 等に設定されている場合は、
-  アーティスト名や曲名を日本語にする。
 
 ## スーパークラス
 [[NowplayingHandler]]
