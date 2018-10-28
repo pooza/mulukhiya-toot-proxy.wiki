@@ -6,7 +6,7 @@
 [[ImageHandler]]
 
 ## アンダースコア名
-amazon_image
+`amazon_image`
 
 ## 他のハンドラとの関係
 - amazonと関連した一連のハンドラの中で、最後の実行を推奨。
