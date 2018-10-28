@@ -9,6 +9,9 @@
   アーティスト名をハッシュタグにする。この場合、Mastodon本体から返されるtags配列も
   破棄するので、リスクも含め利用を検討すること。
 
+## スーパークラス
+[[NowplayingHandler]]
+
 ## アンダースコア名
 spotify_url_nowplaying
 
