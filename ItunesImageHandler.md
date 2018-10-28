@@ -1,11 +1,11 @@
 - 本文中にiTunes Store内の購入URLがある場合は、トラック画像を添付。
 - iTunes Store/Apple Musicは、3種類の画像を持つが、大きなものから順に添付を試す。
 
-## アンダースコア名
-itunes_image
-
 ## スーパークラス
 [[ImageHandler]]
+
+## アンダースコア名
+`itunes_image`
 
 ## 他のハンドラとの関係
 - [[ItunesNowplayingHandler]]よりあとの実行を推奨。このハンドラがリンクを追加した結果に対して処理したほうがよい。
