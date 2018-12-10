@@ -9,7 +9,7 @@ Discordを例として進めますが、実際にはSlack互換のwebhookが利�
 
 - [Discordにアカウントを作成](#Discordにアカウントを作成)
 - [Mastodonに設定コマンドをトゥート](#Mastodonに設定コマンドをトゥート)
-- 通知の対象
+- [通知の対象](#通知の対象)
 
 ## Discordにアカウントを作成
 
