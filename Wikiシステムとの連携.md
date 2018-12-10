@@ -21,7 +21,7 @@ Twitterで言う[トゥギャッター](https://togetter.com/)のような、Mas
 
 ## Mastodonに設定コマンドをトゥート
 
-以下の様なトゥートを、Mastodonから行います。
+以下の様な[[コマンドトゥート]]を、Mastodonから行います。
 
 ```
 command: user_config
@@ -39,7 +39,7 @@ GROWIはMarkdown書式に対応しています。ここで詳細は説明しま�
 
 ## コマンドトゥート
 
-または、Mastodonから以下の様にトゥートしてください。
+または、Mastodonから以下の様な[[コマンドトゥート]]を実行してください。
 
 ```
 command: growi_clipping
@@ -54,4 +54,4 @@ GROWIへの貼り付けができるURLは、今のところ以下の形式に対
 - Twitterのツイート  
   例) https://twitter.com/pooza/status/1069433490884755459
 
-コマンドトゥートの手入力は煩わしいので、これを自動化するChrome機能拡張の提供も予定しています。
+[[コマンドトゥート]]の手入力は煩わしいので、これを自動化するChrome機能拡張の提供も予定しています。
