@@ -26,7 +26,7 @@ Twitterで言う[トゥギャッター](https://togetter.com/)のような、Mas
 ```
 command: user_config
 growi:
-  url: https://growi.b-shock.org/login
+  url: https://growi.b-shock.org/
   token: (「現在のAPI Token」の値)
 ```
 こうしたトゥートを行うことで、接続先のGROWIとアクセストークンがMastodonインスタンスに保存されます。  
