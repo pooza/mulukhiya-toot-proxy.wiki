@@ -34,7 +34,8 @@ command: user_config
 slack:
   webhook: (webhookの末尾に/slackを加えた文字列)
 ```
-こうしたトゥートを行うことで、webhookのURLをMastodonインスタンスに保存することができます。
+こうしたトゥートを行うことで、webhookのURLをMastodonインスタンスに保存することができます。  
+末尾の行、行頭のスペースは __半角スペース2文字__ であることに注意してください。
 
 ## 通知の対象
 
