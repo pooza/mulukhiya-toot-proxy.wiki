@@ -50,9 +50,9 @@ url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 URLで指定したページを、そのままGROWIに貼り付けられます。  
 GROWIへの貼り付けができるURLは、今のところ以下の形式に対応。
 
-- Mastodonのトゥート
+- Mastodonのトゥート  
   例) https://mstdn.b-shock.org/web/statuses/101174949514000317
-- Twitterのツイート
+- Twitterのツイート  
   例) https://twitter.com/pooza/status/1069433490884755459
 
 コマンドトゥートの手入力は煩わしいので、これを自動化するChrome機能拡張の提供も予定しています。
