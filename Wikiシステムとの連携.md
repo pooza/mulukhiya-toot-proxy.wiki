@@ -40,7 +40,7 @@ growi:
 
 ## コマンドトゥート
 
-または、Mastodonから以下の様なにトゥートしてください。
+または、Mastodonから以下の様にトゥートしてください。
 
 ```
 command: growi_clipping
