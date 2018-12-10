@@ -29,7 +29,7 @@ webhookの例:
 
 ## Mastodonに設定コマンドをトゥート
 
-Mastodonから、以下の様なトゥートを行います。
+Mastodonから、以下の様な[[コマンドトゥート]]を実行します。
 ```
 command: user_config
 slack:
