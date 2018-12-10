@@ -3,7 +3,7 @@ iOSには、プッシュ通知に対応したSubwayTooterのようなクライ�
 [Discord](https://discordapp.com/)と連携することで、自分宛てトゥートの通知をDiscordを通じて受け取ることができる様になり、
 以前に近い使い勝手に戻ります。
 
-Discordを例として進めますが、実際にはSlack互換のwebhookが利用できる全てのサービスが対象となります。
+Discordを例として進めますが、実際には「Slack互換のwebhook」が利用できる全てのサービスが対象となります。
 
 ## 利用までの流れ
 
