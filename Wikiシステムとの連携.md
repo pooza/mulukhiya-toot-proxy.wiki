@@ -1,5 +1,5 @@
  [GROWI](https://growi.org/)と連携し、トゥートやツイートを残せるようになります。  
-Twitterで言う[トゥギャッター](https://togetter.com/)のような、Mastodonからまとめ記事を作る試みの一環として。
+Twitterでいう[トゥギャッター](https://togetter.com/)のような、Mastodonからまとめ記事を作る試みの一環として。
 
 ## 利用までの流れ
 
