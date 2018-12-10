@@ -11,7 +11,7 @@ Twitterでいう[トゥギャッター](https://togetter.com/)のような、Mas
 
 ## GROWIにアカウントを作成
 
-現在稼働中のGROWI、例えば手前味噌ですが[美食丼GROWI](https://growi.b-shock.org/)等でアカウントを取ってください。  
+現在稼働中のGROWI、例えば手前味噌ですが[美食丼GROWI](https://growi.b-shock.org/)でアカウントを取ってください。  
 （以下、この美食丼GROWIを利用するものとして進めます）
 
 [ログイン画面](https://growi.b-shock.org/login)に「新規登録はこちら」のリンクがあるのでこれをクリック。画面上の項目を埋めてください。  
