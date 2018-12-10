@@ -47,8 +47,8 @@ command: growi_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 ```
 
-URLで指定したページをそのままGROWIに貼り付けられます。
-クリップできるURLは、今のところ以下の形式に対応。
+URLで指定したページをそのままGROWIに貼り付けられます。  
+GROWIへの貼り付けができるURLは、今のところ以下の形式に対応。
 
 - Mastodonのトゥート
   例) https://mstdn.b-shock.org/web/statuses/101174949514000317
