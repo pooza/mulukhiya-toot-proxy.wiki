@@ -21,7 +21,7 @@ Twitterで言う[トゥギャッター](https://togetter.com/)のような、Mas
 
 ## Mastodonに設定コマンドをトゥート
 
-以下の様な[[コマンドトゥート]]を、Mastodonから行います。
+以下の様な[[コマンドトゥート]]を、Mastodonから実行します。
 
 ```
 command: user_config
