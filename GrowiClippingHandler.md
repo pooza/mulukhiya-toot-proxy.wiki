@@ -13,3 +13,6 @@ growi:
 
 ## アンダースコア名
 `growi_clipping`
+
+## 他のハンドラとの関係
+- [[UserConfigCommandHandler]]
