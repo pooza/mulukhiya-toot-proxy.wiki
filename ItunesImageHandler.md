@@ -1,5 +1,4 @@
 - 本文中にiTunes Store内の購入URLがある場合は、トラック画像を添付。
-- iTunes Store/Apple Musicは、3種類の画像を持つが、大きなものから順に添付を試す。
 
 ## スーパークラス
 [[ImageHandler]]
