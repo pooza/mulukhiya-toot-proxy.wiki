@@ -1,4 +1,12 @@
 - [[コマンドトゥート]]に記述されたトゥートやツイートを、[[GROWI]]に保存する。
+- 事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+
+```
+command: user_config
+growi:
+  url: https://growi.example.com/
+  token: aaaaaaa
+```
 
 ## スーパークラス
 [[CommandHandler]]
@@ -6,7 +14,7 @@
 ## アンダースコア名
 `growi_clipping_command`
 
-## コマンドトゥートの例
+## クリップ時のコマンドトゥートの例
 ```
 command: growi_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
