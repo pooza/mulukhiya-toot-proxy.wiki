@@ -14,6 +14,9 @@ growi:
 ## アンダースコア名
 `growi_clipping_command`
 
+## 他のハンドラとの関係
+- [[UserConfigCommandHandler]]
+
 ## クリップ時のコマンドトゥートの例
 ```
 command: growi_clipping
