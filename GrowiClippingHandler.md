@@ -7,7 +7,8 @@
 `growi_clipping`
 
 ## 他のハンドラとの関係
-- [[UserConfigCommandHandler]]で、事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+- 実際にトゥートされるのと極力同じ文面をクリップしたい。なるべく後ろのほうで実行。
+- [[UserConfigCommandHandler]]を有効にし、事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
 growi:
