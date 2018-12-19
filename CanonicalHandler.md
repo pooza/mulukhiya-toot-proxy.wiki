@@ -6,7 +6,7 @@
 - 但し、hrefに書かれたURLが完全なものではない場合（`href="/login"` 等）は無視する。
 
 ## スーパークラス
-[[UrlHandler]]
+[[URLHandler]]
 
 ## アンダースコア名
 `canonical`
