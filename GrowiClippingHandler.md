@@ -15,4 +15,4 @@ growi:
 `growi_clipping`
 
 ## 他のハンドラとの関係
-- [[UserConfigCommandHandler]]
+- [[UserConfigCommandHandler]]で、事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
