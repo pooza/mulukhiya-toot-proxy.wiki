@@ -4,7 +4,7 @@
 [[CommandHandler]]
 
 ## アンダースコア名
-`growi_clipping_config_command`
+`growi_clipping_command`
 
 ## コマンドトゥートの例
 ```
