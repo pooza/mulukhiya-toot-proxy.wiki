@@ -9,7 +9,6 @@
 
 ## 他のハンドラとの関係
 - [[ItunesNowplayingHandler]]よりあとの実行を推奨。このハンドラがリンクを追加した結果に対して処理したほうがよい。
-- [[AmazonImageHandler]]や[[SpotifyImageHandler]]よりあとの実行を推奨。iTunes Storeの画像は小さく、優先順位を低くしたほうがよい。
 
 ## 関連する設定項目
 - [[/itunes/country|設定ファイル#itunescountry]]
