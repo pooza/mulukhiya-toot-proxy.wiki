@@ -11,7 +11,7 @@
 `spotify_url_nowplaying`
 
 ## 他のハンドラとの関係
-- [[AmazonAsinHandler]] より前の実行を推奨。
+- [[AmazonASINHandler]] より前の実行を推奨。
 
 ## 関連する設定項目
 - [[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]
