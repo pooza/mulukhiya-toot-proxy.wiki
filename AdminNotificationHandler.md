@@ -15,5 +15,8 @@ slack:
 ## アンダースコア名
 `admin_notification`
 
+## 他のハンドラとの関係
+- [[UserConfigCommandHandler]]
+
 ## 関連する設定項目
 - [[/postgres/dsn|設定ファイル#postgresdsn]]
