@@ -15,6 +15,7 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
 - [[動作環境]]
 - [[設置の手順]]
 - [[設定ファイル]]
+- [[Redis]]
 - [[ハンドラ]]
   - [[AmazonAsinHandler]]
   - [[AmazonImageHandler]]
