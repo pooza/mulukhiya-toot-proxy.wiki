@@ -1,4 +1,12 @@
 - 本文中に `#growi` を含んだトゥートを[[GROWI]]に保存する。
+- 事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+
+```
+command: user_config
+growi:
+  url: https://growi.example.com/
+  token: aaaaaaa
+```
 
 ## スーパークラス
 [[Handler]]
