@@ -1,6 +1,13 @@
 - `#notify` が含まれるトゥートを、インスタンス内の有効な全アカウントに通知。
 - 管理者とモデレータだけが実行できる。
 - ブロックやミュートを行っているアカウントには通知しない。
+- 受信を希望する物は、事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+
+```
+command: user_config
+slack:
+  webhook: https://discordapp.com/api/webhooks/xxxxx/slack
+```
 
 ## スーパークラス
 [[SidekiqHandler]]
