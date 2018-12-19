@@ -4,7 +4,7 @@
   リダイレクトが発生するが、この場合にも元のURLに戻すことが出来る。
 
 ## スーパークラス
-[[UrlHandler]]
+[[URLHandler]]
 
 ## アンダースコア名
 `shortened_url`
