@@ -18,8 +18,9 @@ growi:
 ```
 
 ## クリップできるURL
-- トゥートURL https://mstdn.b-shock.org/web/statuses/0000 形式
-- ツイートURL https://twitter.com/pooza/status/0000 形式
+- トゥートURL `https://mstdn.example.com/web/statuses/0000` 形式
+- トゥートURL `https://mstdn.example.com/@account/0000` 形式
+- ツイートURL `https://twitter.com/pooza/status/0000` 形式
 
 ## クリップ時のコマンドトゥートの例
 ```
