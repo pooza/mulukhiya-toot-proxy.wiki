@@ -35,4 +35,4 @@ Server: thin
 {"request":{"path":"/about","params":{}},"response":{"message":"mulukhiya-toot-proxy 1.0.0"}}
 ```
 
-監視用途を想定。200を返すことを監視するとよいと思う。
+監視用途を想定。 `200`を返すことを監視するとよいと思う。
