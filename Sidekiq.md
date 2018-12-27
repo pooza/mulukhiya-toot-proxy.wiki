@@ -5,4 +5,4 @@
 - [[GrowiClippingCommandHandler]]
 
 ## ダッシュボード
-`/mulukhiya/sidekiq` から参照。
+`GET /mulukhiya/sidekiq` から参照。
