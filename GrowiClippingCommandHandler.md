@@ -32,3 +32,6 @@ url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 command: growi_clipping
 url: https://twitter.com/pooza/status/1069433490884755459
 ```
+
+## 関連する設定項目
+- [[/twitter/*|設定ファイル#twitter]]
