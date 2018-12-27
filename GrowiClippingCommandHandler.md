@@ -38,3 +38,4 @@ url: https://twitter.com/pooza/status/1069433490884755459
 - [[/twitter/consumer_secret|設定ファイル#twitter]]
 - [[/twitter/access_token|設定ファイル#twitter]]
 - [[/twitter/access_token_secret|設定ファイル#twitter]]
+- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
