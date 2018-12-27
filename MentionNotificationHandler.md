@@ -19,3 +19,4 @@ slack:
 
 ## 関連する設定項目
 - [[/postgres/dsn|設定ファイル#postgresdsn]]
+- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
