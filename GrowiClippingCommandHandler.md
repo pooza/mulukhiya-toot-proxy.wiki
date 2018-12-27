@@ -34,4 +34,7 @@ url: https://twitter.com/pooza/status/1069433490884755459
 ```
 
 ## 関連する設定項目
-- [[/twitter/*|設定ファイル#twitter]]
+- [[/twitter/consumer_key|設定ファイル#twitter]]
+- [[/twitter/consumer_secret|設定ファイル#twitter]]
+- [[/twitter/access_token|設定ファイル#twitter]]
+- [[/twitter/access_token_secret|設定ファイル#twitter]]
