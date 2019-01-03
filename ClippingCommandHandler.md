@@ -1,0 +1,1 @@
+- [[GrowiClipper]]、[[DropboxClipper]]等、各種クリッパーにて参照先URLのクリップを行う。
