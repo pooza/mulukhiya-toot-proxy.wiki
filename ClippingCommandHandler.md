@@ -1,7 +1,7 @@
 - [[GrowiClipper]]、[[DropboxClipper]]等、各種クリッパーにて参照先URLのクリップを行う。
 
 ## スーパークラス
-[[ClippingCommandHandler]]
+[[CommandHandler]]
 
 ## クリップできるURL
 - トゥートURL `https://mstdn.example.com/web/statuses/0000` 形式
