@@ -11,5 +11,5 @@ https://gahaha.xyz/category1/dropboxdevelopergetaccesstoken.html
 ```
 command: user_config
 dropbox:
-  token: xxxxxxxx
+  token: hogefuga
 ```
