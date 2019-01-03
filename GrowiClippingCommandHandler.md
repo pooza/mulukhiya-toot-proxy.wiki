@@ -2,7 +2,7 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
-[[CommandHandler]]
+[[ClippingCommandHandler]]
 
 ## アンダースコア名
 `growi_clipping_command`
