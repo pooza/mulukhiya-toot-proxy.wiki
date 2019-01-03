@@ -25,8 +25,8 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
   - [[AmazonImageHandler]]
   - [[AmazonNowplayingHandler]]
   - [[CanonicalHandler]]
-  - [[DropboxClippingHandler]]
-  - [[DropboxClippingCommandHandler]]
+  - [[DropboxClippingHandler]] 実験的機能
+  - [[DropboxClippingCommandHandler]] 実験的機能
   - [[GrowiClippingHandler]]
   - [[GrowiClippingCommandHandler]]
   - [[ItunesImageHandler]]
