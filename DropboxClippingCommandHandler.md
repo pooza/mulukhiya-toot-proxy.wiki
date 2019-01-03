@@ -1,0 +1,40 @@
+- [[コマンドトゥート]]に記述されたトゥートやツイート等を、Dropboxに保存する。
+- [[Sidekiq]]にて非同期処理を行う。
+
+## スーパークラス
+[[ClippingCommandHandler]]
+
+## アンダースコア名
+`dropbox_clipping_command`
+
+## 他のハンドラとの関係
+- 実際にトゥートされるのと極力同じ文面をクリップしたい。なるべく後ろのほうで実行。
+- [[UserConfigCommandHandler]]を有効にし、事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+
+```
+command: user_config
+dropbox:
+  token: aaaaaaa
+```
+
+## クリップできるURL
+- トゥートURL `https://mstdn.example.com/web/statuses/0000` 形式
+- トゥートURL `https://mstdn.example.com/@account/0000` 形式
+- ツイートURL `https://twitter.com/pooza/status/0000` 形式
+
+## クリップ時のコマンドトゥートの例
+```
+command: dropbox_clipping
+url: https://mstdn.b-shock.org/web/statuses/101174949514000317
+```
+```
+command: dropbox_clipping
+url: https://twitter.com/pooza/status/1069433490884755459
+```
+
+## 関連する設定項目
+- [[/twitter/consumer_key|設定ファイル#twitter]]
+- [[/twitter/consumer_secret|設定ファイル#twitter]]
+- [[/twitter/access_token|設定ファイル#twitter]]
+- [[/twitter/access_token_secret|設定ファイル#twitter]]
+- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
