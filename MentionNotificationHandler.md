@@ -3,7 +3,7 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
-[[SidekiqHandler]]
+[[NotificationHandler]]
 
 ## アンダースコア名
 `mention_notification`
