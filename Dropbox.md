@@ -1,4 +1,4 @@
-Dropboxを利用する為には、事前に[デベロッパサイト](https://www.dropbox.com/developers)にて、
+Dropboxを利用する為には、事前に[デベロッパサイト](https://www.dropbox.com/developers/apps)にて、
 - アプリの登録
 - アプリのアクセストークンを生成
 の手順を実行する必要あり。
