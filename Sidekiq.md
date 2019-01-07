@@ -3,6 +3,7 @@
 - [[AdminNotificationHandler]]
 - [[MentionNotificationHandler]]
 - [[GrowiClippingCommandHandler]]
-
+- [[DropboxClippingHandler]]
+- [[DropboxClippingCommandHandler]]
 ## ダッシュボード
 `GET /mulukhiya/sidekiq` から参照。
