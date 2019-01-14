@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://example.com/hoge">
 ```
 - 但し、hrefに書かれたURLが完全なものではない場合（`href="/login"` 等）は無視する。
-- リンク先ページがクエリー文字列（`?var=value`）を含む場合は、処理の対象に含めない。
+- リンクがクエリー文字列（`?var=value`）を含む場合は、処理の対象に含めない。
 
 ## スーパークラス
 [[URLHandler]]
