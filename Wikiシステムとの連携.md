@@ -51,8 +51,10 @@ URLで指定したページを、そのままGROWIに貼り付けられます。
 GROWIへの貼り付けができるURLは、今のところ以下の形式に対応。
 
 - Mastodonのトゥート  
-  例) https://mstdn.b-shock.org/web/statuses/101174949514000317
+  - https://mstdn.b-shock.org/web/statuses/101174949514000317  
+  - https://mstdn.b-shock.org/@pooza/101174949514000317
 - Twitterのツイート  
-  例) https://twitter.com/pooza/status/1069433490884755459
+  - https://twitter.com/pooza/status/1069433490884755459
 
-こうした[[コマンドトゥート]]の手入力を頻繁に行うのは煩わしいので、これを自動化するChrome機能拡張の提供も予定しています。
+Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)でコマンドトゥートを作成することができます。  
+ご利用ください。
