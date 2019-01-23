@@ -47,10 +47,10 @@ command: growi_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 ```
 
-URLで指定したページを、そのままGROWIに貼り付けられます。  
+URLで指定したページを、そのままGROWI/Dropboxに貼り付けられます。  
 Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)でコマンドトゥートを作成することができます。
 
-GROWIへの貼り付けができるURLは、今のところ以下の形式に対応。
+GROWI/Dropboxへの貼り付けができるURLは、今のところ以下の形式に対応。
 
 - Mastodonのトゥート  
   - https://mstdn.b-shock.org/web/statuses/101174949514000317  
