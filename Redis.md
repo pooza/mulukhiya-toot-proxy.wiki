@@ -5,7 +5,8 @@
 保存は、[[UserConfigCommandHandler]]を通じて[[コマンドトゥート]]から行う。
 
 ## バックアップ
-MastodonではSidekiqがRedisを利用しているが、バックアップの必要は必ずしもなかった。
+MastodonではSidekiqがRedisを利用しているが、厳密な運用を目指すのでなければ、
+バックアップの必要は必ずしもなかった。
 （MastodonのRedisを初期化すると、その時点でのキューや累積件数等が全て失われる）
 
 通常はMastodonが使用しているRedisを間借りするセッティングを推奨するが、
