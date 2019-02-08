@@ -11,10 +11,28 @@ POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行
 また、設定ファイルにて[[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]が
 `true` に設定されている場合は、レスポンスからtags配列の破棄を行う。
 
-## POST /mulukhiya/webhook/ダイジェスト
+### POST /mulukhiya/webhook/フックID
 
-## GET /mulukhiya/webhook/ダイジェスト
+application/json形式でPOSTすると、対象インスタンスへのトゥートを行う。  
+JSONのフォーマットは、SlackやDiscordと互換性あり。（Slackを優先）  
 
+以下、実行例。
+実在しないフックIDには404を、JSONに適切なトゥート本文が含まれていない場合は400を返す。
+
+```
+curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/webhook/v1.0/toot/xxxx
+```
+
+フックのURLは、事前に以下のコマンドトゥートにて確認しておくこと。
+
+```
+command: webhook_url
+```
+
+### GET /mulukhiya/webhook/フックID
+
+フックと同じURLをGETすると、実在するフックには200を、実在しないフックには404を返す。  
+フックURLの妥当性の監視に使用することを想定。
 
 ## GET /about
 
