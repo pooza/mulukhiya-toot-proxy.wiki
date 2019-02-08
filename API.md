@@ -13,7 +13,7 @@ POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行
 
 ## POST /mulukhiya/webhook/フックID
 
-application/json形式でPOSTすると、対象サーバー（インスタンス）へのトゥートを行う。  
+application/json形式でPOSTすると、対象サーバー（インスタンス）へのトゥートを行う[[Webhook]]。  
 JSONのフォーマットは、SlackやDiscordと互換性あり。（Slackを優先）  
 実在しないフックIDには404を、JSONに適切なトゥート本文が含まれていない場合は400を返す。
 
