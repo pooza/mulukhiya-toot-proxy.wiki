@@ -20,6 +20,7 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
 - [[Sidekiq]]
 - [[SQL]]
 - [[Webhook]]
+- [[ハッシュタグ辞書]]
 - [[ハンドラ]]
   - [[AdminNotificationHandler]]
   - [[AmazonASINHandler]]
