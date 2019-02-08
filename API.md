@@ -17,16 +17,6 @@ application/json形式でPOSTすると、対象サーバー（インスタンス
 JSONのフォーマットは、SlackやDiscordと互換性あり。（Slackを優先）  
 実在しないフックIDには404を、JSONに適切なトゥート本文が含まれていない場合は400を返す。
 
-以下、実行例。
-```
-curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/webhook/v1.0/toot/xxxx
-```
-
-フックのURLは、事前に以下のコマンドトゥートにて確認しておくこと。
-```
-command: webhook_url
-```
-
 ## GET /mulukhiya/webhook/フックID
 
 フックと同じURLをGETすると、実在するフックには200を、実在しないフックには404を返す。  
