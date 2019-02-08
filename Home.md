@@ -40,6 +40,8 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
   - [[SpotifyURLNowplayingHandler]]
   - [[URLNormalizeHandler]]
   - [[UserConfigCommandHandler]]
+  - [[TaggingHandler]]
+  - [[WebhookURLCommandHandler]]
 - [[操作]]
 - [[API]]
 - [[制約]]
