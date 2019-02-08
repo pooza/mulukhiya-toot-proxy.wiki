@@ -1,4 +1,4 @@
-- [[Webhook]]のURLを表示する。
+- [[Webhook]]のURL（`https://mstdn.example.com/mulukhiya/webhook/xxxx`形式）を表示する。
 
 ## スーパークラス
 [[CommandHandler]]
