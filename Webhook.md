@@ -1,0 +1,50 @@
+拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。
+SlackのWebhookと互換性があり。
+
+以下、利用の手順。
+
+## アクセストークンを作成
+
+`write:statuses ` （又は `write`） 権限を持ったアクセストークンを、各ユーザーが事前に用意しておく必要あり。  
+トークンのアプリケーション名は、
+
+- `mulukhiya-toot-proxy`
+- `mulukhiya`
+- `モロヘイヤ`
+- `webhook`
+
+のいずれかである必要あり。
+
+### コマンドトゥートにて、Webhook化するアクセストークンを登録
+
+以下の様なコマンドトゥートを実行。
+
+```
+command: user_config
+webhook:
+  token: hogehoge
+  visibility: unlisted
+  tags:
+    - ハッシュタグ名1
+    - ハッシュタグ名2
+```
+
+トークン以外は省略可能。
+
+### WebhookのURLを取得
+
+アクセストークンが登録されている場合は、
+以下のコマンドトゥートで、そのユーザーが持つWebhookのURLを知ることができる。
+
+```
+command: webhook_url
+```
+`https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが返されるはず。
+
+### WebhookへPOST
+
+curlを例にすると、以下の様なPOSTで実際にトゥート出来る。
+
+```
+curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/mulukhiya/webhook/xxxx
+```
