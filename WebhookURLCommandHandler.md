@@ -9,11 +9,10 @@
 ## コマンドトゥートの例
 ```
 command: user_config
-growi:
-  url: https://growi.example.com/
-  token: aaaaaaa
-slack:
-  webhook: https://discordapp.com/api/webhooks/xxxxx/slack
+webhook:
+  token: hogehoge
+  visibility: unlisted
+  tags:
+    - ハッシュタグ名1
+    - ハッシュタグ名2
 ```
-## 関連する設定項目
-- [[/redis/dsn|設定ファイル#redisdsn]]
