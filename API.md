@@ -11,6 +11,11 @@ POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行
 また、設定ファイルにて[[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]が
 `true` に設定されている場合は、レスポンスからtags配列の破棄を行う。
 
+## POST /mulukhiya/webhook/ダイジェスト
+
+## GET /mulukhiya/webhook/ダイジェスト
+
+
 ## GET /about
 
 [[設置の手順]]ページの設置例ではこのエンドポイントにリバースプロキシを設定していない為、
