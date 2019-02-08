@@ -15,16 +15,14 @@ POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行
 
 application/json形式でPOSTすると、対象サーバー（インスタンス）へのトゥートを行う。  
 JSONのフォーマットは、SlackやDiscordと互換性あり。（Slackを優先）  
-
-以下、実行例。
 実在しないフックIDには404を、JSONに適切なトゥート本文が含まれていない場合は400を返す。
 
+以下、実行例。
 ```
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/webhook/v1.0/toot/xxxx
 ```
 
 フックのURLは、事前に以下のコマンドトゥートにて確認しておくこと。
-
 ```
 command: webhook_url
 ```
