@@ -44,7 +44,8 @@ webhook:
 ```
 command: webhook_url
 ```
-`https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが返されるはず。
+`https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが返されるはず。  
+WebhookのURLは公開せず、パスワード同様厳重に管理すること。
 
 ## WebhookへPOST
 
