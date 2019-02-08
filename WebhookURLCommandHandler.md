@@ -8,11 +8,5 @@
 
 ## コマンドトゥートの例
 ```
-command: user_config
-webhook:
-  token: hogehoge
-  visibility: unlisted
-  tags:
-    - ハッシュタグ名1
-    - ハッシュタグ名2
+command: webhook_url
 ```
