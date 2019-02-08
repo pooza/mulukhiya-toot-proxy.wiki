@@ -1,4 +1,4 @@
-- WebhookのURLを表示する。
+- [[Webhook]]のURLを表示する。
 
 ## スーパークラス
 [[CommandHandler]]
