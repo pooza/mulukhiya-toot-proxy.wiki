@@ -13,6 +13,10 @@
 ## アンダースコア名
 `amazon_asin`
 
+
+## 他のハンドラとの関係
+- [[CanonicalHandler]]の直後の実行を推奨。
+
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
 - [[/amazon/affiliate|設定ファイル#amazonaffiliate]]
