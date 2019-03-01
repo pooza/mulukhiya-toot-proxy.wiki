@@ -1,5 +1,5 @@
 拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。
-SlackのWebhookと互換性があり。
+SlackのWebhookと互換性あり。
 
 以下、利用の手順。
 
