@@ -1,6 +1,6 @@
 - `#nowplaying Spotifyの楽曲URL\n` パターンを含んだトゥートに対して、Spotifyの楽曲情報等を追記。
 - Spotifyでの曲名、アーティスト名を追記。
-- iTunes Storeにトラックの登録がもしあれば、URLを追記。
+- Apple Music / iTunes Storeにトラックの登録がもしあれば、URLを追記。
 - そのトラックが存在しない場合等は、`502`を返す。
 
 ## スーパークラス
