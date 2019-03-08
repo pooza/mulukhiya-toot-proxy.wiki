@@ -14,3 +14,5 @@
 
 ## 関連する設定項目
 - [[/tagging/default_tags|設定ファイル#taggingdefault_tags]]
+- [[/tagging/dictionaries/*/url|設定ファイル#taggingdictionariesurl]]
+- [[/tagging/dictionaries/*/fields|設定ファイル#taggingdictionariesfields]]
