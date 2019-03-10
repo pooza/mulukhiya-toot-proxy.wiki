@@ -16,7 +16,11 @@
 ## 他のハンドラとの関係
 - なるべく早い実行を推奨。
 
+## 関連する設定項目
+- [[/shortened_url/domains|設定ファイル#shortened_urldomains]]
+
 ## 対象とする短縮URLサービス
+[[/shortened_url/domains|設定ファイル#shortened_urldomains]] を設定することで、対象を変更できる。
 - t.co
 - goo.gl
 - bit.ly
