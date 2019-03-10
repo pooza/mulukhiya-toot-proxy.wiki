@@ -1,5 +1,8 @@
-- 本文中に `#nowplaying アーティスト名 曲名\n` パターンを含んだトゥートに対して、
-  iTunes Store内購入ページへのリンクを挿入。
+## 対象トゥート
+- 本文中に `#nowplaying アーティスト名 曲名\n` パターンを含んだトゥート。
+
+## 機能
+- iTunes Store内購入ページへのリンクを挿入。
 
 ## スーパークラス
 [[NowplayingHandler]]
