@@ -23,6 +23,7 @@ dropbox:
 ```
 
 ## コマンドトゥートの例
+- Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)でコマンドトゥートを作成可能。
 ```
 command: dropbox_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
