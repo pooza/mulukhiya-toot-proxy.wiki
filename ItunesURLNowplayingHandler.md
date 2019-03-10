@@ -1,4 +1,7 @@
-- `#nowplaying Apple Musicの楽曲URL\n` パターンを含んだトゥートに対して、iTunes Store / Apple Musicの楽曲情報等を追記。
+## 対象トゥート
+- `#nowplaying Apple Musicの楽曲URL\n` パターンを含んだトゥート。
+
+## 機能
 - iTunes Store / Apple Musicでの曲名、アーティスト名を追記。
 - Spotifyの再生URLがもしあれば追記。
 - そのトラックが存在しない場合等は、`502`を返す。
