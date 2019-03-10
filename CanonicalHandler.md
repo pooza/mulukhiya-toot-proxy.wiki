@@ -9,9 +9,6 @@
 
 ## 機能
 - 本文中のリンクを、hrefが指すURLに置き換える。  
-```
-<link rel="canonical" href="https://example.com/hoge">
-```
 
 ## スーパークラス
 [[URLHandler]]
