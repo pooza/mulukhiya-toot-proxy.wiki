@@ -22,7 +22,7 @@ dropbox:
   token: aaaaaaa
 ```
 
-## クリップ時のコマンドトゥートの例
+## コマンドトゥートの例
 ```
 command: dropbox_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
