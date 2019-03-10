@@ -1,3 +1,7 @@
+## 対象トゥート
+- [[コマンドトゥート]]を対象とする。
+
+## 機能
 - [[コマンドトゥート]]に記述されたトゥートやツイート等を、[[GROWI]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
@@ -18,7 +22,7 @@ growi:
   token: aaaaaaa
 ```
 
-## クリップ時のコマンドトゥートの例
+## コマンドトゥートの例
 ```
 command: growi_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
