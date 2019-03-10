@@ -1,5 +1,8 @@
-- 本文中の `#nowplaying アーティスト名 曲名\n` パターンを含んだトゥートに対して、
-  amazonのCD商品へのリンクを挿入。
+## 対象トゥート
+- `#nowplaying アーティスト名 曲名\n` パターンを含んだトゥート。
+
+## 機能
+- amazonのCD商品へのリンクを挿入。
 - [[/amazon/access_key|設定ファイル#amazonaccess_key]] [[/amazon/secret_key|設定ファイル#amazonsecret_key]]が未設定の場合は処理をスキップ。
 - アーティスト名は省略できるが、検索の精度が落ちる。可能な限り省略しないことを推奨。
 
