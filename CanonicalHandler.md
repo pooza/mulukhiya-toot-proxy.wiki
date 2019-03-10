@@ -1,10 +1,17 @@
-- リンク先ページに以下のような記述があった場合、本文中のリンクをhrefが指すURLに置き換える。  
-
+## 対象トゥート
+- URLが書かれている。
+- リンク先ページに以下のような記述があるトゥート。  
 ```
 <link rel="canonical" href="https://example.com/hoge">
 ```
 - 但し、hrefに書かれたURLが完全なものではない場合（`href="/login"` 等）は無視する。
-- リンクがクエリー文字列（`?var=value`）を含む場合は、処理の対象に含めない。
+- リンクがクエリー文字列（`?var=value`）を含む場合も、処理の対象に含めない。
+
+## 機能
+- 本文中のリンクを、hrefが指すURLに置き換える。  
+```
+<link rel="canonical" href="https://example.com/hoge">
+```
 
 ## スーパークラス
 [[URLHandler]]
