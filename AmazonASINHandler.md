@@ -18,7 +18,7 @@
 
 
 ## 他のハンドラとの関係
-- [[CanonicalHandler]]の直後の実行を推奨。
+- [[CanonicalHandler]]の直後の実行を推奨。全ての商品ページが長いURLをcanonical指定している為。
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
