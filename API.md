@@ -5,13 +5,13 @@ POSTされた内容（トゥート）に対して[[ハンドラ]]を順次実行
 レスポンスをユーザーに返す。  
 ユーザーに返すレスポンスは、通常のトゥートのものと互換性あり。  
 
-## POST /mulukhiya/webhook/フックID
+## POST /mulukhiya/webhook/:digest
 
 application/json形式でPOSTすると、対象サーバー（インスタンス）へのトゥートを行う[[webhook]]。  
 JSONのフォーマットは、SlackやDiscordと互換性あり。（Slackを優先）  
 実在しないフックIDには`404`を、JSONに適切なトゥート本文が含まれていない場合は`400`を返す。
 
-## GET /mulukhiya/webhook/フックID
+## GET /mulukhiya/webhook/:digest
 
 webhookと同じURLをGETすると、実在するフックには`200`を、実在しないフックには`404`を返す。
 
