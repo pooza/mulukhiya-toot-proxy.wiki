@@ -6,7 +6,7 @@
 - [[DropboxClippingHandler]]
 - [[DropboxClippingCommandHandler]]
 ## BASIC認証
-アクセス元アドレス等で認証されているのでなければ、通常はBASIC認証を設定。
+リモートアドレス等で認証されているのでなければ、通常はBASIC認証を設定。
 - [[/sidekiq/auth/user|設定ファイル#sidekiqauthuser]]
 - [[/sidekiq/auth/password|設定ファイル#sidekiqauthpassword]]
 ## ダッシュボード
