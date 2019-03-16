@@ -17,4 +17,4 @@
 `canonical`
 
 ## 他のハンドラとの関係
-- URLを書き換えるハンドラの中では最後（但し[[AmazonASINHandler]]よりは前）に実行することを推奨。
+- URLを書き換えるハンドラの中では最後（但し[[AmazonASINHandler]][[ItunesURLHandler]]よりは前）に実行することを推奨。
