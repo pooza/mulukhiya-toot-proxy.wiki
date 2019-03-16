@@ -1,0 +1,14 @@
+## 対象トゥート
+- iTunes Store/Apple Musicの楽曲URLを含んだトゥート。
+
+## 機能
+- 楽曲URLの日本語部分を詰める。これは省略可能。
+
+## スーパークラス
+[[URLHandler]]
+
+## アンダースコア名
+`itunes_url`
+
+## 他のハンドラとの関係
+- [[CanonicalHandler]]の直後の実行を推奨。
