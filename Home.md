@@ -20,7 +20,7 @@ Mastodonへのトゥートに対して、トゥート内容の更新等を行う
 - [[GROWI]]
 - [[Sidekiq]]
 - [[SQL]]
-- [[Webhook]]
+- [[webhook]]
 - [[ハッシュタグ辞書]]
 - [[操作]]
 - [[API]]
