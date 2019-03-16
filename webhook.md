@@ -1,5 +1,5 @@
 拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。
-SlackのWebhookと互換性あり。
+Slackのwebhookと互換性あり。
 
 以下、利用の手順。
 
@@ -20,7 +20,7 @@ SlackのWebhookと互換性あり。
 これらの名前に該当するトークンを、1ユーザーが複数持っていた場合の動作は保証できない。
 必ずひとつだけ登録すること。
 
-## コマンドトゥートにて、Webhook化するアクセストークンを登録
+## コマンドトゥートにて、webhook化するアクセストークンを登録
 
 以下の様な[[コマンドトゥート]]を実行し、作成したアクセストークンを登録。
 
@@ -36,18 +36,18 @@ webhook:
 
 トークン以外は省略可能。
 
-## WebhookのURLを取得
+## webhookのURLを取得
 
 アクセストークンが登録されている場合は、
-以下の[[コマンドトゥート]]で、そのユーザーが持つWebhookのURLを知ることができる。
+以下の[[コマンドトゥート]]で、そのユーザーが持つwebhookのURLを知ることができる。
 
 ```
 command: webhook_url
 ```
 `https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが返されるはず。  
-WebhookのURLは公開せず、パスワード同様の厳重な管理をすること。
+webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
 
-## WebhookへPOST
+## webhookへPOST
 
 curlを例にすると、以下の様なPOSTで実際にトゥート出来る。
 
