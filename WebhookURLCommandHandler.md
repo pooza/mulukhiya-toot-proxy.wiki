@@ -2,8 +2,8 @@
 - [[コマンドトゥート]]を対象とする。
 
 ## 機能
-- そのアカウントが持つ[[Webhook]]のURL（`https://mstdn.example.com/mulukhiya/webhook/xxxx`形式）を表示する。
-  （各アカウントは[[Webhook]]をひとつしか持てない）
+- そのアカウントが持つ[[webhook]]のURL（`https://mstdn.example.com/mulukhiya/webhook/xxxx`形式）を表示する。
+  （各アカウントは[[webhook]]をひとつしか持てない）
 
 ## スーパークラス
 [[CommandHandler]]
