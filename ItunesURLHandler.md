@@ -11,4 +11,4 @@
 `itunes_url`
 
 ## 他のハンドラとの関係
-- [[CanonicalHandler]]の直後の実行を推奨。
+- [[CanonicalHandler]]の直後の実行を推奨。全ての楽曲ページが長いURLをcanonical指定している為。
