@@ -2,7 +2,7 @@
 
 - 各種外部サービスのアクセストークン等、ユーザー情報の保存。
 
-保存は、[[UserConfigCommandHandler]]を通じて[[コマンドトゥート]]から行う。
+保存は、[[UserConfigCommandHandler]]を通じて、[[コマンドトゥート]]から行う。
 
 ## バックアップ
 MastodonではSidekiqがRedisを利用しているが、厳密な運用を目指すのでなければ、
