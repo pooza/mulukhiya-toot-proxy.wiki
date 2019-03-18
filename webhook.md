@@ -1,4 +1,6 @@
-拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。
+拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。  
+webhookのURLに短文のPOSTを行うと、その短文をトゥートすることができる。
+
 Slackのwebhookと互換性あり。
 
 以下、利用の手順。
