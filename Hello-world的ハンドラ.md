@@ -15,6 +15,7 @@ module MulukhiyaTootProxy
   class HelloWorldHandler < Handler
     def exec(body, headers = {})
       body['status'] += Package.version
+      increment!
       return body
     end
   end
