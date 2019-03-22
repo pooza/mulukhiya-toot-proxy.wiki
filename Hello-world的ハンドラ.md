@@ -21,7 +21,7 @@ module MulukhiyaTootProxy
   end
 end
 ```
-- [ginseng-core](https://github.com/pooza/ginseng-core)、[ginseng-postgres](https://github.com/pooza/ginseng-postgres)等の野良gemを`require`しています。拙作ツールの共通メソッドをgem化したものです。
+- [ginseng-core](https://github.com/pooza/ginseng-core)、[ginseng-postgres](https://github.com/pooza/ginseng-postgres)等の野良gemを`require`しています。これらは、拙作ツールの共通メソッドをgem化したものです。
 - モロヘイヤ固有、[ginseng-core](https://github.com/pooza/ginseng-core)、[ginseng-postgres](https://github.com/pooza/ginseng-postgres)のクラスは`require`する必要がありません。オートロードされます。
 - [[基底ハンドラ]]ごとにいくつか、実装しなければいけないインターフェースメソッドがあります。  
   [[Handler]]（最基底のハンドラ）では、唯一`exec`メソッドがそれ。
