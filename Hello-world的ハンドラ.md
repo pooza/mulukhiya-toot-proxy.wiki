@@ -9,7 +9,7 @@ Pascalケースで命名。末尾に `Handler` 。（例えば `HelloWorldHandle
 アンダースコア名の末尾に拡張子`.rb`を加え、`handler`ディレクトリ内に配置。
 
 ## 実装例
-全てのトゥートの末尾に、モロヘイヤのバージョンを書き加えるハンドラです。
+以下、全てのトゥートの末尾に、モロヘイヤのバージョンを書き加えるハンドラのサンプル。
 ```
 module MulukhiyaTootProxy
   class HelloWorldHandler < Handler
