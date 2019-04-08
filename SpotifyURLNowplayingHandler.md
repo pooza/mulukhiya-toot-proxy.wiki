@@ -13,7 +13,6 @@
 `spotify_url_nowplaying`
 
 ## 関連する設定項目
-- [[/nowplaying/hashtag|設定ファイル#nowplayinghashtag]]
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
 - [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
 - [[/spotify/language|設定ファイル#spotifylanguage]]
