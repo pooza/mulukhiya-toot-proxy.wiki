@@ -1,7 +1,7 @@
 モロヘイヤでは、 `#nowplaying` に続けて書かれた内容によっては特別な動作をします。
 
 - `#nowplaying` の直後に曲名等が書かれた場合。
-- `#nowplaying` の直後にSpotify/iTunes Storeの再生URLが書かれた場合。
+- `#nowplaying` の直後にSpotify/iTunes Store/YouTubeの再生URLが書かれた場合。
 
 以下、それぞれの詳細を説明します。
 
