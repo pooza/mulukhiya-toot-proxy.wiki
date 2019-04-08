@@ -1,0 +1,14 @@
+## 対象トゥート
+- `#nowplaying YouTubeの動画URL\n` パターンを含んだトゥート。
+
+## 機能
+- YouTubeでの動画タイトル、チャンネル名を追記。
+
+## スーパークラス
+[[NowplayingHandler]]
+
+## アンダースコア名
+`you_tube_url_nowplaying`
+
+## 関連する設定項目
+- [[/google/api/key|設定ファイル#googleapikey]]
