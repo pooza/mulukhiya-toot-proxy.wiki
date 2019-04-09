@@ -13,6 +13,9 @@
 ## アンダースコア名
 `spotify_url_nowplaying`
 
+## 他のハンドラとの関係
+- [[ShortenedURLHandler]]以後の実行を推奨。
+
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
 - [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
