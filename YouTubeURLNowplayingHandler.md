@@ -11,5 +11,8 @@
 ## アンダースコア名
 `you_tube_url_nowplaying`
 
+## 他のハンドラとの関係
+- [[ShortenedURLHandler]]以後の実行を推奨。
+
 ## 関連する設定項目
 - [[/google/api/key|設定ファイル#googleapikey]]
