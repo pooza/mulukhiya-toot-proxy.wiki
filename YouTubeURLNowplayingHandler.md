@@ -1,5 +1,6 @@
 ## 対象トゥート
 - `#nowplaying YouTubeの動画URL\n` パターンを含んだトゥート。
+- [[ShortenedURLHandler]]が有効ならば、`youtu.be`の短縮URLでも可。
 
 ## 機能
 - YouTubeでの動画タイトル、チャンネル名を追記。
