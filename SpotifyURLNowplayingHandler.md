@@ -1,5 +1,6 @@
 ## 対象トゥート
 - `#nowplaying Spotifyの楽曲URL\n` パターンを含むトゥート。
+- [[ShortenedURLHandler]]が有効ならば、`spoti.fi`の短縮URLでも可。
 
 ## 機能
 - Spotifyでの曲名、アーティスト名を追記。
