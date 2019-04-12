@@ -31,12 +31,9 @@ command: user_config
 webhook:
   token: your_token
   visibility: unlisted
-  tags:
-    - ハッシュタグ名1
-    - ハッシュタグ名2
 ```
 
-トークン以外は省略可能。
+visibilityは省略可能。
 
 ## webhookのURLを取得
 
