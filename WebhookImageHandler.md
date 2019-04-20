@@ -20,4 +20,4 @@
 [[Handler]]
 
 ## アンダースコア名
-`webhook_image_command`
+`webhook_image`
