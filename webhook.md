@@ -49,6 +49,7 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## webhookへPOST
 
+JSONの書式は、Slackのサブセット。
 curlを例にすると、以下の様なPOSTで実際にトゥート出来る。
 
 ### テキストのみのトゥート
@@ -56,6 +57,7 @@ curlを例にすると、以下の様なPOSTで実際にトゥート出来る。
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
 ### 添付画像を含むトゥート
+attachments要素に注目。
 ```
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につかまれると、体力ゲージが減少していく。","attachments":[{"image_url": "https://image.example.com/image.png"}]}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
