@@ -10,7 +10,8 @@ Slackのwebhookと互換性あり。
 以下の条件のアクセストークンを、各ユーザーが事前に用意しておく必要あり。
 
 ### トークンの権限
-`write:statuses ` 又は `write` 権限を含むもの。
+`write:statuses`と`write:media`を含むもの。
+又は、単に`write`を含むもの。
 
 ### アプリケーション名
 - `mulukhiya-toot-proxy`
