@@ -49,7 +49,7 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## webhookへPOST
 
-JSONの書式は、Slackのサブセット。
+JSONの書式は、Slackのサブセット。  
 curlを例にすると、以下の様なPOSTで実際にトゥート出来る。
 
 ### テキストのみのトゥート
