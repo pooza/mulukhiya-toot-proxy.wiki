@@ -10,8 +10,11 @@
 ## アンダースコア名
 `growi_clipping`
 
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
+
 ## 他のハンドラとの関係
-- 実際にトゥートされるのと極力同じ文面をクリップしたい。なるべく後ろのほうで実行。
 - [[UserConfigCommandHandler]]を有効にし、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
