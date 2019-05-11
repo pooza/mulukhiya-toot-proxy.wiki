@@ -13,8 +13,9 @@
 ## アンダースコア名
 `spotify_url_nowplaying`
 
-## 他のハンドラとの関係
-- [[ShortenedURLHandler]]以後の実行を推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
 
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
