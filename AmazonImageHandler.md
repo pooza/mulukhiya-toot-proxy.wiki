@@ -12,8 +12,9 @@
 ## アンダースコア名
 `amazon_image`
 
-## 他のハンドラとの関係
-- amazonと関連した一連のハンドラの中で、最後の実行を推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
