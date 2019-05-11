@@ -12,8 +12,11 @@
 ## アンダースコア名
 `mention_notification`
 
+## 対象イベント
+- `post_toot`
+- `post_webhook`
+
 ## 他のハンドラとの関係
-- 実際にトゥートされるのと極力同じ文面を通知したい。なるべく後ろのほうで実行。
 - [[UserConfigCommandHandler]]を有効にし、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
