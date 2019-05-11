@@ -21,3 +21,6 @@
 
 ## アンダースコア名
 `webhook_image`
+
+## 対象イベント
+- `pre_webhook`
