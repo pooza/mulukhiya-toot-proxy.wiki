@@ -13,8 +13,9 @@
 ## アンダースコア名
 `shortened_url`
 
-## 他のハンドラとの関係
-- なるべく早い実行を推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
 
 ## 関連する設定項目
 - [[/shortened_url/domains|設定ファイル#shortened_urldomains]]
