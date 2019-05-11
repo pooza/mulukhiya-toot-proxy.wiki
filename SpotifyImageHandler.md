@@ -10,8 +10,9 @@
 ## アンダースコア名
 `spotify_image`
 
-## 他のハンドラとの関係
-- [[SpotifyNowplayingHandler]]がSpotifyの再生URLをトゥートに追加するので、それ以降の実行を推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
 
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
