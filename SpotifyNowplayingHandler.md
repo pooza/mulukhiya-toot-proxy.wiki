@@ -11,6 +11,10 @@
 ## アンダースコア名
 `spotify_nowplaying`
 
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
+
 ## 関連する設定項目
 - [[/spotify/client_id|設定ファイル#spotifyclient_id]]
 - [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
