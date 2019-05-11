@@ -17,5 +17,6 @@
 ## アンダースコア名
 `canonical`
 
-## 他のハンドラとの関係
-- URLを書き換えるハンドラの中では最後（但し[[AmazonASINHandler]]や[[ItunesURLHandler]]よりは前）に実行することを推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
