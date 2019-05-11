@@ -10,8 +10,9 @@
 ## アンダースコア名
 `itunes_image`
 
-## 他のハンドラとの関係
-- [[ItunesNowplayingHandler]]よりあとの実行を推奨。このハンドラがトゥートにリンクを追加した結果に対して処理したほうがよい。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
 
 ## 関連する設定項目
 - [[/itunes/country|設定ファイル#itunescountry]]
