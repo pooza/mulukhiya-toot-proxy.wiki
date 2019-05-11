@@ -12,5 +12,6 @@
 ## アンダースコア名
 `url_normalize`
 
-## 他のハンドラとの関係
-- [[ShortenedURLHandler]] の実行後、なるべく早い実行を推奨。
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
