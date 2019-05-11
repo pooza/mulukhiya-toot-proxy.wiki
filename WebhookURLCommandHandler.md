@@ -11,6 +11,10 @@
 ## アンダースコア名
 `webhook_url_command`
 
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
+
 ## コマンドトゥートの例
 ```
 command: webhook_url
