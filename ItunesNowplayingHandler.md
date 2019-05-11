@@ -10,6 +10,10 @@
 ## アンダースコア名
 `itunes_nowplaying`
 
+## 対象イベント
+- `pre_toot`
+- `pre_webhook`
+
 ## 関連する設定項目
 - [[/itunes/country|設定ファイル#itunescountry]]
 - [[/itunes/lang|設定ファイル#ituneslang]]
