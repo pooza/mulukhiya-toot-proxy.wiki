@@ -5,7 +5,7 @@
 
 ## 機能
 - インスタンス内の有効な全アカウントのうち、Discordのwebhookを設定している者に通知。
-- トゥートが通知TLに「返信」扱いで残る。
+- トゥートを通知TLに「返信」扱いで反映させる。
 - 送信者に対してブロックやミュートを行っているアカウントには通知しない。
 - [[Sidekiq]]にて非同期処理を行う。
 
@@ -28,5 +28,4 @@ slack:
 ```
 
 ## 関連する設定項目
-- [[/postgres/dsn|設定ファイル#postgresdsn]]
-- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
+- [[/handler/admin_notifiation/update_timeline|設定ファイル#handleradmin_notifiationupdate_timeline]]
