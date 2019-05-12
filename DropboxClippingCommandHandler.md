@@ -12,8 +12,8 @@
 `dropbox_clipping_command`
 
 ## 対象イベント
-- `post_toot`
-- `post_webhook`
+- `pre_toot`
+- `pre_webhook`
 
 ## 他のハンドラとの関係
 - [[UserConfigCommandHandler]]を有効にし、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
