@@ -1,6 +1,6 @@
 ## 対象トゥート
 - URLが書かれている。
-- リンク先ページに以下のような記述がある。  
+- リンク先ページに以下のような、canonicalの記述がある。  
 ```
 <link rel="canonical" href="https://example.com/hoge">
 ```
