@@ -3,8 +3,7 @@
 - なおかつ、メンションである場合は、宛先が `@relayctl@hashtag-relay.dtp-mstdn.jp` （及び別途指定した宛先）ではないトゥート。
 
 ## 機能
-- トゥート本文中に[[ハッシュタグ辞書]]に含まれたワードがあれば、本文末尾にそのタグを加える。
-- 但し、アカウント名 `@pooza` 等は、タギングの対象に含まない。
+- トゥート本文中に[[ハッシュタグ辞書]]に含まれたワードがあれば、本文末尾にそのタグを加える。但し、アカウント名 `@pooza` 等は、タギングの対象に含まない。
 - [[NowplayingHandler]]を基底とするハンドラからアーティスト名を受け取った場合、その名前をタグとして加える。
 - 画像を添付されたトゥートには[[/tagging/attachment_tags/image|設定ファイル#taggingattachment_tagsimage]]で設定したタグを加える。
 - 動画を添付されたトゥートには[[/tagging/attachment_tags/video|設定ファイル#taggingattachment_tagsvideo]]で設定したタグを加える。
