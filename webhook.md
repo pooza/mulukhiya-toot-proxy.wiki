@@ -10,7 +10,7 @@ Slackのwebhookと互換性あり。
 `/mulukhiya/app/auth` （例えば`https://mstdn.example.com/mulukhiya/app/auth`）を開き、アプリケーションの認証を行う。
 認証後、アクセストークンの登録手順が表示されるので、指示に従う。
 
-最終的には、以下のような[[コマンドトゥート]]を実行。
+アクセストークン登録後、最終的には以下のような[[コマンドトゥート]]を実行。
 
 ```
 command: user_config
