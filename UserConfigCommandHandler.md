@@ -15,6 +15,9 @@
 - `pre_toot`
 - `pre_webhook`
 
+## ユーザー設定
+[[コマンドトゥート]]で動作を止める事はできない。
+
 ## コマンドトゥートの例
 ```
 command: user_config
