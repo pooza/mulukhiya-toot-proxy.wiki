@@ -21,7 +21,7 @@
 - `pre_webhook`
 
 ## ユーザー設定
-[[/amazon/affiliate|設定ファイル#amazonaffiliate]]が `true`の場合、[[コマンドトゥート]]で動作を止める事はできない。
+- [[/amazon/affiliate|設定ファイル#amazonaffiliate]]が `true`の場合、[[コマンドトゥート]]で動作を止める事はできない。
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
