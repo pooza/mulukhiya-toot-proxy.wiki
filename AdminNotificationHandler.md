@@ -20,7 +20,7 @@
 - `post_webhook`
 
 ## 他のハンドラとの関係
-- Discord通知の受信を希望する者は、[[UserConfigCommandHandler]]を有効にし、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+- Discord通知の受信を希望する者は、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
 slack:
