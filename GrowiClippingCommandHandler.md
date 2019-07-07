@@ -15,9 +15,8 @@
 - `post_toot`
 - `post_webhook`
 
-## 他のハンドラとの関係
-- [[UserConfigCommandHandler]]を有効にし、各ユーザーが事前に以下の様な[[コマンドトゥート]]を実行しておく必要あり。
-
+## ユーザー設定
+- 各ユーザーは事前に、以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
 growi:
