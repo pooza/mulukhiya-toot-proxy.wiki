@@ -4,7 +4,7 @@
 ```
 <link rel="canonical" href="https://example.com/hoge">
 ```
-- canonicalに書かれたURLが完全なものではない場合（`href="/login"` 等）は対象外。
+- canonicalに書かれたURLが完全なものではない場合（`href="/login"` 等の省略表記）は対象外。
 - canonicalに書かれたURLのパスが `/` である場合（いわゆる「トップページ」）は対象外。
 - 置き換え前URLがクエリー文字列（`?var=value`）を含む場合は対象外。
 - 置き換え前URLのパスが `/` である場合（いわゆるトップページ）は対象外。
