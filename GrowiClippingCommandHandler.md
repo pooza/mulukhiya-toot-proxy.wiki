@@ -25,7 +25,7 @@ growi:
 ```
 
 ## コマンドトゥートの例
-- Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)でコマンドトゥートを作成可能。
+- Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)で[[コマンドトゥート]]を作成可能。
 
 ```
 command: growi_clipping
