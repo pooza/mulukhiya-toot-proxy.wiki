@@ -23,4 +23,4 @@ command: user_config
 slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
 ```
-- [[ハンドラの動作を止める]]事はできない。但し、受信側がSlack互換webhookを設定しなければ、通知を受信することはない。
+- ユーザー側から[[ハンドラの動作を止める]]事はできない。但し、受信側がSlack互換webhookを設定していなければ、通知は送信されない。
