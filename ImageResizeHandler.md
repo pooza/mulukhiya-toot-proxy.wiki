@@ -1,9 +1,9 @@
 ## 対象メディアファイル
 - メディアタイプが`image`で始まる。
-- 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）より長い。
+- 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]ピクセル（デフォルトは`1280`）より長い。
 
 ## 機能
-- 長辺ピクセルが[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）になる様に縮小。
+- 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]ピクセル（デフォルトは`1280`）になる様に縮小。
 
 ## スーパークラス
 [[MediaConvertHandler]]
