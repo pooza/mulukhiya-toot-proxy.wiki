@@ -1,12 +1,13 @@
 ## 対象メディアファイル
 - メディアタイプが `image` で始まる。
 - 但し、以下を除く。
-  - JPEG
-  - GIF
-  - アルファチャンネルを含むPNG
+  - `image/jpeg`
+  - `image/gif`
+  - `image/png` 、但しアルファチャンネルを含むもの
 
 ## 機能
 - JPEGに変換。
+- ImageMagick（convertコマンド）を実行している。この為、Mastodonで本来扱えないメディアタイプも変換され、扱えるようになる可能性あり。
 
 ## スーパークラス
 [[MediaConvertHandler]]
