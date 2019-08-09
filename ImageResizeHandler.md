@@ -3,8 +3,7 @@
 - 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）より長い。
 
 ## 機能
-- JPEGに変換。
-- ピクセル数は[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）に設定。
+- 長辺ピクセルが[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）になる様に縮小。
 
 ## スーパークラス
 [[MediaConvertHandler]]
