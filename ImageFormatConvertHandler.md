@@ -16,4 +16,4 @@
 `image_format_convert`
 
 ## 対象イベント
-- `post_upload`
+- `pre_upload`
