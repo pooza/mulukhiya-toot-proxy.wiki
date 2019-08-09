@@ -9,7 +9,7 @@
 [[CommandHandler]]
 
 ## アンダースコア名
-`fav_clipping_command`
+`fav_dropbox_clipping`
 
 ## 対象イベント
 - `post_fav`
