@@ -1,12 +1,13 @@
 ## 対象メディアファイル
-- 以下に該当 __しない__ 画像ファイル。
+- メディアタイプが`image`で始まる。
+- 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）より長い。
   - JPEG
   - GIF
   - アルファチャンネルを含むPNG
 
 ## 機能
 - JPEGに変換。
-- ピクセル数は[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]に設定。デフォルトは`1280`。
+- ピクセル数は[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）に設定。
 
 ## スーパークラス
 [[MediaConvertHandler]]
