@@ -1,9 +1,6 @@
 ## 対象メディアファイル
 - メディアタイプが`image`で始まる。
 - 長辺が[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]（デフォルトは`1280`）より長い。
-  - JPEG
-  - GIF
-  - アルファチャンネルを含むPNG
 
 ## 機能
 - JPEGに変換。
