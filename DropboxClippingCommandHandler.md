@@ -6,7 +6,7 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
-[[ClippingCommandHandler]]
+[[CommandHandler]]
 
 ## アンダースコア名
 `clipping_command`
