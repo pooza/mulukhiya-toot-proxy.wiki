@@ -13,4 +13,4 @@
 `video_resize`
 
 ## 対象イベント
-- `post_upload`
+- `pre_upload`
