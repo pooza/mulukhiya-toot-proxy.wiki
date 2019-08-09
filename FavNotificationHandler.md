@@ -1,0 +1,24 @@
+## 対象トゥート
+- 同じインスタンスの中のトゥート
+
+## 機能
+- 「お気に入り」の対象が同じインスタンス内のトゥートである場合、そのトゥート主にDiscord通知を送信。
+- 送信者に対してブロックやミュートを行っているアカウントには通知しない。（未実装）
+- [[Sidekiq]]にて非同期処理を行う。
+
+## スーパークラス
+[[NotificationHandler]]
+
+## アンダースコア名
+`fav_notification`
+
+## 対象イベント
+- `post_fav`
+
+## ユーザー設定
+- Discord通知の受信を希望するユーザーは事前に、以下の様な[[コマンドトゥート]]を実行しておく必要あり。
+```
+command: user_config
+slack:
+  webhook: https://discordapp.com/api/webhooks/xxxxx/slack
+```
