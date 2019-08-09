@@ -2,18 +2,17 @@
 - [[コマンドトゥート]]を対象とする。
 
 ## 機能
-- [[コマンドトゥート]]に記述されたトゥートやツイート等を、[[Dropbox]]に保存する。
+- [[コマンドトゥート]]に記述されたトゥートを、[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
 [[ClippingCommandHandler]]
 
 ## アンダースコア名
-`dropbox_clipping_command`
+`clipping_command`
 
 ## 対象イベント
 - `post_toot`
-- `post_webhook`
 
 ## ユーザー設定
 - 各ユーザーは事前に、以下の様な[[コマンドトゥート]]を実行しておく必要あり。
