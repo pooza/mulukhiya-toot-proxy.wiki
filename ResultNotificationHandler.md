@@ -11,8 +11,7 @@
 `result_notification`
 
 ## 対象イベント
-- `post_toot`
-- `post_webhook`
+全てのイベント
 
 ## ユーザー設定
 - 動作オフがデフォルト。
