@@ -13,7 +13,7 @@
 `image_resize`
 
 ## 対象イベント
-- `post_upload`
+- `pre_upload`
 
 ## 関連する設定項目
 - [[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]
