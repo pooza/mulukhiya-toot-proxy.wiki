@@ -1,9 +1,10 @@
 ## 対象メディアファイル
 - メディアタイプが `audio` で始まる。
-- MP3以外。
+- 但し`audio/mpeg`（MP3）以外。
 
 ## 機能
 - MP3に変換。
+- ffmpegを実行している。この為、Mastodonで本来扱えないメディアタイプも変換される。
 
 ## スーパークラス
 [[MediaConvertHandler]]
