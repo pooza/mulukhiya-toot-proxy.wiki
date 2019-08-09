@@ -6,6 +6,7 @@
 
 ## 機能
 - JPEGに変換。
+- ピクセル数は[[/handler/image_resize/pixel|設定ファイル#handlerimageresizepixel]]に設定。デフォルトは`1280`。
 
 ## スーパークラス
 [[MediaConvertHandler]]
