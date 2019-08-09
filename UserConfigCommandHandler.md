@@ -13,7 +13,6 @@
 
 ## 対象イベント
 - `pre_toot`
-- `pre_webhook`
 
 ## ユーザー設定
 - [[ハンドラの動作を止める]]事はできない。
@@ -28,4 +27,4 @@ slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
 ```
 ## 関連する設定項目
-- [[/redis/dsn|設定ファイル#redisdsn]]
+- [[/user_config/redis/dsn|設定ファイル#userconfigredisdsn]]
