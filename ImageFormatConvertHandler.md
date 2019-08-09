@@ -3,7 +3,7 @@
 - 但し、以下を除く。
   - `image/jpeg`
   - `image/gif`
-  - `image/png` 、但しアルファチャンネルを含むもの
+  - アルファチャンネルを含む`image/png`
 
 ## 機能
 - JPEGに変換。
