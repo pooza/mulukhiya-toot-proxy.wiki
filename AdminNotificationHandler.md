@@ -25,3 +25,4 @@ command: user_config
 slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
 ```
+- [[コマンドトゥート]]で動作を止める事はできない。但し、受信側がSlack互換webhookを設定しなければ、通知を受信することはない。
