@@ -6,7 +6,6 @@
 ## 機能
 - インスタンス内の有効なアカウントのうち、Discordのwebhookを設定している者に通知。
 - 送信者に対してブロックやミュートを行っているアカウントには通知しない。
-- [[/handler/admin_notifiation/update_timeline|設定ファイル#handleradmin_notifiationupdate_timeline]]が`true`である場合、トゥートを通知TLに「返信」扱いで反映させる。
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
@@ -26,6 +25,3 @@ command: user_config
 slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
 ```
-
-## 関連する設定項目
-- [[/handler/admin_notifiation/update_timeline|設定ファイル#handleradmin_notifiationupdate_timeline]]
