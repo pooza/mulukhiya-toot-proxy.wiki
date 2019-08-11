@@ -3,7 +3,8 @@
 - 但し、以下を除く。
   - `image/jpeg`
   - `image/gif`
-  - アルファチャンネルを含む`image/png`
+  - アルファチャンネルを含む画像
+    - 但し、Windows Icon（*.ico）は除く
 
 ## 機能
 - JPEGに変換。
