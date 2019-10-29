@@ -5,7 +5,6 @@
   - `image/gif`
   - `image/webp`
   - アルファチャンネルを含む画像
-    - 但し、Windows Icon（*.ico）は除く
 
 ## 機能
 - JPEGに変換。
