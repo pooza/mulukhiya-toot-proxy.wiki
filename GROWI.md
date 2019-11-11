@@ -1,4 +1,5 @@
 ## 対象ハンドラ
+- [[FavGrowiClippingHandler]]
 - [[GrowiClippingHandler]]
 - [[GrowiClippingCommandHandler]]
 
