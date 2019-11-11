@@ -4,6 +4,11 @@
 ## 機能
 - トゥートを[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
+```
+handlers:
+  fav_dropbox_clipping:
+    disable: false
+```
 
 ## スーパークラス
 [[CommandHandler]]
