@@ -4,6 +4,12 @@
 ## 機能
 - トゥートを[[GROWI]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
+- 実験的機能。デフォルトでは無効な為、以下の設定で有効に。
+```
+handlers:
+  fav_growi_clipping:
+    disable: false
+```
 
 ## スーパークラス
 [[CommandHandler]]
