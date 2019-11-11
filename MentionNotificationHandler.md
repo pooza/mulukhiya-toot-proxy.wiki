@@ -5,6 +5,12 @@
 - 宛先アカウントがDiscord受信を設定済みだったら、そのwebhookに通知を行う。
 - 宛先アカウントがブロックやミュートを行っている場合は通知を行わない。
 - [[Sidekiq]]にて非同期処理を行う。
+- 廃止予定。デフォルトで無効。以下の設定で有効に。
+```
+handlers:
+  mention_notification:
+    disable: false
+```
 
 ## スーパークラス
 [[NotificationHandler]]
