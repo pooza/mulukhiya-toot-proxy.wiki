@@ -9,7 +9,7 @@
 [[CommandHandler]]
 
 ## アンダースコア名
-`clipping_command`
+`dropbox_clipping_command`
 
 ## 対象イベント
 - `post_toot`
