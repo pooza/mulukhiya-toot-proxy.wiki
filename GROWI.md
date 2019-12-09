@@ -1,6 +1,5 @@
 ## 対象ハンドラ
 - [[FavGrowiClippingHandler]]
-- [[GrowiClippingHandler]]
 - [[GrowiClippingCommandHandler]]
 
 ## 利用上の注意
