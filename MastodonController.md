@@ -121,8 +121,9 @@ webhook:
 ## 本体改造
 
 ### ファイルアップロード時の制約を回避
-アップロード関連の[[ハンドラ]]を利用する場合は、既存コードを全て削除し、
-`app/javascript/mastodon/utils/resize_image.js` に以下のコードを貼り付け。
+アップロード関連の[[ハンドラ]]を利用する場合は、
+`app/javascript/mastodon/utils/resize_image.js` の既存コードを全て削除し、
+代わりに以下のコードを貼り付け。
 「実質何もしない」様に書き換えることをお勧め。
 ```
 export default inputFile => new Promise((resolve, reject) => {
