@@ -23,7 +23,7 @@ visibilityは省略可能。
 
 ## webhookのURLを取得
 
-webhookのURLは、以下の[[コマンドトゥート]]でも確認可能。
+webhookのURLは、以下の[[コマンドトゥート]]で確認可能。
 ```
 command: user_config
 ```
