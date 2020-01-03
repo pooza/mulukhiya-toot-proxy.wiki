@@ -4,12 +4,6 @@
 ## 機能
 - トゥートを[[GROWI]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
-- デフォルトでは無効な為、もし利用するなら、設定ファイルに下記記述。
-```
-handlers:
-  bookmark_growi_clipping:
-    disable: false
-```
 - Mastodon対応は未実装。
 
 ## スーパークラス
@@ -27,6 +21,9 @@ handlers:
 command: user_config
 dropbox:
   token: aaaaaaa
+handler:
+  bookmark_dropbox_clipping:
+    disable: false
 ```
 
 ## 関連する設定項目
