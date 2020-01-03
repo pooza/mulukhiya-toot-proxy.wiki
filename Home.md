@@ -49,6 +49,8 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[YouTubeURLNowplayingHandler]]
 - [[Redis]]
 - [[GROWI]]
+- [[ImageMagick]]
+- [[ffmpeg]]
 - [[Sidekiq]]
 - [[SQL]]
 - [[webhook]]
