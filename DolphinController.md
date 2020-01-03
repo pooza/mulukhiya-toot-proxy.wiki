@@ -9,7 +9,7 @@
 ## その他の制約
 - [[webhook]]対応は未実装。
 
-## ラップできるAPI
+## 対応API
 - POST /api/notes/create
 - POST /api/notes/favorites/create
 - POST /api/drive/files/create
