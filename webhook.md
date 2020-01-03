@@ -23,13 +23,11 @@ visibilityは省略可能。
 
 ## webhookのURLを取得
 
-アクセストークン登録の[[コマンドトゥート]]を実行すると、webhookのURLが表示される。  
 webhookのURLは、以下の[[コマンドトゥート]]でも確認可能。
-
 ```
-command: webhook_url
+command: user_config
 ```
-`https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが返されるはず。  
+`https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが含まれているはず。  
 webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
 
 ## webhookへPOST
