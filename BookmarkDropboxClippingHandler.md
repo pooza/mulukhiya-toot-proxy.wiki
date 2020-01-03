@@ -1,5 +1,6 @@
 ## 対象トゥート
-- 「お気に入り」されたトゥート
+- Mastodonで「ブックマーク」、Dolphinで「お気に入り」されたトゥート
+- Mastodon対応は未実装
 
 ## 機能
 - トゥートを[[Dropbox]]に保存する。
@@ -15,7 +16,7 @@ handlers:
 [[CommandHandler]]
 
 ## アンダースコア名
-`fav_dropbox_clipping`
+`bookmark_dropbox_clipping`
 
 ## 対象イベント
 - `post_fav`
