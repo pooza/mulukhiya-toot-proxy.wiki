@@ -50,10 +50,10 @@
       proxy_http_version 1.1;
       proxy_redirect off;
       if ($http_x_mulukhiya != '') {
-        proxy_pass http://dev7.b-shock.local:3000;
+        proxy_pass http://localhost:3000;
       }
       if ($http_x_mulukhiya = '') {
-        proxy_pass http://dev7.b-shock.local:3008;
+        proxy_pass http://localhost:3008;
       }
     }
     location ^~ /mulukhiya {
