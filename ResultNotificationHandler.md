@@ -19,5 +19,7 @@
 command: user_config
 slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
+handler:
+  result_notification:
+    disable: false
 ```
-- デフォルトはオフ。（[[ハンドラの動作を止める]]）
