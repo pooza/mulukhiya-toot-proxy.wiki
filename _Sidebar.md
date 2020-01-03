@@ -7,6 +7,8 @@
 - [[設定ファイル]]
 - [[コマンドトゥート]]
 - [[コントローラー]]
+  - [[MastodonController]]
+  - [[DolphinController]]
 - [[ハンドラ]]
 - [[Redis]]
 - [[GROWI]]
