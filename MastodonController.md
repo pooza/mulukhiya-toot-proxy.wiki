@@ -117,3 +117,16 @@ tagging:
 webhook:
   salt: your_salt
 ```
+
+## 本体改造
+
+### アップロードの制約を回避
+アップロード関連の[[ハンドラ]]を利用する場合は、
+`app/javascript/mastodon/utils/resize_image.js` に以下のコードを貼り付け、既存コードを全て削除。
+「実質何もしない」様に書き換えることをお勧め。
+```
+export default inputFile => new Promise((resolve, reject) => {
+  resolve(inputFile);
+});
+```
+修正後はいつもの様に、 `RAILS_ENV=production bundle exec rails assets:precompile` を実行。
