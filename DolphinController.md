@@ -9,6 +9,11 @@
 ## その他の制約
 - [[webhook]]対応は未実装。
 
+## ラップできるAPI
+- POST /api/notes/create
+- POST /api/notes/favorites/create
+- POST /api/drive/files/create
+
 ## nginxの設定
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
