@@ -6,7 +6,7 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## コントローラーによる制約
-- MastodonController対応は未実装
+- [[MastodonController]]対応は未実装
 
 ## スーパークラス
 [[CommandHandler]]
