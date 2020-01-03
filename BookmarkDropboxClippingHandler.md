@@ -1,6 +1,5 @@
 ## 対象トゥート
 - Mastodonで「ブックマーク」、Dolphinで「お気に入り」されたトゥート
-- Mastodon対応は未実装
 
 ## 機能
 - トゥートを[[Dropbox]]に保存する。
@@ -8,9 +7,10 @@
 - デフォルトでは無効な為、もし利用するなら、設定ファイルに下記記述。
 ```
 handlers:
-  fav_dropbox_clipping:
+  bookmark_dropbox_clipping:
     disable: false
 ```
+- Mastodon対応は未実装
 
 ## スーパークラス
 [[CommandHandler]]
