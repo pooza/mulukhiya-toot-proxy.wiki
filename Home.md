@@ -16,6 +16,8 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
 - [[設定ファイル]]
 - [[コマンドトゥート]]
 - [[コントローラー]]
+  - [[MastodonController]]
+  - [[DolphinController]]
 - [[ハンドラ]]
 - [[Redis]]
 - [[GROWI]]
