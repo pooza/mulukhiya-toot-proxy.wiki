@@ -12,6 +12,8 @@
 - [[ハンドラ]]
 - [[Redis]]
 - [[GROWI]]
+- [[ImageMagick]]
+- [[ffmpeg]]
 - [[Sidekiq]]
 - [[SQL]]
 - [[webhook]]
