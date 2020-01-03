@@ -2,6 +2,13 @@
 以下の[[ハンドラ]]は実行できない。
 - 「ブックマーク」が未実装である為、イベントが `post_bookmark` であるハンドラ
 
+## ラップできるAPI
+- POST /api/v1/statuses
+- POST /api/v1/statuses/:id/favourite
+- POST /api/v1/statuses/:id/reblog
+- POST /api/v1/media
+- GET /api/v2/search
+
 ## nginxの設定
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
 に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
