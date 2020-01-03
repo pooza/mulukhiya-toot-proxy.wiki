@@ -1,4 +1,4 @@
-### ハンドラへの制約
+## ハンドラへの制約
 以下の[[ハンドラ]]は実行できない。
 
 - イベントが `pre_toot` `post_toot` `pre_upload` `post_upload` `post_bookmark` 以外であるハンドラ。
