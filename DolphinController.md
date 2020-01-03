@@ -60,3 +60,55 @@
       proxy_pass http://localhost:3008;
     }
 ```
+
+## [[設定ファイル]]のサンプル
+```
+controller: dolphin
+dolphin:
+  url: https://dolphin.example.com/
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
+postgres:
+  dsn: postgres://dolphin@localhost:5432/dolphin
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    password: your_password
+test:
+  token: hogehoge
+slack:
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
+amazon:
+  associate_tag: hoge
+  access_key: fuga
+  secret_key: piyo
+  affiliate: true
+spotify:
+  client_id: hoge
+  client_secret: fuga
+google:
+  api:
+    key: xxxxx
+tagging:
+  default_tags:
+    - デフォルトタグ1
+    - デフォルトタグ2
+  dictionaries:
+    - url: https://mstdn.example.com/dictionaries/dic1
+      fields:
+        - cure_name
+        - human_name
+        - cv
+    - url: https://mstdn.example.com/dictionaries/dic2
+      fields:
+        - field1
+        - field2
+    - url: https://mstdn.example.com/dictionaries/dic3
+      type: relative
+    - url: https://mstdn.example.com/dictionaries/dic4
+      type: mecab
+```
