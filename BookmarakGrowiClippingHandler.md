@@ -1,5 +1,5 @@
 ## 対象トゥート
-- 「お気に入り」されたトゥート
+- Mastodonで「ブックマーク」、Dolphinで「お気に入り」されたトゥート
 
 ## 機能
 - トゥートを[[GROWI]]に保存する。
@@ -7,15 +7,16 @@
 - デフォルトでは無効な為、もし利用するなら、設定ファイルに下記記述。
 ```
 handlers:
-  fav_growi_clipping:
+  bookmark_growi_clipping:
     disable: false
 ```
+- Mastodon対応は未実装。
 
 ## スーパークラス
 [[CommandHandler]]
 
 ## アンダースコア名
-`fav_growi_clipping`
+`bookmark_growi_clipping`
 
 ## 対象イベント
 - `post_fav`
