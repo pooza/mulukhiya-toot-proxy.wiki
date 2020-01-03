@@ -130,5 +130,6 @@ export default inputFile => new Promise((resolve, reject) => {
   resolve(inputFile);
 });
 ```
-修正後はいつもの様に、 `RAILS_ENV=production bundle exec rails assets:precompile` を実行。  
+修正後はいつもの様に、 `RAILS_ENV=production bundle exec rails assets:precompile` を実行。
+
 これを行うことにより、アップロードした全てのファイルに[[ImageMagick]]や[[ffmpeg]]を通せる様になる。
