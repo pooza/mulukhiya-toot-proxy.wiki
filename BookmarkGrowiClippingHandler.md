@@ -4,7 +4,9 @@
 ## 機能
 - トゥートを[[GROWI]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
-- Mastodon対応は未実装。
+
+## コントローラーによる制約
+- [[MastodonController]]対応は未実装
 
 ## スーパークラス
 [[CommandHandler]]
