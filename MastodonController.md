@@ -2,7 +2,7 @@
 以下の[[ハンドラ]]は実行できない。
 - 「ブックマーク」が未実装である為、イベントが `post_bookmark` であるハンドラ
 
-## ラップできるAPI
+## 対応API
 - POST /api/v1/statuses
 - POST /api/v1/statuses/:id/favourite
 - POST /api/v1/statuses/:id/reblog
