@@ -1,13 +1,13 @@
-## ハンドラへの制約
-以下の[[ハンドラ]]は実行できない。
-- イベントが `post_bookmark` であるハンドラ（Mastodon 3.0.1現在、「ブックマーク」が未実装である為）
-
 ## 対応API
 - [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
 - [POST /api/v1/statuses/:id/favourite](https://docs.joinmastodon.org/methods/statuses#favourite)
 - [POST /api/v1/statuses/:id/reblog](https://docs.joinmastodon.org/methods/statuses#boost)
 - [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
 - GET /api/v2/search
+
+## ハンドラへの制約
+以下の[[ハンドラ]]は実行できない。
+- イベントが `post_bookmark` であるハンドラ（Mastodon 3.0.1現在、「ブックマーク」が未実装である為）
 
 ## nginxの設定
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
