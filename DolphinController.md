@@ -1,3 +1,8 @@
+## 対応API
+- [POST /api/notes/create](https://misskey.kurume-nct.com/api-doc#operation/notes/create)
+- [POST /api/notes/favorites/create](https://misskey.kurume-nct.com/api-doc#operation/notes/favorites/create)
+- [POST /api/drive/files/create](https://misskey.kurume-nct.com/api-doc#operation/drive/files/create)
+
 ## ハンドラへの制約
 以下の[[ハンドラ]]は実行できない。
 
@@ -8,11 +13,6 @@
 
 ## その他の制約
 - [[webhook]]対応は未実装。
-
-## 対応API
-- [POST /api/notes/create](https://misskey.kurume-nct.com/api-doc#operation/notes/create)
-- [POST /api/notes/favorites/create](https://misskey.kurume-nct.com/api-doc#operation/notes/favorites/create)
-- [POST /api/drive/files/create](https://misskey.kurume-nct.com/api-doc#operation/drive/files/create)
 
 ## nginxの設定
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
