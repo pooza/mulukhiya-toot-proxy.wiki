@@ -3,10 +3,10 @@
 - 「ブックマーク」が未実装である為、イベントが `post_bookmark` であるハンドラ
 
 ## 対応API
-- POST /api/v1/statuses
-- POST /api/v1/statuses/:id/favourite
-- POST /api/v1/statuses/:id/reblog
-- POST /api/v1/media
+- [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
+- [POST /api/v1/statuses/:id/favourite](https://docs.joinmastodon.org/methods/statuses#favourite)
+- [POST /api/v1/statuses/:id/reblog](https://docs.joinmastodon.org/methods/statuses#boost)
+- [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
 - GET /api/v2/search
 
 ## nginxの設定
