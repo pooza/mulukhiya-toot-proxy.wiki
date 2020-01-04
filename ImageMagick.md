@@ -1,6 +1,6 @@
 ## FreeBSDでの利用
 他OSの場合は、適宜読み替えてください。
-- "graphics/ImageMagick7" をportsからビルド。バイナリパッケージは用途に適さない。
+- "graphics/ImageMagick7" をportsからビルド推奨。バイナリパッケージは用途に適さない。
   - HEIFのサポートを要追加。（`HEIF` をチェック）
   - WebPのサポートを要追加。（`WEBP` をチェック）
   - リソースが十分ではない環境では、8bit画像を上限とする。（`16BIT_PIXEL` のチェックを外す）
