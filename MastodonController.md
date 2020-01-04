@@ -1,6 +1,6 @@
 ## ハンドラへの制約
 以下の[[ハンドラ]]は実行できない。
-- 「ブックマーク」が未実装である為、イベントが `post_bookmark` であるハンドラ
+- イベントが `post_bookmark` であるハンドラ（Mastodon 3.0.1現在、「ブックマーク」が未実装である為）
 
 ## 対応API
 - [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
