@@ -10,6 +10,7 @@
 - 動画を添付されたトゥートには[[/tagging/attachment_tags/video|設定ファイル#taggingattachment_tagsvideo]]で設定したタグを加える。
 - 楽曲を添付されたトゥートには[[/tagging/attachment_tags/audio|設定ファイル#taggingattachment_tagsaudio]]で設定したタグを加える。
 - [[/tagging/default_tags|設定ファイル#taggingdefault_tags]]が設定されていたら、[デフォルトハッシュタグ](https://ja.mstdn.wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%92%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%82%BF%E3%82%B0%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AB%E7%BD%AE%E3%81%8D%E6%8F%9B%E3%81%88%E3%82%8B)として加える。
+- [[ユーザー任意のタグ|#ユーザー設定]]が設定されていたら、加える。
 - 本文中に既にあるハッシュタグは追記しない。
 
 ## スーパークラス
