@@ -36,6 +36,7 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[ItunesNowplayingHandler]]
   - [[ItunesURLHandler]]
   - [[ItunesURLNowplayingHandler]]
+  - [[MentionVisibilityHandler]]
   - [[ResultNotificationHandler]]
   - [[ShortenedURLHandler]]
   - [[SpotifyImageHandler]]
