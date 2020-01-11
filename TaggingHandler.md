@@ -23,8 +23,8 @@
 - `pre_webhook`
 
 ## 例外とする宛先
-トゥートがメンションである場合に、宛先によってはタギングを行うべきでないことがある。  
-その様な宛先を事前に設定しておくことができる。デフォルトでは、以下の宛先が該当。
+トゥートがメンションである場合に、宛先がエージェントである場合はタギングを行うべきでないことがある。  
+その様なエージェントを、[[/mention/accts|設定ファイル#mentionaccts]]で事前に設定しておくことができる。デフォルトでは、以下の宛先が該当。
 
 - `@relayctl@hashtag-relay.dtp-mstdn.jp`
 
@@ -38,3 +38,4 @@
 - [[/tagging/word/minimum_length|設定ファイル#taggingwordminimum_length]]
 - [[/tagging/attachment_tags/image|設定ファイル#taggingattachment_tagsimage]]
 - [[/tagging/attachment_tags/video|設定ファイル#taggingattachment_tagsvideo]]
+- [[/mention/accts|設定ファイル#mentionaccts]]
