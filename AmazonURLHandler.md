@@ -14,7 +14,7 @@
 [[URLHandler]]
 
 ## アンダースコア名
-`amazon_asin`
+`amazon_url`
 
 ## 対象イベント
 - `pre_toot`
