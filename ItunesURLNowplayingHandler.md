@@ -1,5 +1,6 @@
 ## 対象トゥート
 - `#nowplaying Apple Musicの楽曲URL\n` パターンを含んだトゥート。
+- [[コマンドトゥート]]は対象外。
 
 ## 機能
 - iTunes Store / Apple Musicでの曲名、アーティスト名を追記。
