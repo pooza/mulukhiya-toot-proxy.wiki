@@ -22,6 +22,7 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[AmazonImageHandler]]
   - [[AmazonNowplayingHandler]]
   - [[AmazonURLHandler]]
+  - [[AmazonURLNowplayingHandler]]
   - [[AudioFormatConvertHandler]]
   - [[BookmarkDropboxClippingHandler]]
   - [[BookmarkGrowiClippingHandler]]
