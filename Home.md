@@ -15,13 +15,15 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
 - [[動作環境]]
 - [[設置の手順]]
 - [[設定ファイル]]
-### 依存する外部ツール
+- [[ハッシュタグ辞書]]
+- [[SQL]]
+### 外部ツール
 - [[Redis]]
 - [[GROWI]]
 - [[ImageMagick]]
 - [[ffmpeg]]
 - [[Sidekiq]]
-### 仕様
+### 機能
 - [[コマンドトゥート]]
 - [[コントローラー]]
   - [[MastodonController]]
@@ -56,9 +58,7 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[VideoFormatConvertHandler]]
   - [[WebhookImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
-- [[SQL]]
 - [[webhook]]
-- [[ハッシュタグ辞書]]
 - [[操作]]
 - [[エンドポイント]]
 - [[制約]]
