@@ -11,9 +11,17 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
 - [[ハンドラの動作を止める]]
 
 ## 管理者向け
+### セットアップ
 - [[動作環境]]
 - [[設置の手順]]
 - [[設定ファイル]]
+### 依存する外部ツール
+- [[Redis]]
+- [[GROWI]]
+- [[ImageMagick]]
+- [[ffmpeg]]
+- [[Sidekiq]]
+### 仕様
 - [[コマンドトゥート]]
 - [[コントローラー]]
   - [[MastodonController]]
@@ -48,11 +56,6 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[VideoFormatConvertHandler]]
   - [[WebhookImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
-- [[Redis]]
-- [[GROWI]]
-- [[ImageMagick]]
-- [[ffmpeg]]
-- [[Sidekiq]]
 - [[SQL]]
 - [[webhook]]
 - [[ハッシュタグ辞書]]
