@@ -2,7 +2,7 @@
 - [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
 - [POST /api/v1/statuses/:id/favourite](https://docs.joinmastodon.org/methods/statuses#favourite)
 - [POST /api/v1/statuses/:id/reblog](https://docs.joinmastodon.org/methods/statuses#boost)
-- GET /api/v1/statuses/:id/bookmark
+- POST /api/v1/statuses/:id/bookmark
 - [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
 - GET /api/v2/search
 
