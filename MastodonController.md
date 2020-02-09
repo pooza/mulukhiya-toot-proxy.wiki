@@ -78,6 +78,9 @@ handler:
     pixel: 1920
 test:
   token: hogehoge
+agent:
+  info:
+    token: fugafuga
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
