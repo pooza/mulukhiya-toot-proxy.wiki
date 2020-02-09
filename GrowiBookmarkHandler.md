@@ -20,9 +20,6 @@
 command: user_config
 dropbox:
   token: aaaaaaa
-handler:
-  bookmark_dropbox_clipping:
-    disable: false
 ```
 
 ## 関連する設定項目
