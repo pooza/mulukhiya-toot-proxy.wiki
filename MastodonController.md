@@ -126,6 +126,8 @@ tagging:
       type: mecab
 webhook:
   salt: your_salt
+crypt：
+  password: your_password
 ```
 
 ## 本体改造
