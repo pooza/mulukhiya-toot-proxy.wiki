@@ -12,7 +12,7 @@
 `bookmark_dropbox_clipping`
 
 ## 対象イベント
-- `post_fav`
+- `post_bookmark`
 
 ## ユーザー設定
 - 各ユーザーは事前に、以下の様な[[コマンドトゥート]]を実行しておく必要あり。
