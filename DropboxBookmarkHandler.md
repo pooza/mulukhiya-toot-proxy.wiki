@@ -9,7 +9,7 @@
 [[CommandHandler]]
 
 ## アンダースコア名
-`bookmark_dropbox_clipping`
+`dropbox_bookmark`
 
 ## 対象イベント
 - `post_bookmark`
