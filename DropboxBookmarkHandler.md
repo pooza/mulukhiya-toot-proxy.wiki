@@ -6,7 +6,7 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
-[[CommandHandler]]
+[[BookmarkHandler]]
 
 ## アンダースコア名
 `dropbox_bookmark`
