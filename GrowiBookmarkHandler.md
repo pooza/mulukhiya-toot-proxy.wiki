@@ -6,10 +6,10 @@
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
-[[CommandHandler]]
+[[BookmarkHandler]]
 
 ## アンダースコア名
-`bookmark_growi_clipping`
+`growi_bookmark`
 
 ## 対象イベント
 - `post_bookmark`
