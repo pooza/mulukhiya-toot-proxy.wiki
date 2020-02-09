@@ -35,7 +35,7 @@
         proxy_pass http://localhost:3008;
       }
     }
-    location ~ ^/api/v[0-9]+/statuses/[0-9]+/(favourite|reblog)$ {
+    location ~ ^/api/v[0-9]+/statuses/[0-9]+/(favourite|reblog|bookmark)$ {
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
