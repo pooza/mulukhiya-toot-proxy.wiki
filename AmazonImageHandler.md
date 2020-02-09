@@ -6,9 +6,7 @@
 - 商品画像を添付。使用する画像の優先順位は、`Large`→`Medium`→`Small`の順。
 - [[/amazon/access_key|設定ファイル#amazonaccess_key]] [[/amazon/secret_key|設定ファイル#amazonsecret_key]]が設定されていない時等、最後に商品ページ上の画像を添付することを試みる。
 - amazonが5回エラーを返してきたら、ユーザーには`502`を返す。
-
-## コントローラーによる制約
-- [[DolphinController]]対応は未実装
+- __デフォルトでは無効の為、明示的に有効にする必要あり。__
 
 ## スーパークラス
 [[ImageHandler]]
