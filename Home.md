@@ -55,7 +55,7 @@ MastodonやDolphinの投稿に対して、内容の更新等を行うプロキ�
   - [[VideoFormatConvertHandler]]
   - [[WebhookImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
-  - [[webhook]]
+- [[webhook]]
 - [[操作]]
 - [[エンドポイント]]
 - [[制約]]
