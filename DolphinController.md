@@ -86,6 +86,9 @@ sidekiq:
     password: your_password
 test:
   token: hogehoge
+agent:
+  info:
+    token: fugafuga
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
