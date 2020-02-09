@@ -122,4 +122,6 @@ tagging:
       type: relative
     - url: https://mstdn.example.com/dictionaries/dic4
       type: mecab
+crypt：
+  password: your_password
 ```
