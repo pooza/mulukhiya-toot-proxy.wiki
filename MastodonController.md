@@ -6,8 +6,7 @@
 - GET /api/v2/search
 
 ## ハンドラへの制約
-以下の[[ハンドラ]]は実行できない。
-- イベントが `post_bookmark` であるハンドラ（Mastodon 3.0.1現在、「ブックマーク」が未実装である為）
+今のところなし。
 
 ## nginxの設定
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
