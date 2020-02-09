@@ -18,7 +18,8 @@
 - 各ユーザーは事前に、以下の様な[[コマンドトゥート]]を実行しておく必要あり。
 ```
 command: user_config
-dropbox:
+growi:
+  url: https://growi.example.com/
   token: aaaaaaa
 ```
 
