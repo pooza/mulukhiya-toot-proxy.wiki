@@ -5,9 +5,6 @@
 - トゥートを[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## コントローラーによる制約
-- [[MastodonController]]対応は未実装
-
 ## スーパークラス
 [[CommandHandler]]
 
