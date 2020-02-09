@@ -12,8 +12,6 @@
   - `pre_upload`
   - `post_upload`
   - `post_bookmark`
-- [[ImageHandler]]をスーパークラスとするハンドラ。
-- [[ResultNotificationHandler]]以外の、通知に関連したハンドラ。
 - [[FilterCommandHandler]]（Dolphinにフィルタ機能が存在しない為）
 
 ## その他の制約
