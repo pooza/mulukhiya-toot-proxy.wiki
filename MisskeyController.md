@@ -1,0 +1,127 @@
+## 対応API
+- [POST /api/notes/create](https://misskey.kurume-nct.com/api-doc#operation/notes/create)
+- [POST /api/notes/favorites/create](https://misskey.kurume-nct.com/api-doc#operation/notes/favorites/create)
+- [POST /api/drive/files/create](https://misskey.kurume-nct.com/api-doc#operation/drive/files/create)
+
+## ハンドラへの制約
+以下の[[ハンドラ]]は実行できない。
+
+- イベントが以下のもの __以外__ であるハンドラ。
+  - `pre_toot`
+  - `post_toot`
+  - `pre_upload`
+  - `post_upload`
+  - `post_bookmark`
+- [[FilterCommandHandler]]（Misskeyにフィルタ機能が存在しない為）
+
+## その他の制約
+- [[webhook]]対応は未実装。
+
+## nginxの設定
+[Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
+同一ホストにモロヘイヤを置く想定で。
+```
+    location = /api/notes/create {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto https;
+      proxy_http_version 1.1;
+      proxy_redirect off;
+
+      if ($http_x_mulukhiya != '') {
+        proxy_pass http://localhost:3000;
+      }
+      if ($http_x_mulukhiya = '') {
+        proxy_pass http://localhost:3008;
+      }
+    }
+    location = /api/drive/files/create {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto https;
+      proxy_http_version 1.1;
+      proxy_redirect off;
+      if ($http_x_mulukhiya != '') {
+        proxy_pass http://localhost:3000;
+      }
+      if ($http_x_mulukhiya = '') {
+        proxy_pass http://localhost:3008;
+      }
+    }
+    location = /api/notes/favorites/create {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto https;
+      proxy_http_version 1.1;
+      proxy_redirect off;
+      if ($http_x_mulukhiya != '') {
+        proxy_pass http://localhost:3000;
+      }
+      if ($http_x_mulukhiya = '') {
+        proxy_pass http://localhost:3008;
+      }
+    }
+    location ^~ /mulukhiya {
+      proxy_pass http://localhost:3008;
+    }
+```
+
+## [[設定ファイル]]のサンプル
+```
+controller: misskey
+misskey:
+  url: https://dolphin.example.com/
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
+postgres:
+  dsn: postgres://misskey@localhost:5432/misskey
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    password: your_password
+agent:
+  test:
+    token: hogehoge
+  info:
+    token: fugafuga
+slack:
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
+amazon:
+  associate_tag: hoge
+  access_key: fuga
+  secret_key: piyo
+  affiliate: true
+spotify:
+  client_id: hoge
+  client_secret: fuga
+google:
+  api:
+    key: xxxxx
+tagging:
+  default_tags:
+    - デフォルトタグ1
+    - デフォルトタグ2
+  dictionaries:
+    - url: https://mstdn.example.com/dictionaries/dic1
+      fields:
+        - cure_name
+        - human_name
+        - cv
+    - url: https://mstdn.example.com/dictionaries/dic2
+      fields:
+        - field1
+        - field2
+    - url: https://mstdn.example.com/dictionaries/dic3
+      type: relative
+    - url: https://mstdn.example.com/dictionaries/dic4
+      type: mecab
+crypt：
+  password: your_password
+```
