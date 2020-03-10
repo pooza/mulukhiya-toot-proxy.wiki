@@ -84,9 +84,9 @@ sidekiq:
     dsn: redis://localhost:6379/2
   auth:
     password: your_password
-test:
-  token: hogehoge
 agent:
+  test:
+    token: hogehoge
   info:
     token: fugafuga
 slack:
