@@ -5,7 +5,8 @@
 - フィルタの登録/削除を行う。
 
 ## コントローラーによる制約
-- [[DolphinController]][[MisskeyController]]対応は未実装
+- [[MisskeyController]]対応は未実装
+- [[DolphinController]]対応は未実装
 
 ## スーパークラス
 [[CommandHandler]]
