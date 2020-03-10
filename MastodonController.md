@@ -76,9 +76,9 @@ mastodon:
 handler:
   image_resize:
     pixel: 1920
-test:
-  token: hogehoge
 agent:
+  test:
+    token: hogehoge
   info:
     token: fugafuga
 slack:
