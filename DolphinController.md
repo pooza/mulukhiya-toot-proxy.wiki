@@ -71,6 +71,7 @@
 
 ## [[設定ファイル]]のサンプル
 ```
+environment: production
 controller: dolphin
 dolphin:
   url: https://dolphin.example.com/
