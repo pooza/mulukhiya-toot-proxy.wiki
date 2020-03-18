@@ -67,6 +67,7 @@
 
 ## [[設定ファイル]]のサンプル
 ```
+environment: production
 mastodon:
   url: https://mstdn.example.com/
   toot:
