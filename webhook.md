@@ -28,7 +28,7 @@ webhookのURLは、以下の[[コマンドトゥート]]で確認可能。
 command: user_config
 ```
 正しく設定していれば、 `https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが出力に含まれているはず。  
-`/mulukhiya/config` （例えば`https://mstdn.example.com/mulukhiya/config`）で確認することも可能。
+`/mulukhiya/app/config` （例えば`https://mstdn.example.com/mulukhiya/app/config`）で確認することも可能。
 
 webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
 
