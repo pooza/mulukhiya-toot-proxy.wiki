@@ -10,7 +10,7 @@ Slackのwebhookと互換性あり。（サブセット）
 `/mulukhiya/app/auth` （例えば`https://mstdn.example.com/mulukhiya/app/auth`）を開き、アプリケーションの認証を行う。
 認証後、アクセストークンの登録手順が表示されるので、指示に従う。
 
-アクセストークン登録後、最終的には以下のような[[コマンドトゥート]]を実行。
+以下のような[[コマンドトゥート]]で、手動でアクセストークンを登録することも可能。
 
 ```
 command: user_config
@@ -28,6 +28,8 @@ webhookのURLは、以下の[[コマンドトゥート]]で確認可能。
 command: user_config
 ```
 正しく設定していれば、 `https://mstdn.example.com/mulukhiya/webhook/xxxx` 形式のURLが出力に含まれているはず。  
+`/mulukhiya/config` （例えば`https://mstdn.example.com/mulukhiya/config`）で確認することも可能。
+
 webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
 
 ## webhookへPOST
