@@ -1,5 +1,5 @@
 ## 対象トゥート
-- Mastodonで「ブックマーク」、Dolphinで「お気に入り」されたトゥート
+- Mastodonで「ブックマーク」、Misskey/Dolphinで「お気に入り」されたトゥート
 
 ## 機能
 - トゥートを[[GROWI]]に保存する。
