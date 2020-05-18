@@ -125,9 +125,8 @@ tagging:
       type: relative
     - url: https://mstdn.example.com/dictionaries/dic4
       type: mecab
-webhook:
-  salt: your_salt
 crypt：
+  salt: your_salt
   password: your_password
 ```
 
