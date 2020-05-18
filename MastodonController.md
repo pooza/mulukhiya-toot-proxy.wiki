@@ -70,7 +70,7 @@
 environment: production
 mastodon:
   url: https://mstdn.example.com/
-  toot:
+  status:
     max_length: 600
   search:
     limit: 100
