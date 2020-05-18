@@ -11,7 +11,7 @@
   [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]で設定された
   アソシエイトタグを末尾に加える。
 - 次回貼り付け分のURLに対し、一度だけ、アソシエイトタグの付加をキャンセルすることができる。
-  以下のコマンドトゥートを送信。
+  直前に、以下のコマンドトゥートを送信。
 ```
 command: user_config
 amazon:
