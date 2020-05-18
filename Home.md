@@ -30,6 +30,7 @@ Mastodon/Misskey/Dolphinの投稿に対して、内容の更新等を行うプ�
   - [[MisskeyController]]
   - [[DolphinController]]
 - [[ハンドラ]]
+  - [[AmazonImageHandler]]
   - [[AmazonNowplayingHandler]]
   - [[AmazonURLHandler]]
   - [[AmazonURLNowplayingHandler]]
