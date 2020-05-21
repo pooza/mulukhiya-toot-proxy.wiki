@@ -8,7 +8,7 @@
 - トラック画像を添付。
 
 ## コントローラーによる制約
-- [[DolphinController]]対応は未実装
+- [[MisskeyController]],[[DolphinController]]対応は未実装
 
 ## スーパークラス
 [[ImageHandler]]
