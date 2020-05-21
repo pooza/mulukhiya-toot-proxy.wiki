@@ -21,5 +21,4 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/itunes/country|設定ファイル#itunescountry]]
-- [[/itunes/lang|設定ファイル#ituneslang]]
+- [[/google/api/key|設定ファイル#googleapikey]]
