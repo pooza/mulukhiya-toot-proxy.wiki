@@ -3,7 +3,7 @@
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
-- amazonでの曲名（ItemAttribures/Title）、アーティスト名（ItemAttribures/Creator）を追記。
+- amazonでの曲名、アーティスト名を追記。
 - そのトラックが存在しない場合等は、`502`を返す。
 
 ## スーパークラス
