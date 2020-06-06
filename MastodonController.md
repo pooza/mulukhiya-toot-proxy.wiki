@@ -104,6 +104,14 @@ spotify:
 google:
   api:
     key: xxxxx
+twitter:
+  consumer:
+    key: xxxxx
+    secret: xxxxx
+  status:
+    tags:
+      - タグ1
+      - タグ2
 user_config:
   redis:
     dsn: redis://localhost:6379/1
