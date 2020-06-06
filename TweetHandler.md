@@ -11,6 +11,9 @@
 - 末尾に[[/twitter/status/tags|設定ファイル#twitterstatustags]]で指定したタグが加えられる。
 - 末尾にそのトゥートへのリンクが加えられる。
 
+## コントローラーによる制約
+- [[DolphinController]]対応は未実装
+
 ## スーパークラス
 [[Handler]]
 
