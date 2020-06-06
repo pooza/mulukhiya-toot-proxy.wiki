@@ -25,7 +25,7 @@
 - `post_toot`
 
 ## 他のハンドラとの関係
-- [[TaggingHandler]]の手前で実行している為、このハンドラの影響を受けない。ツイートに対しては、[[/twitter/status/tags|設定ファイル#twitterstatustags]]で設定した独自のタグが付加される
+- [[TaggingHandler]]の手前で実行している為、ツイートに対しては[[/twitter/status/tags|設定ファイル#twitterstatustags]]で設定した独自のタグが付加される
 
 ## 関連する設定項目
 - [[/twitter/consumer/key|設定ファイル#twitterconsumerkey]]
