@@ -64,6 +64,9 @@
     location ^~ /mulukhiya {
       proxy_pass http://localhost:3008;
     }
+    location ^~ /auth/twitter {
+      proxy_pass http://localhost:3008;
+    }
 ```
 
 ## [[設定ファイル]]のサンプル
@@ -102,6 +105,14 @@ spotify:
 google:
   api:
     key: xxxxx
+twitter:
+  consumer:
+    key: xxxxx
+    secret: xxxxx
+  status:
+    tags:
+      - タグ1
+      - タグ2
 tagging:
   default_tags:
     - デフォルトタグ1
