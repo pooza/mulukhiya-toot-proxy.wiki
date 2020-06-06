@@ -17,6 +17,7 @@ Mastodon / Misskey / Dolphinの投稿に対して、内容の更新等を行う�
 - [[設定ファイル]]
 - [[ハッシュタグ辞書]]
   - [[公開されている辞書]]
+- [[番組表]]
 ### 外部ツール
 - [[Redis]]
 - [[GROWI]]
@@ -61,7 +62,6 @@ Mastodon / Misskey / Dolphinの投稿に対して、内容の更新等を行う�
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
 - [[webhook]]
-- [[番組表]]
 - [[操作]]
 - [[エンドポイント]]
 - [[制約]]
