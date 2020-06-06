@@ -53,6 +53,7 @@ Mastodon / Misskey / Dolphinの投稿に対して、内容の更新等を行う�
   - [[SpotifyNowplayingHandler]]
   - [[SpotifyURLNowplayingHandler]]
   - [[TaggingHandler]]
+  - [[TweetHandler]]
   - [[URLNormalizeHandler]]
   - [[UserConfigCommandHandler]]
   - [[VideoFormatConvertHandler]]
