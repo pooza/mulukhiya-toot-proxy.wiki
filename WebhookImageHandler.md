@@ -17,7 +17,7 @@
 - トゥート先頭のものだけ。
 
 ## コントローラーによる制約
-- [[DolphinController]],[[MisskeyController]]対応は未実装
+- [[DolphinController]]対応は未実装
 
 ## スーパークラス
 [[Handler]]
