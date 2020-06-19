@@ -30,6 +30,7 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
   - [[MastodonController]]
   - [[MisskeyController]]
   - [[DolphinController]]
+  - [[PleromaController]]
 - [[ハンドラ]]
   - [[AmazonImageHandler]]
   - [[AmazonNowplayingHandler]]
