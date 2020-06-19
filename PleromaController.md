@@ -1,4 +1,6 @@
 ## 対応API
+- POST /api/v1/statuses
+- POST /api/v1/media
 
 ## ハンドラへの制約
 以下の[[ハンドラ]]は実行できない。
