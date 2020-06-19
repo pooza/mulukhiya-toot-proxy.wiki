@@ -80,7 +80,7 @@
 environment: production
 controller: misskey
 misskey:
-  url: https://dolphin.example.com/
+  url: https://misskey.example.com/
 user_config:
   redis:
     dsn: redis://localhost:6379/1
