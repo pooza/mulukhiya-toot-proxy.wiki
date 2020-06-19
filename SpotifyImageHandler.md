@@ -7,7 +7,9 @@
 - __デフォルトでは無効の為、明示的に有効にする必要あり。__
 
 ## コントローラーによる制約
-- [[MisskeyController]],[[DolphinController]]対応は未実装
+- [[DolphinController]]対応は未実装
+- [[MisskeyController]]対応は未実装
+- [[PleromaController]]対応は未実装
 
 ## スーパークラス
 [[ImageHandler]]
