@@ -8,7 +8,8 @@
 - amazonが5回エラーを返してきたら、ユーザーには`502`を返す。
 
 ## コントローラーによる制約
-- [[MisskeyController]],[[DolphinController]]対応は未実装
+- [[MisskeyController]]対応は未実装
+- [[DolphinController]]対応は未実装
 
 ## スーパークラス
 [[ImageHandler]]
