@@ -1,6 +1,6 @@
 ## mulukhiya-toot-proxyとは？
 
-Mastodon / Misskey / Dolphinの投稿に対して、内容の更新等を行うプロキシ。  
+Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等を行うプロキシ。  
 通称「モロヘイヤ」。
 
 トゥート等のAPIの実行をトリガーとして、順次[[ハンドラ]]群を実行する。
