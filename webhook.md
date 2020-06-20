@@ -1,7 +1,7 @@
 拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。  
 webhookのURLに短文のPOSTを行うと、その短文をトゥートすることができる.Slackのwebhookと互換性あり。（サブセット）
 
-## アプリケーションの認証
+## webhookの利用を始める
 
 [[モロヘイヤHOME]]から「トークンの登録」を行い、利用開始する。  
 以下のような[[コマンドトゥート]]で、手動でアクセストークンを登録することも可能。
@@ -11,7 +11,7 @@ webhook:
   token: your_token
 ```
 
-## webhookのURLを取得
+## webhookのURLを調べる
 
 [[モロヘイヤHOME]]で確認する。
 webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
