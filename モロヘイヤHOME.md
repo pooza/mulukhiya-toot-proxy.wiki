@@ -1,6 +1,6 @@
 ## 開き方
-設置先サーバの `/mulukhiya` を開く。
-キュアスタ！なら、 https://precure.ml/mulukhiya 。
+設置先サーバの `/mulukhiya` を開く。  
+例えばキュアスタ！なら、 https://precure.ml/mulukhiya 。
 
 ## 最初にやること
 「トークンの登録（アプリケーションの認証）を行ってください」と表示されているはず。  
