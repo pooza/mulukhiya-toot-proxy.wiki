@@ -8,6 +8,8 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
 ## 利用者向け
 開発者が管理しているMastodonインスタンス、[キュアスタ！](https://precure.ml)の[利用者向けの説明](https://growi.b-shock.org/curesta/%E7%8B%AC%E8%87%AA%E4%BB%95%E6%A7%98/%E3%83%A2%E3%83%AD%E3%83%98%E3%82%A4%E3%83%A4)をご覧ください。  
 （本文中の「キュア！」は、「トゥート」と読み替えてください）
+
+- [[モロヘイヤHOME]]
 - [[ハンドラの動作を止める]]
 
 ## 管理者向け
