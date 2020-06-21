@@ -18,6 +18,8 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
 - [[設置の手順]]
 - [[設定ファイル]]
   - [[基本的な設定項目]]
+  - [[PostgreSQLの設定項目]]
+  - [[Sidekiqの設定項目]]
   - [[Slackの設定項目]]
   - [[Amazonの設定項目]]
   - [[Spotifyの設定項目]]
