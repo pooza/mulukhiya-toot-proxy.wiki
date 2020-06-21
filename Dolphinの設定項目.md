@@ -1,3 +1,12 @@
+## 設定例
+```
+dolphin:
+  url: https://dolphin.example.com/
+  status:
+    max_length: 600
+    label: キュア！
+```
+## 詳細
 ### /dolphin/url
 
 - インスタンスのルートURLを記述。
