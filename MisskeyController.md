@@ -13,9 +13,8 @@
   - `post_upload`
   - `post_bookmark`
 - [[FilterCommandHandler]]（Misskeyにフィルタ機能が存在しない為）
-
-## その他の制約
-- クリッピングは「お気に入り」を経由したもののみ。
+- [[GrowiClippingCommandHandler]]
+- [[DropboxClippingCommandHandler]]
 
 ## nginxの設定
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
