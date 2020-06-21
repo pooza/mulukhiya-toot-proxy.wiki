@@ -1,3 +1,12 @@
+## 設定例
+```
+misskey:
+  url: https://misskey.example.com/
+  status:
+    max_length: 600
+    label: キュア！
+```
+## 詳細
 ### /misskey/url
 
 - インスタンスのルートURLを記述。必須。
