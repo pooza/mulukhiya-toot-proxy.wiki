@@ -15,7 +15,10 @@
 - [[FilterCommandHandler]]（Dolphinにフィルタ機能が存在しない為）
 
 ## その他の制約
+## その他の制約
+- 「お知らせ」対応は未実装。
 - [[webhook]]対応は未実装。
+- クリッピングは「お気に入り」を経由したもののみ。
 
 ## nginxの設定
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
