@@ -14,6 +14,9 @@
   - `post_bookmark`
 - [[FilterCommandHandler]]（Misskeyにフィルタ機能が存在しない為）
 
+## その他の制約
+- クリッピングは「お気に入り」を経由したもののみ。
+
 ## nginxの設定
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
