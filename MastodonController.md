@@ -74,6 +74,7 @@
 ```
 
 ## [[設定ファイル]]のサンプル
+- [[Mastodonの設定項目]]
 ```
 environment: production
 mastodon:
