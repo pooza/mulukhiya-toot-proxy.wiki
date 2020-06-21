@@ -1,3 +1,11 @@
+## 設定例
+```
+slack:
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
+```
+## 詳細
 ### /slack/hooks/*
 - 例外発生時の通知先。Slackのwebhookと互換性のあるURLを列挙。  
 - 任意項目だが、設定を強く推奨。  
