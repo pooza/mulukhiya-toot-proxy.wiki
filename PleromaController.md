@@ -3,6 +3,7 @@
 - POST /api/v1/media
 
 ## ハンドラへの制約
+「お知らせ」関連、「クリッピング」全般が利用できない。
 以下の[[ハンドラ]]は実行できない。
 
 - イベントが以下のもの __以外__ であるハンドラ。
@@ -11,8 +12,6 @@
   - `pre_upload`
   - `post_upload`
 - [[FilterCommandHandler]]
-- 「お知らせ」関連
-- 「クリッピング」全般
 
 ## nginxの設定
 [標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
