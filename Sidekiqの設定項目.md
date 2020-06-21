@@ -1,3 +1,14 @@
+## 設定例
+```
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    user: admin
+    password: hogehoge
+```
+
+## 詳細
 ### /sidekiq/redis/dsn
 
 - [[Sidekiq]]が使用する[[Redis]]の接続情報。
