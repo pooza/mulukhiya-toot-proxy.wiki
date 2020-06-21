@@ -1,3 +1,14 @@
+## 設定例
+```
+mastodon:
+  url: https://mstdn.example.com/
+  status:
+    max_length: 600
+    label: キュア！
+  search:
+    limit: 100
+```
+## 詳細
 ### /mastodon/url
 
 - インスタンスのルートURLを記述。
