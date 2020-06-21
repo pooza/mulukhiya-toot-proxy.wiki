@@ -1,3 +1,15 @@
+## 設定例
+```
+twitter:
+  consumer:
+    key: xxxxx
+    secret: xxxxx
+  status:
+    tags:
+      - タグ1
+      - タグ2
+```
+## 詳細
 ### /twitter/consumer/key
 
 - コンシューマキーを指定。
