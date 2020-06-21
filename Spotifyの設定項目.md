@@ -1,3 +1,10 @@
+## 設定例
+```
+spotify:
+  client_id: hoge
+  client_secret: fuga
+```
+## 詳細
 ### /spotify/client_id
 
 - SpotifyのClient IDを指定。  
