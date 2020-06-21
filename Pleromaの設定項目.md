@@ -1,3 +1,12 @@
+## 設定例
+```
+pleroma:
+  url: https://pleroma.example.com/
+  status:
+    max_length: 6000
+    label: キュア！
+```
+## 詳細
 ### /pleroma/url
 
 - インスタンスのルートURLを記述。
