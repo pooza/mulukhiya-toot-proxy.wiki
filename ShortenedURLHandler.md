@@ -19,10 +19,10 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/shortened_url/domains|設定ファイル#shortened_urldomains]]
+- [[/shortened_url/domains|基本的な設定項目#shortened_urldomains]]
 
 ## 対象とする短縮URLサービス
-[[/shortened_url/domains|設定ファイル#shortened_urldomains]] を設定することで、対象を変更できる。
+[[/shortened_url/domains|基本的な設定項目#shortened_urldomains]] を設定することで、対象を変更できる。
 - t.co
 - goo.gl
 - bit.ly

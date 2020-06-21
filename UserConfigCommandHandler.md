@@ -27,4 +27,4 @@ slack:
   webhook: https://discordapp.com/api/webhooks/xxxxx/slack
 ```
 ## 関連する設定項目
-- [[/user_config/redis/dsn|設定ファイル#userconfigredisdsn]]
+- [[/user_config/redis/dsn|基本的な設定項目#userconfigredisdsn]]

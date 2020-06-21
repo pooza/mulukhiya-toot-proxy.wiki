@@ -36,4 +36,4 @@ url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 ```
 
 ## 関連する設定項目
-- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
+- [[/sidekiq/redis/dsn|Sidekiqの設定項目#sidekiqredisdsn]]

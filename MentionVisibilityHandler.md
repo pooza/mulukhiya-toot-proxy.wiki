@@ -15,4 +15,4 @@
 - `post_webhook`
 
 ## 関連する設定項目
-- [[/agent/accts|設定ファイル#agentaccts]]
+- [[/agent/accts|基本的な設定項目#agentaccts]]

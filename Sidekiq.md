@@ -3,7 +3,7 @@
 
 ## BASIC認証
 リモートアドレス等でアクセス制限されているのでなければ、通常はBASIC認証を設定。
-- [[/sidekiq/auth/user|設定ファイル#sidekiqauthuser]]
-- [[/sidekiq/auth/password|設定ファイル#sidekiqauthpassword]]
+- [[/sidekiq/auth/user|Sidekiqの設定項目#sidekiqauthuser]]
+- [[/sidekiq/auth/password|Sidekiqの設定項目#sidekiqauthpassword]]
 ## ダッシュボード
 `GET /mulukhiya/sidekiq` から参照。

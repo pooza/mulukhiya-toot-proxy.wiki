@@ -77,7 +77,7 @@
     }
 ```
 
-## [[設定ファイル]]のサンプル
+## 設定ファイルのサンプル
 - [[Misskeyの設定項目]]
 ```
 environment: production

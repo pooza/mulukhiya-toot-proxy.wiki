@@ -73,7 +73,7 @@
     }
 ```
 
-## [[設定ファイル]]のサンプル
+## 設定ファイルのサンプル
 - [[Mastodonの設定項目]]
 ```
 environment: production

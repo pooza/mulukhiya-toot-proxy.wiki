@@ -4,7 +4,7 @@
 
 ## 機能
 - 商品画像を添付。使用する画像の優先順位は、`Large`→`Medium`→`Small`の順。
-- [[/amazon/access_key|設定ファイル#amazonaccess_key]] [[/amazon/secret_key|設定ファイル#amazonsecret_key]]が設定されていない時等、最後に商品ページ上の画像を添付することを試みる。
+- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]] [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]が設定されていない時等、最後に商品ページ上の画像を添付することを試みる。
 - amazonが5回エラーを返してきたら、ユーザーには`502`を返す。
 
 ## コントローラーによる制約
@@ -22,7 +22,7 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
-- [[/amazon/access_key|設定ファイル#amazonaccess_key]]
-- [[/amazon/secret_key|設定ファイル#amazonsecret_key]]
-- [[/amazon/country|設定ファイル#amazoncountry]]
+- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
+- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]]
+- [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]
+- [[/amazon/country|Amazonの設定項目#amazoncountry]]

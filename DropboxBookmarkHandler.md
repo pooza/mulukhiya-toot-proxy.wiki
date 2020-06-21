@@ -26,4 +26,4 @@ dropbox:
 ```
 
 ## 関連する設定項目
-- [[/sidekiq/redis/dsn|設定ファイル#sidekiqredisdsn]]
+- [[/sidekiq/redis/dsn|Sidekiqの設定項目#sidekiqredisdsn]]

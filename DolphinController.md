@@ -72,7 +72,7 @@
     }
 ```
 
-## [[設定ファイル]]のサンプル
+## 設定ファイルのサンプル
 - [[Dolphinの設定項目]]
 ```
 environment: production

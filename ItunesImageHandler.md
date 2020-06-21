@@ -20,5 +20,5 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/itunes/country|設定ファイル#itunescountry]]
-- [[/itunes/lang|設定ファイル#ituneslang]]
+- [[/itunes/country|iTunesの設定項目#itunescountry]]
+- [[/itunes/lang|iTunesの設定項目#ituneslang]]

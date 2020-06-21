@@ -62,7 +62,7 @@
   }
 ```
 
-## [[設定ファイル]]のサンプル
+## 設定ファイルのサンプル
 - [[Pleromaの設定項目]]
 ```
 environment: production

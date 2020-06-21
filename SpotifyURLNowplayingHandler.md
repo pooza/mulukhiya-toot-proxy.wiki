@@ -18,6 +18,6 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/spotify/client_id|設定ファイル#spotifyclient_id]]
-- [[/spotify/client_secret|設定ファイル#spotifyclient_secret]]
-- [[/spotify/language|設定ファイル#spotifylanguage]]
+- [[/spotify/client_id|Spotifyの設定項目#spotifyclient_id]]
+- [[/spotify/client_secret|Spotifyの設定項目#spotifyclient_secret]]
+- [[/spotify/language|Spotifyの設定項目#spotifylanguage]]

@@ -4,7 +4,7 @@
 
 ## 機能
 - amazonのCD商品へのリンクを挿入。
-- [[/amazon/access_key|設定ファイル#amazonaccess_key]] [[/amazon/secret_key|設定ファイル#amazonsecret_key]]が未設定の場合は処理をスキップ。
+- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]] [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]が未設定の場合は処理をスキップ。
 - アーティスト名は省略できるが、検索の精度が落ちる。可能な限り省略しないことを推奨。
 
 ## スーパークラス
@@ -18,7 +18,7 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|設定ファイル#amazonassociate_tag]]
-- [[/amazon/access_key|設定ファイル#amazonaccess_key]]
-- [[/amazon/secret_key|設定ファイル#amazonsecret_key]]
-- [[/amazon/country|設定ファイル#amazoncountry]]
+- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
+- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]]
+- [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]
+- [[/amazon/country|Amazonの設定項目#amazoncountry]]
