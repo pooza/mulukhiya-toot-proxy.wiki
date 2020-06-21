@@ -11,10 +11,10 @@
   - `pre_upload`
   - `post_upload`
 - [[FilterCommandHandler]]
+- クリッピングに関連した全て。
 
 ## その他の制約
-- 「お知らせ」関連未対応。
-- 「クリッピング」全般が利用できない。
+- 「お知らせ」対応は未実装。
 
 ## nginxの設定
 [標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
