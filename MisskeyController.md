@@ -76,6 +76,7 @@
 ```
 
 ## [[設定ファイル]]のサンプル
+- [[Misskeyの設定項目]]
 ```
 environment: production
 controller: misskey
