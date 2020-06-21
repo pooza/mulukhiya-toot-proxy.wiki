@@ -1,3 +1,12 @@
+## 設定例
+```
+amazon:
+  associate_tag: hoge-22
+  access_key: fugafuga
+  secret_key: piyopiyo
+  affiliate: true
+```
+## 詳細
 ### /amazon/associate_tag
 
 - Amazonのアソシエイトタグを指定。  
