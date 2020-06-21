@@ -21,4 +21,4 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/google/api/key|YouTubeに関する設定項目#googleapikey]]
+- [[/google/api/key|YouTubeに関する設定項目|googleapikey]]
