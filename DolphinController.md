@@ -70,6 +70,7 @@
 ```
 
 ## [[設定ファイル]]のサンプル
+- [[Dolphinの設定項目]]
 ```
 environment: production
 controller: dolphin
