@@ -7,7 +7,7 @@
 
 ## 機能
 - JPEGに変換。
-- 内部的にImageMagick（`convert`コマンド）を実行している。この為、Mastodonで本来扱えないメディアタイプも変換され、扱えるようになる。
+- 内部的にImageMagick（`convert`コマンド）を実行している。この為、インスタンスで本来扱えないメディアタイプも変換され、扱えるようになる。
 
 ## スーパークラス
 [[MediaConvertHandler]]

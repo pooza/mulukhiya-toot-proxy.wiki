@@ -1,9 +1,9 @@
-## 対象トゥート
-- `#nowplaying amazonのデジタルミュージック商品のURL\n` パターンを含むトゥート。
+## 対象とする投稿
+- `#nowplaying Amazonのデジタルミュージック商品のURL\n` パターンを含む投稿。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
-- amazonでの曲名、アーティスト名を追記。
+- Amazonでの曲名、アーティスト名を追記。
 - そのトラックが存在しない場合等は、`502`を返す。
 
 ## スーパークラス
@@ -17,7 +17,7 @@
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
-- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]]
-- [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]
-- [[/amazon/country|Amazonの設定項目#amazoncountry]]
+- [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]
+- [[/amazon/access_key|Amazonの設定項目#Amazonaccess_key]]
+- [[/amazon/secret_key|Amazonの設定項目#Amazonsecret_key]]
+- [[/amazon/country|Amazonの設定項目#Amazoncountry]]

@@ -1,14 +1,14 @@
-## 対象トゥート
-- ドメイン名をドットで区切って、いずれかの要素が `amazon` 文字列であるURLを含んだトゥート。
+## 対象とする投稿
+- ドメイン名をドットで区切って、いずれかの要素が `amazon` 文字列であるURLを含んだ投稿。
   雑な判定だが、セキュリティ上の懸念があるわけでもないので、当面は変更の予定なし。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
-- amazonの商品URLを正規化する。
-- amazonの商品URLは、ブラウザには通常非常に長いものが表示されるが、
+- Amazonの商品URLを正規化する。
+- Amazonの商品URLは、ブラウザには通常非常に長いものが表示されるが、
   ASINだけを残して不要な部分全てを削除する。
-- [[/amazon/affiliate|Amazonの設定項目#amazonaffiliate]]が `true` なら、
-  [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]で設定された
+- [[/amazon/affiliate|Amazonの設定項目#Amazonaffiliate]]が `true` なら、
+  [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]で設定された
   アソシエイトタグを末尾に加える。
 - 次回貼り付け分のURLに対し、一度だけ、アソシエイトタグの付加をキャンセルすることができる。
   直前に、以下のコマンドトゥートを送信。
@@ -29,11 +29,11 @@ amazon:
 - `pre_webhook`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
-- [[/amazon/affiliate|Amazonの設定項目#amazonaffiliate]]
+- [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]
+- [[/amazon/affiliate|Amazonの設定項目#Amazonaffiliate]]
 
 ## 対象とするパターン
-amazonのURLのうち、以下のパターンが含まれるものを対象とする。
+AmazonのURLのうち、以下のパターンが含まれるものを対象とする。
 - /dp/__ASIN__
 - /gp/product/__ASIN__
 - /exec/obidos/ASIN/__ASIN__

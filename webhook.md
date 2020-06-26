@@ -1,5 +1,5 @@
 拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。  
-webhookのURLに短文のPOSTを行うと、その短文をトゥートすることができる.Slackのwebhookと互換性あり。（サブセット）
+webhookのURLに短文のPOSTを行うと、その短文を投稿することができる.Slackのwebhookと互換性あり。（サブセット）
 
 ## 利用を始める
 
@@ -18,14 +18,14 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## 投稿を行う
 
-JSONの書式は、Slackのサブセット。curlを例にすると、以下の様なPOSTで実際にトゥート出来る。  
-いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切なトゥート本文が含まれていない場合等は`422`を返す。
+JSONの書式は、Slackのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
+いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切な投稿本文が含まれていない場合等は`422`を返す。
 
-### テキストのみのトゥート
+### テキストのみの投稿
 ```
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
-### 添付画像を含むトゥート
+### 添付画像を含む投稿
 attachments要素に注目。
 ```
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につかまれると、体力ゲージが減少していく。","attachments":[{"image_url": "https://image.example.com/image.png"}]}' https://mstdn.example.com/mulukhiya/webhook/xxxx

@@ -1,5 +1,5 @@
-## 対象トゥート
-- `#nowplaying Apple Musicの楽曲URL\n` パターンを含んだトゥート。
+## 対象とする投稿
+- `#nowplaying Apple Musicの楽曲URL\n` パターンを含んだ投稿。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能

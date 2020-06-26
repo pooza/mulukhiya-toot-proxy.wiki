@@ -1,5 +1,5 @@
-## 対象トゥート
-- iTunes Store/Apple Musicの楽曲URLを含んだトゥート。
+## 対象とする投稿
+- iTunes Store/Apple Musicの楽曲URLを含んだ投稿。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能

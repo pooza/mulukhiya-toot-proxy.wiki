@@ -1,6 +1,6 @@
-## 対象トゥート
-- URLが書かれているトゥート。
-- かつ、リンク先ページに以下のような、canonicalの記述があるトゥート。  
+## 対象とする投稿
+- URLが書かれている投稿。
+- かつ、リンク先ページに以下のような、canonicalの記述がある投稿。  
 ```
 <link rel="canonical" href="https://example.com/hoge">
 ```
