@@ -4,7 +4,6 @@
 
 ## 機能
 - 商品画像を添付。使用する画像の優先順位は、`Large`→`Medium`→`Small`の順。
-- [[/amazon/access_key|Amazonの設定項目#Amazonaccess_key]] [[/amazon/secret_key|Amazonの設定項目#Amazonsecret_key]]が設定されていない時等、最後に商品ページ上の画像を添付することを試みる。
 - Amazonが5回エラーを返してきたら、ユーザーには`502`を返す。
 
 ## コントローラーによる制約
