@@ -79,6 +79,7 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
   - [[WebhookImageHandler]]
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
+- [[お知らせ]]
 - [[webhook]]
 - [[操作]]
 - [[エンドポイント]]
