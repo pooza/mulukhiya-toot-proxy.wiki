@@ -1,5 +1,6 @@
 ## 対応API
 - POST /api/v1/statuses
+- POST /api/v1/statuses/:id/bookmark
 - POST /api/v1/media
 
 ## ハンドラへの制約
