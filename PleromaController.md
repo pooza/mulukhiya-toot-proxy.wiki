@@ -18,7 +18,7 @@
 ## その他の制約
 - 「お知らせ」対応は未実装。
 
-## nginxの設定
+## nginxの設定例
 [標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
 ```

@@ -20,7 +20,7 @@
 - 「お知らせ」対応は未実装。
 - [[webhook]]対応は未実装。
 
-## nginxの設定
+## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
 ```

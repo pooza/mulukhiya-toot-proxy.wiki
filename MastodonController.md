@@ -10,7 +10,7 @@
 ## ハンドラへの制約
 今のところなし。
 
-## nginxの設定
+## nginxの設定例
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
 に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
 
