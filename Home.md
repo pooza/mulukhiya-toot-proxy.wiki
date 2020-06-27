@@ -32,6 +32,7 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
   - [[タグ付けに関する設定項目]]
   - [[実況に関する設定項目]]
   - [[メディアファイルに関する設定項目]]
+- [[エージェントボット]]
 - [[ハッシュタグ辞書]]
   - [[公開されている辞書]]
 - [[番組表]]
@@ -79,7 +80,6 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
 - [[webhook]]
-- [[エージェントボット]]
 - [[操作]]
 - [[エンドポイント]]
 
