@@ -17,7 +17,7 @@
 - [[DropboxClippingCommandHandler]]
 
 ## その他の制約
-- 「お知らせ」対応は未実装。
+- [[お知らせ]]対応は未実装。
 - [[webhook]]対応は未実装。
 
 ## nginxの設定例
