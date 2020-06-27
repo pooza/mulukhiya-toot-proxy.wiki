@@ -1,7 +1,7 @@
 ## 設定例
 ```
 amazon:
-  associate_tag: hoge-22
+  associate_tag: hogefuga-22
   access_key: fugafuga
   secret_key: piyopiyo
   affiliate: true
@@ -23,4 +23,4 @@ amazon:
 
 - Amazonのアフィリエイトを使用する場合は `true` を指定。  
 - デフォルトは`false`、アフィリエイトを使用しない場合は指定不要。
-- URLの末尾に `/amazon/associate_tag` で設定したタグが、 `?tag=hogefuga` 形式で追加される。  
+- URLの末尾に `/amazon/associate_tag` で設定したタグが、上記の例で言えば `?tag=hogefuga-22` の形式で追加される。  
