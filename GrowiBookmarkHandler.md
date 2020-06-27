@@ -1,5 +1,5 @@
 ## 対象とする投稿
-- Mastodonで「ブックマーク」、Misskey/Dolphinで「お気に入り」された投稿
+- Mastodon/Pleromaで「ブックマーク」、Misskey/Dolphinで「お気に入り」された投稿
 - デフォルトではローカルの投稿のみ
 
 ## 機能

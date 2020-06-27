@@ -1,5 +1,5 @@
 ## 対象とする投稿
-- Mastodonで「ブックマーク」、Misskey/Dolphinで「お気に入り」された投稿
+- Mastodon/Pleromaで「ブックマーク」、Misskey/Dolphinで「お気に入り」された投稿
 
 ## 機能
 - 投稿をMarkdown形式で[[Dropbox]]に保存する。
