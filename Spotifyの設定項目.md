@@ -8,11 +8,11 @@ spotify:
 ## 詳細
 ### /spotify/client_id
 
-- SpotifyのClient IDを指定。  
+- SpotifyのClient IDを指定。
 
 ### /spotify/client_secret
 
-- SpotifyのClient Secretを指定。  
+- SpotifyのClient Secretを指定。
 
 ### /spotify/language
 

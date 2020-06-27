@@ -4,5 +4,5 @@
 - ユーザー情報の更新・保存は、[[UserConfigCommandHandler]]を通じて[[コマンドトゥート]]から行う。
 
 ## バックアップ
-[[UserConfigCommandHandler]]で設定された、ユーザー情報を含む。  
-少なくとも本番環境では、必ずバックアップする必要がある。
+- [[UserConfigCommandHandler]]で設定された、ユーザー情報を含む。
+- 少なくとも本番環境では、必ずバックアップする必要がある。
