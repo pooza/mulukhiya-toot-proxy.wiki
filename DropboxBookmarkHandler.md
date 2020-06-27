@@ -5,9 +5,6 @@
 - 投稿を[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## コントローラーによる制約
-- [[PleromaController]]対応は未実装
-
 ## スーパークラス
 [[BookmarkHandler]]
 
