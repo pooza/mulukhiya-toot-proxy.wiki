@@ -81,7 +81,6 @@ Mastodon / Misskey / Dolphin / Pleromaの投稿に対して、内容の更新等
 - [[webhook]]
 - [[操作]]
 - [[エンドポイント]]
-- [[制約]]
 
 ## その他
 - [[開発者連絡先]]
