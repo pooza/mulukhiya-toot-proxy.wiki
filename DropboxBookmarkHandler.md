@@ -2,7 +2,7 @@
 - Mastodonで「ブックマーク」、Misskey/Dolphinで「お気に入り」された投稿
 
 ## 機能
-- 投稿を[[Dropbox]]に保存する。
+- 投稿をMarkdown形式で[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
 ## スーパークラス
