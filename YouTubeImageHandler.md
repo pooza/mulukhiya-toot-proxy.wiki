@@ -8,7 +8,9 @@
 - サムネイルを添付。4サイズあるうち、大きなものから順に添付可能かを試す。
 
 ## コントローラーによる制約
-- [[MisskeyController]],[[DolphinController]]対応は未実装
+- [[MisskeyController]]対応は未実装
+- [[DolphinController]]対応は未実装
+- [[MeisskeyController]]対応は未実装
 
 ## アンダースコア名
 `you_tube_image`

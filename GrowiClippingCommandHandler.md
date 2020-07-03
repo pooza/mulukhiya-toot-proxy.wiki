@@ -10,6 +10,7 @@
 - [[DolphinController]]対応は未実装
 - [[MisskeyController]]対応は未実装
 - [[PleromaController]]対応は未実装
+- [[MeisskeyController]]対応は未実装
 
 ## アンダースコア名
 `growi_clipping_command`

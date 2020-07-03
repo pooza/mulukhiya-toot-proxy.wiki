@@ -9,6 +9,7 @@
 - [[DolphinController]]対応は未実装
 - [[MisskeyController]]対応は未実装
 - [[PleromaController]]対応は未実装
+- [[MeisskeyController]]対応は未実装
 
 ## 廃止予定機能機能
 デフォルトでは無効。有効にするには、[[設定ファイル]]に以下を記述。
