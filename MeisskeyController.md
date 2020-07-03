@@ -20,10 +20,8 @@
 
 ## その他の制約
 以下の機能は未実装、近日対応予定。
-- [[GrowiBookmarkHandler]]
-- [[DropboxBookmarkHandler]]
+- 「お気に入り」操作でのクリッピングは、メディアファイルに非対応。
 - [[お知らせ]]対応
-- MongoDBは、[公式のセットアップ手順](https://github.com/mei23/memo/blob/master/misskey/Setup-Ubuntu1804-Quick.md)にある通り、認証を行わない接続にのみ対応。
 
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
