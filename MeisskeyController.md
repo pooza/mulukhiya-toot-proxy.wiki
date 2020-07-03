@@ -16,7 +16,7 @@
 - [[DropboxClippingCommandHandler]]
 
 ## その他の制約
-- 「お気に入り」からのクリッピングは、近日対応予定。
+- 「お気に入り」からのクリッピング（[[GrowiBookmarkHandler]],[[DropboxBookmarkHandler]]）は、近日対応予定。
 - [[お知らせ]]対応は近日対応予定。
 - MongoDBは、[公式のセットアップ手順](https://github.com/mei23/memo/blob/master/misskey/Setup-Ubuntu1804-Quick.md)にある通り、認証を行わない接続にのみ対応。近日対応予定。
 
