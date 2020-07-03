@@ -1,17 +1,20 @@
-Dropboxを利用する為には、事前に[デベロッパサイト](https://www.dropbox.com/developers/apps)にて、
-- アプリの登録
-- アプリのアクセストークンを生成
+## 対象ハンドラ
+- [[DropboxBookmarkHandler]]
+- [[DropboxClippingCommandHandler]]
 
-の手順を実行する必要あり。
+## アプリケーションの登録
+Dropboxを利用する為には、事前に[デベロッパサイト](https://www.dropbox.com/developers/apps)にて、以下の手順を実行する必要あり。
+  - アプリの登録
+  - アプリのアクセストークンを生成
 
 ググれば多くの解説があるけど、例えばここ。
 https://gahaha.xyz/category1/dropboxdevelopergetaccesstoken.html
 
-アクセストークン取得後に、[[モロヘイヤHOME]]に登録。  
-または、以下の[[コマンドトゥート]]を実行。
-
+## 利用上の注意
+- 各ユーザーは事前に、[[モロヘイヤHOME]]から利用設定を行う必要がある。
+- 以下の様な[[コマンドトゥート]]を実行するのでも可。
 ```
 command: user_config
 dropbox:
-  token: hogefuga
+  token: aaaaaaa
 ```
