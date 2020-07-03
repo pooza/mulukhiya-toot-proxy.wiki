@@ -1,5 +1,5 @@
 拙作[tomato-toot](https://github.com/pooza/tomato-toot)からの移植。  
-webhookのURLに短文のPOSTを行うと、その短文を投稿することができる.Slackのwebhookと互換性あり。（サブセット）
+webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slackのwebhookと互換性あり。（サブセット）
 
 ## 利用を始める
 
