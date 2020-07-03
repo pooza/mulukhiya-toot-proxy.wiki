@@ -1,5 +1,5 @@
 ## 開き方
-設置先サーバの `/mulukhiya` を開く。  
+設置先インスタンスの `/mulukhiya` を開く。  
 例えばキュアスタ！なら、 https://precure.ml/mulukhiya 。
 
 ## 最初にやること
