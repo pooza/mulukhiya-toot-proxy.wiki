@@ -82,7 +82,7 @@
 ```
 
 ## 設定ファイルのサンプル
-- [[Misskeyの設定項目]]
+- [[めいすきーの設定項目]]
 ```
 environment: production
 controller: meisskey
