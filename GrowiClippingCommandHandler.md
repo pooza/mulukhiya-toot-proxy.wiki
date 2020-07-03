@@ -30,12 +30,12 @@ growi:
 ```
 
 ## コマンドトゥートの例
-- Google Chromeをお使いなら、[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)で[[コマンドトゥート]]を作成可能。
-
 ```
 command: growi_clipping
 url: https://mstdn.b-shock.org/web/statuses/101174949514000317
 ```
+- PC版Google Chromeと[[MastodonController]]という組み合わせなら、
+[mulukhiya-clipper](https://chrome.google.com/webstore/detail/mulukhiya-clipper/oepceckbkjbgobijplfknnoecefdiggm/related?hl=ja&authuser=0)で[[コマンドトゥート]]を作成可能。
 
 ## 関連する設定項目
 - [[/sidekiq/redis/dsn|Sidekiqの設定項目#sidekiqredisdsn]]
