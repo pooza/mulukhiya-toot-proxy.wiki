@@ -43,7 +43,7 @@ tags: null
 - `@relayctl@hashtag-relay.dtp-mstdn.jp`
 
 ## 他のハンドラとの関係
-- [[NowplayingHandler]]を基底とするハンドラが、アーティスト名をタグとして加えることがある。
+- 他の[[ハンドラ]]から、アーティスト名等のタグを受け取ることがある。
 
 ## 関連する設定項目
 - [[/tagging/default_tags|タグ付けに関する設定項目#taggingdefault_tags]]
