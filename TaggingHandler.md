@@ -5,7 +5,7 @@
 ## 機能
 - 投稿本文中に[[ハッシュタグ辞書]]に含まれたワードがあれば、本文末尾にそのタグを加える。  
   但し、アカウント名 `@pooza` 等は、タギングの対象に含まない。
-- 他のハンドラからハッシュタグを受け取った場合は、それを加える。
+- 他の[[ハンドラ]]からハッシュタグを受け取った場合は、それを加える。
 - 画像を添付された投稿には[[/tagging/attachment_tags/image|タグ付けに関する設定項目#taggingattachment_tagsimage]]で設定したタグを加える。
 - 動画を添付された投稿には[[/tagging/attachment_tags/video|タグ付けに関する設定項目#taggingattachment_tagsvideo]]で設定したタグを加える。
 - 楽曲を添付された投稿には[[/tagging/attachment_tags/audio|タグ付けに関する設定項目#taggingattachment_tagsaudio]]で設定したタグを加える。
