@@ -90,21 +90,24 @@ environment: production
 controller: meisskey
 meisskey:
   url: https://meisskey.example.com/
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-mongo:
-  dsn: mongo://localhost:27017/misskey
-sidekiq:
-  redis:
-    dsn: redis://localhost:6379/2
-  auth:
-    password: your_password
+handler:
+  tweet:
+    disable: false
 agent:
   test:
     token: hogehoge
   info:
     token: fugafuga
+mongo:
+  dsn: mongo://localhost:27017/misskey
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    password: your_password
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
@@ -147,5 +150,6 @@ tagging:
     - url: https://mstdn.example.com/dictionaries/dic4
       type: mecab
 crypt：
+  salt: your_salt
   password: your_password
 ```

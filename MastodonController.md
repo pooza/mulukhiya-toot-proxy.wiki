@@ -86,11 +86,18 @@ mastodon:
 handler:
   image_resize:
     pixel: 1920
+  tweet:
+    disable: false
 agent:
   test:
     token: hogehoge
   info:
     token: fugafuga
+postgres:
+  dsn: postgres://postgres@localhost:5432/mastodon
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
@@ -114,11 +121,6 @@ twitter:
     tags:
       - タグ1
       - タグ2
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-postgres:
-  dsn: postgres://postgres@localhost:5432/mastodon
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2

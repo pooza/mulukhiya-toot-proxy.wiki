@@ -83,21 +83,24 @@ environment: production
 controller: pleroma
 pleroma:
   url: https://pleroma.example.com/
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-postgres:
-  dsn: postgres://pleroma@localhost:5432/pleroma
-sidekiq:
-  redis:
-    dsn: redis://localhost:6379/2
-  auth:
-    password: your_password
+handler:
+  tweet:
+    disable: false
 agent:
   test:
     token: hogehoge
   info:
     token: fugafuga
+postgres:
+  dsn: postgres://pleroma@localhost:5432/pleroma
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    password: your_password
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
@@ -140,5 +143,6 @@ tagging:
     - url: https://mstdn.example.com/dictionaries/dic4
       type: mecab
 crypt：
+  salt: your_salt
   password: your_password
 ```

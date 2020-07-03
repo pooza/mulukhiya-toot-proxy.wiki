@@ -79,21 +79,24 @@ environment: production
 controller: dolphin
 dolphin:
   url: https://dolphin.example.com/
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-postgres:
-  dsn: postgres://dolphin@localhost:5432/dolphin
-sidekiq:
-  redis:
-    dsn: redis://localhost:6379/2
-  auth:
-    password: your_password
+handler:
+  tweet:
+    disable: false
 agent:
   test:
     token: hogehoge
   info:
     token: fugafuga
+postgres:
+  dsn: postgres://dolphin@localhost:5432/dolphin
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
+sidekiq:
+  redis:
+    dsn: redis://localhost:6379/2
+  auth:
+    password: your_password
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx
