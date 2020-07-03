@@ -53,6 +53,7 @@
   - [[MisskeyController]]
   - [[DolphinController]]
   - [[PleromaController]]
+  - [[MeisskeyController]]
 - [[ハンドラ]]
   - [[AmazonImageHandler]]
   - [[AmazonNowplayingHandler]]
