@@ -1,4 +1,4 @@
-[めいすきー](https://github.com/mei23/misskey)に対するコントローラー。
+[めいすきー](https://github.com/mei23/misskey)等、Misskey 10.xからのフォーク（MongoDBを使用したもの）に対するコントローラー。
 本家Misskey用は[[MisskeyController]]を参照。
 
 ## 対応API
