@@ -1,3 +1,5 @@
+[めいすきー](https://github.com/mei23/misskey)等、Misskey 10.xからのフォーク（MongoDBを使用したもの）に対しては、[[MeisskeyController]]を使用すること。
+
 ## 対応API
 - [POST /api/notes/create](https://misskey.kurume-nct.com/api-doc#operation/notes/create)
 - [POST /api/notes/favorites/create](https://misskey.kurume-nct.com/api-doc#operation/notes/favorites/create)
