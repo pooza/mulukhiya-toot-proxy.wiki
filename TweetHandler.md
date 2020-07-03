@@ -31,6 +31,9 @@ handler:
 - `pre_toot`
 - `post_toot`
 
+## ユーザー設定
+- 各ユーザーは事前に、[[モロヘイヤHOME]]から利用設定を行う必要がある。
+
 ## 他のハンドラとの関係
 - [[TaggingHandler]]の手前で実行している為、ツイートに対しては[[/twitter/status/tags|Twitterの設定項目#twitterstatustags]]で設定した独自のタグが付加される
 
