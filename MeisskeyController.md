@@ -1,5 +1,5 @@
 [めいすきー](https://github.com/mei23/misskey)に対するコントローラー。
-Misskey用は[[MisskeyController]]を参照。
+本家Misskey用は[[MisskeyController]]を参照。
 
 ## 対応API
 - [POST /api/notes/create](https://misskey.kurume-nct.com/api-doc#operation/notes/create)
