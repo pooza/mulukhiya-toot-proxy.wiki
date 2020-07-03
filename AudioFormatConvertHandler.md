@@ -6,9 +6,6 @@
 - MP3に変換。
 - 内部的にffmpegを実行している。この為、インスタンスで本来扱えないメディアタイプも変換され、扱えるようになる。
 
-## スーパークラス
-[[MediaConvertHandler]]
-
 ## アンダースコア名
 `audio_format_convert`
 

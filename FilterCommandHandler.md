@@ -9,9 +9,6 @@
 - [[DolphinController]]対応は未実装
 - [[PleromaController]]対応は未実装
 
-## スーパークラス
-[[CommandHandler]]
-
 ## アンダースコア名
 `filter_command`
 

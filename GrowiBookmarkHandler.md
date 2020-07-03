@@ -6,9 +6,6 @@
 - 外部サーバの投稿は、デフォルトではURLのみ保存。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## スーパークラス
-[[BookmarkHandler]]
-
 ## アンダースコア名
 `growi_bookmark`
 

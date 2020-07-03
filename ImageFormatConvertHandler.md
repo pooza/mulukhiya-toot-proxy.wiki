@@ -9,9 +9,6 @@
 - JPEGに変換。
 - 内部的にImageMagick（`convert`コマンド）を実行している。この為、インスタンスで本来扱えないメディアタイプも変換され、扱えるようになる。
 
-## スーパークラス
-[[MediaConvertHandler]]
-
 ## アンダースコア名
 `image_format_convert`
 

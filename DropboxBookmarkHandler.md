@@ -5,9 +5,6 @@
 - 投稿をMarkdown形式で[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## スーパークラス
-[[BookmarkHandler]]
-
 ## アンダースコア名
 `dropbox_bookmark`
 

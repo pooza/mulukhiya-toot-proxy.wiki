@@ -9,9 +9,6 @@
 - [[MisskeyController]]対応は未実装
 - [[DolphinController]]対応は未実装
 
-## スーパークラス
-[[ImageHandler]]
-
 ## アンダースコア名
 `itunes_image`
 

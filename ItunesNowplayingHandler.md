@@ -5,9 +5,6 @@
 ## 機能
 - iTunes Store内購入ページへのリンクを挿入。
 
-## スーパークラス
-[[NowplayingHandler]]
-
 ## アンダースコア名
 `itunes_nowplaying`
 

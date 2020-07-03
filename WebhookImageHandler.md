@@ -19,9 +19,6 @@
 ## コントローラーによる制約
 - [[DolphinController]]対応は未実装
 
-## スーパークラス
-[[Handler]]
-
 ## アンダースコア名
 `webhook_image`
 

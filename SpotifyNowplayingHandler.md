@@ -6,9 +6,6 @@
 - Spotifyの再生リンクを挿入。
 - アーティスト名は省略できるが、検索の精度が落ちる。可能な限り省略しないことを推奨。
 
-## スーパークラス
-[[NowplayingHandler]]
-
 ## アンダースコア名
 `spotify_nowplaying`
 

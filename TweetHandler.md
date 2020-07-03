@@ -24,9 +24,6 @@ handler:
     disable: false
 ```
 
-## スーパークラス
-[[Handler]]
-
 ## アンダースコア名
 `tweet`
 

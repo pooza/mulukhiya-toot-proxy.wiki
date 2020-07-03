@@ -6,9 +6,6 @@
 - Amazonでの曲名、アーティスト名を追記。
 - そのトラックが存在しない場合等は、`502`を返す。
 
-## スーパークラス
-[[NowplayingHandler]]
-
 ## アンダースコア名
 `amazon_url_nowplaying`
 

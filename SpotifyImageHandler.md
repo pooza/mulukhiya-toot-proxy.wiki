@@ -18,9 +18,6 @@ handler:
     disable: false
 ```
 
-## スーパークラス
-[[ImageHandler]]
-
 ## アンダースコア名
 `spotify_image`
 

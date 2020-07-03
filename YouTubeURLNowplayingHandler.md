@@ -6,9 +6,6 @@
 ## 機能
 - YouTubeでの動画タイトル、チャンネル名を追記。
 
-## スーパークラス
-[[NowplayingHandler]]
-
 ## アンダースコア名
 `you_tube_url_nowplaying`
 

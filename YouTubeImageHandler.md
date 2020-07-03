@@ -10,9 +10,6 @@
 ## コントローラーによる制約
 - [[MisskeyController]],[[DolphinController]]対応は未実装
 
-## スーパークラス
-[[ImageHandler]]
-
 ## アンダースコア名
 `you_tube_image`
 

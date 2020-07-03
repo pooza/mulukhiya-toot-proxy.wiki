@@ -18,9 +18,6 @@ amazon:
   affiliate: false
 ```
 
-## スーパークラス
-[[URLHandler]]
-
 ## アンダースコア名
 `amazon_url`
 
