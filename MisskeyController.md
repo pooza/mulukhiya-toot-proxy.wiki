@@ -14,7 +14,7 @@
   - `pre_upload`
   - `post_upload`
   - `post_bookmark`
-- [[FilterCommandHandler]]（Misskeyにフィルタ機能が存在しない為）
+- [[FilterCommandHandler]]
 - [[GrowiClippingCommandHandler]]
 - [[DropboxClippingCommandHandler]]
 
