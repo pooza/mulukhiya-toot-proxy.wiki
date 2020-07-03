@@ -12,6 +12,13 @@
   - `pre_upload`
   - `post_upload`
 - [[FilterCommandHandler]]
+- [[GrowiClippingCommandHandler]]
+- [[DropboxClippingCommandHandler]]
+
+## その他の制約
+- 「お気に入り」からのクリッピングは、近日対応予定。
+- [[お知らせ]]対応は近日対応予定。
+- MongoDBは、[公式のセットアップ手順](https://github.com/mei23/memo/blob/master/misskey/Setup-Ubuntu1804-Quick.md)にある通り、認証を行わない接続にのみ対応。近日対応予定。
 
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
@@ -78,14 +85,14 @@
 - [[Misskeyの設定項目]]
 ```
 environment: production
-controller: misskey
-misskey:
-  url: https://misskey.example.com/
+controller: meisskey
+meisskey:
+  url: https://meisskey.example.com/
 user_config:
   redis:
     dsn: redis://localhost:6379/1
-postgres:
-  dsn: postgres://misskey@localhost:5432/misskey
+mongo:
+  dsn: mongo://localhost:27017/misskey
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2
