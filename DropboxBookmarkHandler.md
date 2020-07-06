@@ -6,9 +6,6 @@
 - 投稿をMarkdown形式で[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## コントローラーによる制約
-- [[MeisskeyController]]では、メディアファイルの扱いが未実装。
-
 ## アンダースコア名
 `dropbox_bookmark`
 
