@@ -18,11 +18,6 @@
 - [[GrowiClippingCommandHandler]]
 - [[DropboxClippingCommandHandler]]
 
-## その他の制約
-以下の機能は未実装、近日対応予定。
-- 「お気に入り」操作でのクリッピングは、メディアファイルに非対応。
-- [[お知らせ]]対応
-
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
