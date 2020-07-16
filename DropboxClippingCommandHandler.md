@@ -5,12 +5,6 @@
 - [[コマンドトゥート]]に記述された公開投稿を、Markdown形式で[[Dropbox]]に保存する。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## コントローラーによる制約
-- [[DolphinController]]対応は未実装
-- [[MisskeyController]]対応は未実装
-- [[PleromaController]]対応は未実装
-- [[MeisskeyController]]対応は未実装
-
 ## アンダースコア名
 `dropbox_clipping_command`
 
