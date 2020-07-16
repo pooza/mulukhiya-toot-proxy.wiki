@@ -12,9 +12,7 @@
   - `pre_upload`
   - `post_upload`
   - `post_bookmark`
-- [[FilterCommandHandler]]（Dolphinにフィルタ機能が存在しない為）
-- [[GrowiClippingCommandHandler]]
-- [[DropboxClippingCommandHandler]]
+- [[FilterCommandHandler]]
 
 ## その他の制約
 - [[お知らせ]]対応は未実装。
