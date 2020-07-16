@@ -6,12 +6,6 @@
 - デフォルトでは、外部インスタンスの投稿はURLのみ保存。
 - [[Sidekiq]]にて非同期処理を行う。
 
-## コントローラーによる制約
-- [[DolphinController]]対応は未実装
-- [[MisskeyController]]対応は未実装
-- [[PleromaController]]対応は未実装
-- [[MeisskeyController]]対応は未実装
-
 ## アンダースコア名
 `growi_clipping_command`
 
