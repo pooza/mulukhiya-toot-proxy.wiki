@@ -5,6 +5,7 @@
 - POST /api/v1/statuses/:id/bookmark
 - [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
 - POST /api/v2/media
+- PUT /api/v1/media/:id
 - GET /api/v2/search
 
 ## ハンドラへの制約
