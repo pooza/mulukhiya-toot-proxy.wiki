@@ -4,6 +4,7 @@
   - `image/jpeg`
   - `image/gif`
   - アルファチャンネルを含む画像
+- [[MastodonController]]では、動画のサムネイルも対象に含まれる。
 
 ## 機能
 - JPEGに変換。

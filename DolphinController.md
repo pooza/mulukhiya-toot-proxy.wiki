@@ -11,7 +11,8 @@
   - `post_toot`
   - `pre_upload`
   - `post_upload`
-  - `post_bookmark`
+  - `pre_thumbnail`
+  - `pre_thumbnail`
 - [[FilterCommandHandler]]
 
 ## その他の制約

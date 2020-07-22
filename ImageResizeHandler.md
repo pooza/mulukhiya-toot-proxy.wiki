@@ -1,6 +1,7 @@
 ## 対象メディアファイル
 - メディアタイプが`image`で始まる。
 - 長辺が[[/handler/image_resize/pixel|メディアファイルに関する設定項目#handlerimageresizepixel]]で指定したピクセル（デフォルトは`1280`）より長い。
+- [[MastodonController]]では、動画のサムネイルも対象に含まれる。
 
 ## 機能
 - 長辺が[[/handler/image_resize/pixel|メディアファイルに関する設定項目#handlerimageresizepixel]]で指定したピクセル（デフォルトは`1280`）になる様に縮小。

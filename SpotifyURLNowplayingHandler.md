@@ -1,11 +1,11 @@
 ## 対象とする投稿
-- `#nowplaying Spotifyの楽曲URL\n` パターンを含む投稿。
+- `#nowplaying Spotifyの楽曲またはアルバムのURL\n` パターンを含む投稿。
 - [[ShortenedURLHandler]]が有効ならば、`spoti.fi`の短縮URLでも可。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
-- Spotifyでの曲名、アーティスト名を追記。
-- そのトラックが存在しない場合等は、`502`を返す。
+- Spotifyでの曲名（またはアルバム名）、アーティスト名を追記。
+- そのトラックやアルバムが存在しない場合等は、`502`を返す。
 
 ## アンダースコア名
 `spotify_url_nowplaying`

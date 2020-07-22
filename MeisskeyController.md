@@ -14,6 +14,8 @@
   - `post_toot`
   - `pre_upload`
   - `post_upload`
+  - `pre_thumbnail`
+  - `pre_thumbnail`
 - [[FilterCommandHandler]]
 
 ## nginxの設定例
