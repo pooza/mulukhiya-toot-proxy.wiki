@@ -15,3 +15,4 @@
 
 ## 対象イベント
 - `pre_upload`
+- `pre_thumbnail`
