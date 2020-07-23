@@ -12,6 +12,7 @@
 
 ## 対象イベント
 - `pre_upload`
+- `pre_thumbnail`
 
 ## 関連する設定項目
 - [[/handler/image_resize/pixel|メディアファイルに関する設定項目#handlerimageresizepixel]]
