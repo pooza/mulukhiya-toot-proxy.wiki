@@ -87,6 +87,7 @@
   - [[YouTubeURLNowplayingHandler]]
 - [[お知らせ]]
 - [[webhook]]
+- [[タグフィード]]
 - [[操作]]
 - [[エンドポイント]]
 
