@@ -1,5 +1,5 @@
 ## 対象とする投稿
-- `#nowplaying Spotifyの楽曲またはアルバムのURL\n` パターンを含む投稿。
+- `#nowplaying Spotifyの楽曲（またはアルバム）のURL\n` パターンを含む投稿。
 - [[ShortenedURLHandler]]が有効ならば、`spoti.fi`の短縮URLでも可。
 - [[コマンドトゥート]]は対象外。
 
