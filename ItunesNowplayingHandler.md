@@ -1,9 +1,9 @@
 ## 対象とする投稿
-- 本文中に `#nowplaying アーティスト名 曲名\n` パターンを含んだ投稿。
+- 本文中に `#nowplaying アーティスト名 トラック名\n` パターンを含んだ投稿。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
-- iTunes Store内購入ページへのリンクを挿入。
+- iTunes Store / Apple MusicのトラックURLを挿入。
 
 ## アンダースコア名
 `itunes_nowplaying`

@@ -1,5 +1,5 @@
 ## 対象とする投稿
-- 本文中にiTunes / Apple Musicの楽曲（またはアルバム）URLがある投稿。
+- 本文中にiTunes Store / Apple Musicのトラック（またはアルバム）URLがある投稿。
 - [[コマンドトゥート]]は対象外。
 
 ## 機能
