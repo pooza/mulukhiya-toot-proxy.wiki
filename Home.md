@@ -29,6 +29,7 @@
   - [[iTunesの設定項目]]
   - [[YouTubeの設定項目]]
   - [[Twitterの設定項目]]
+  - [[Annictの設定項目]]
   - [[Mastodonの設定項目]]
   - [[Misskeyの設定項目]]
   - [[Dolphinの設定項目]]
