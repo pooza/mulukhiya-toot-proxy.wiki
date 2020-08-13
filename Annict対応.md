@@ -8,6 +8,6 @@
 ## 設定
 
 - Annictに対し、[アプリケーション登録](https://annict.jp/oauth/applications)を行う。
-  - リダイレクトURIは `urn:ietf:wg:oauth:2.0:oob` で。
+  - リダイレクトURIは、今のところ `urn:ietf:wg:oauth:2.0:oob` で。
 - [[Annictの設定項目]]に対し、設定を行う。
 - ユーザー側も、[[モロヘイヤHOME]]にて設定が必要。
