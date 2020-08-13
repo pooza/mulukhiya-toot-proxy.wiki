@@ -86,6 +86,7 @@
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
 - [[お知らせ]]
+- [[Annict対応]]
 - [[webhook]]
 - [[タグフィード]]
 - [[操作]]
