@@ -1,6 +1,6 @@
 ## 対象メディアファイル
 - animated WebP等、アニメーションを含む画像。
-- メディアタイプが image/png または image/webp 。
+- メディアタイプが `image/png` または `image/webp` 。
 
 ## 機能
 - アニメーションgifに変換。
