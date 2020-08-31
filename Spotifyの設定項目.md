@@ -1,8 +1,9 @@
 ## 設定例
 ```
 spotify:
-  client_id: hoge
-  client_secret: fuga
+  client:
+    id: hoge
+    secret: fuga
   language: ja,en-US;q=0.9,en;q=0.8
 ```
 ## 詳細
