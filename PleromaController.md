@@ -2,6 +2,7 @@
 - POST /api/v1/statuses
 - POST /api/v1/statuses/:id/bookmark
 - POST /api/v1/media
+- POST /api/v1/pleroma/chats/:chat_id/messages
 
 ## ハンドラへの制約
 以下の[[ハンドラ]]は実行できない。
@@ -59,6 +60,19 @@
       proxy_pass http://localhost:3008;
     }
   }
+  location ~ ^/api/v1/pleroma/chats/[a-zA-Z0-9]+/messages$ {
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_set_header Host $http_host;
+    set $test "${request_method}${http_x_mulukhiya}";
+    if ($test = 'POST') {
+      proxy_pass http://localhost:3008;
+    }
+    if ($test != 'POST') {
+      proxy_pass http://localhost:4000;
+    }
+  }
   location ^~ /mulukhiya {
     proxy_http_version 1.1;
     proxy_set_header Upgrade $http_upgrade;
@@ -112,8 +126,9 @@ amazon:
   secret_key: piyo
   affiliate: true
 spotify:
-  client_id: hoge
-  client_secret: fuga
+  client:
+    id: hoge
+    secret: fuga
 google:
   api:
     key: xxxxx

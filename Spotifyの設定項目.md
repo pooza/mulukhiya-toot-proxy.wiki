@@ -6,11 +6,11 @@ spotify:
   language: ja,en-US;q=0.9,en;q=0.8
 ```
 ## 詳細
-### /spotify/client_id
+### /spotify/client/id
 
 - SpotifyのClient IDを指定。
 
-### /spotify/client_secret
+### /spotify/client/secret
 
 - SpotifyのClient Secretを指定。
 

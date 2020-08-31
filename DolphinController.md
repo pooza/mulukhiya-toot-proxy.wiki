@@ -18,57 +18,58 @@
 ## その他の制約
 - [[お知らせ]]対応は未実装。
 - [[webhook]]対応は未実装。
+- チャット対応は未実装。
 
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
 同一ホストにモロヘイヤを置く想定で。
 ```
-    location = /api/notes/create {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_http_version 1.1;
-      proxy_redirect off;
+  location = /api/notes/create {
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_http_version 1.1;
+    proxy_redirect off;
 
-      if ($http_x_mulukhiya != '') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($http_x_mulukhiya = '') {
-        proxy_pass http://localhost:3008;
-      }
+    if ($http_x_mulukhiya != '') {
+      proxy_pass http://localhost:3000;
     }
-    location = /api/drive/files/create {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_http_version 1.1;
-      proxy_redirect off;
-      if ($http_x_mulukhiya != '') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($http_x_mulukhiya = '') {
-        proxy_pass http://localhost:3008;
-      }
-    }
-    location = /api/notes/favorites/create {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_http_version 1.1;
-      proxy_redirect off;
-      if ($http_x_mulukhiya != '') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($http_x_mulukhiya = '') {
-        proxy_pass http://localhost:3008;
-      }
-    }
-    location ^~ /mulukhiya {
+    if ($http_x_mulukhiya = '') {
       proxy_pass http://localhost:3008;
     }
+  }
+  location = /api/drive/files/create {
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_http_version 1.1;
+    proxy_redirect off;
+    if ($http_x_mulukhiya != '') {
+      proxy_pass http://localhost:3000;
+    }
+    if ($http_x_mulukhiya = '') {
+      proxy_pass http://localhost:3008;
+    }
+  }
+  location = /api/notes/favorites/create {
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_http_version 1.1;
+    proxy_redirect off;
+    if ($http_x_mulukhiya != '') {
+      proxy_pass http://localhost:3000;
+    }
+    if ($http_x_mulukhiya = '') {
+      proxy_pass http://localhost:3008;
+    }
+  }
+  location ^~ /mulukhiya {
+    proxy_pass http://localhost:3008;
+  }
 ```
 
 ## 設定ファイルのサンプル
@@ -106,8 +107,9 @@ amazon:
   secret_key: piyo
   affiliate: true
 spotify:
-  client_id: hoge
-  client_secret: fuga
+  client:
+    id: hoge
+    secret: fuga
 google:
   api:
     key: xxxxx

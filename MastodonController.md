@@ -8,83 +8,83 @@
 - PUT /api/v1/media/:id
 - GET /api/v2/search
 
-## ハンドラへの制約
-今のところなし。
+## その他の制約
+- チャット対応は未実装。
 
 ## nginxの設定例
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
 に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
 
 ```
-    location ~ ^/api/v[0-9]+/(statuses|media|search)$ {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_set_header Proxy "";
-      proxy_pass_header Server;
-      proxy_buffering off;
-      proxy_redirect off;
-      proxy_http_version 1.1;
-      proxy_set_header Upgrade $http_upgrade;
-      proxy_set_header Connection $connection_upgrade;
-      tcp_nodelay on;
+  location ~ ^/api/v[0-9]+/(statuses|media|search)$ {
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header Proxy "";
+    proxy_pass_header Server;
+    proxy_buffering off;
+    proxy_redirect off;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection $connection_upgrade;
+    tcp_nodelay on;
 
-      if ($http_x_mulukhiya != '') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($http_x_mulukhiya = '') {
-        proxy_pass http://localhost:3008;
-      }
+    if ($http_x_mulukhiya != '') {
+      proxy_pass http://localhost:3000;
     }
-    location ~ ^/api/v[0-9]+/statuses/[0-9]+/(favourite|reblog|bookmark)$ {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_set_header Proxy "";
-      proxy_pass_header Server;
-      proxy_buffering off;
-      proxy_redirect off;
-      proxy_http_version 1.1;
-      proxy_set_header Upgrade $http_upgrade;
-      proxy_set_header Connection $connection_upgrade;
-      tcp_nodelay on;
-
-      if ($http_x_mulukhiya != '') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($http_x_mulukhiya = '') {
-        proxy_pass http://localhost:3008;
-      }
-    }
-    location ~ ^/api/v[0-9]+/media/[0-9]+$ {
-      proxy_pass_header Server;
-      set $test "${request_method}${http_x_mulukhiya}";
-      if ($test ~* '^PUT.+') {
-        proxy_pass http://localhost:3000;
-      }
-      if ($test = 'PUT') {
-        proxy_pass http://localhost:3008;
-      }
-      if ($test ~* '^(GET|POST)') {
-        proxy_pass http://localhost:3000;
-      }
-    }
-    location ^~ /mulukhiya {
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto $scheme;
-      proxy_set_header Host $http_host;
-      proxy_redirect off;
+    if ($http_x_mulukhiya = '') {
       proxy_pass http://localhost:3008;
     }
-    location ^~ /auth/twitter {
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto $scheme;
-      proxy_set_header Host $http_host;
-      proxy_redirect off;
+  }
+  location ~ ^/api/v[0-9]+/statuses/[0-9]+/(favourite|reblog|bookmark)$ {
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header Proxy "";
+    proxy_pass_header Server;
+    proxy_buffering off;
+    proxy_redirect off;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection $connection_upgrade;
+    tcp_nodelay on;
+
+    if ($http_x_mulukhiya != '') {
+      proxy_pass http://localhost:3000;
+    }
+    if ($http_x_mulukhiya = '') {
       proxy_pass http://localhost:3008;
     }
+  }
+  location ~ ^/api/v[0-9]+/media/[0-9]+$ {
+    proxy_pass_header Server;
+    set $test "${request_method}${http_x_mulukhiya}";
+    if ($test ~* '^PUT.+') {
+      proxy_pass http://localhost:3000;
+    }
+    if ($test = 'PUT') {
+      proxy_pass http://localhost:3008;
+    }
+    if ($test ~* '^(GET|POST)') {
+      proxy_pass http://localhost:3000;
+    }
+  }
+  location ^~ /mulukhiya {
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Host $http_host;
+    proxy_redirect off;
+    proxy_pass http://localhost:3008;
+  }
+  location ^~ /auth/twitter {
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Host $http_host;
+    proxy_redirect off;
+    proxy_pass http://localhost:3008;
+  }
 ```
 
 ## 設定ファイルのサンプル
@@ -122,8 +122,9 @@ amazon:
   secret_key: piyo
   affiliate: true
 spotify:
-  client_id: hoge
-  client_secret: fuga
+  client:
+    id: hoge
+    secret: fuga
 google:
   api:
     key: xxxxx
