@@ -5,7 +5,7 @@ twitter:
     key: xxxxx
     secret: xxxxx
   status:
-    tags:
+    default_tags:
       - タグ1
       - タグ2
 ```
@@ -18,6 +18,6 @@ twitter:
 
 - コンシューマシークレットを指定。
 
-### /twitter/status/tags
+### /twitter/status/default_tags
 
 - [[TweetHandler]]使用時、ツイート時に付加するハッシュタグを配列で。
