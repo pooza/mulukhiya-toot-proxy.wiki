@@ -14,16 +14,15 @@
 本文中の「キュア！」は、「トゥート」と読み替えてください。
 
 - [[モロヘイヤHOME]]
+- [URL置換](https://blog.precure.ml/articles/URL%E7%BD%AE%E6%8F%9B/)
+- [自動的に挿入されるハッシュタグ](https://blog.precure.ml/articles/%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E6%8C%BF%E5%85%A5%E3%81%95%E3%82%8C%E3%82%8B%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%B0/)
+- [メディアファイル置換](https://blog.precure.ml/articles/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E7%BD%AE%E6%8F%9B/)
 - [Twitter連携](https://blog.precure.ml/articles/Twitter%E9%80%A3%E6%90%BA/)
-- [クリッピング](https://blog.precure.ml/articles/%E3%82%AF%E3%83%AA%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/)
 - [Amazon対応](https://blog.precure.ml/articles/Amazon%E5%AF%BE%E5%BF%9C/)
 - [Annict対応](https://blog.precure.ml/articles/Annict%E5%AF%BE%E5%BF%9C/)
+- [クリッピング](https://blog.precure.ml/articles/%E3%82%AF%E3%83%AA%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/)
 - [NowPlaying対応](https://blog.precure.ml/articles/NowPlaying/)
-- [自動的に挿入されるハッシュタグ](https://blog.precure.ml/articles/%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E6%8C%BF%E5%85%A5%E3%81%95%E3%82%8C%E3%82%8B%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%B0/)
 - [Slack互換webhook](https://blog.precure.ml/articles/Slack%E4%BA%92%E6%8F%9Bwebhook/)
-- [メディアファイル置換](https://blog.precure.ml/articles/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E7%BD%AE%E6%8F%9B/)
-- [モロヘイヤHOME](https://blog.precure.ml/articles/%E3%83%A2%E3%83%AD%E3%83%98%E3%82%A4%E3%83%A4HOME/)
-- [URL置換](https://blog.precure.ml/articles/URL%E7%BD%AE%E6%8F%9B/)
 
 ## 管理者向け
 ### セットアップ
