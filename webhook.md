@@ -96,7 +96,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
     },
     {
       "type": "image",
-      "image_url": "https://image.example.com/image.png",
+      "image_url": "https://image.example.com/image.png"
     }
   ]
 }
