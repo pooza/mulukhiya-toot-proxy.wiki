@@ -30,3 +30,74 @@ attachments要素に注目。
 ```
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につかまれると、体力ゲージが減少していく。","attachments":[{"image_url": "https://image.example.com/image.png"}]}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
+
+## ペイロード詳細
+
+### 通常形式
+```
+{
+  "spoiler_text": "ネタバレ注意",
+  "text": "つかみ男につかまれると、体力ゲージが減少していく。",
+  "attachments": [
+    {
+      "image_url": "https://image.example.com/image.png"
+    }
+  ]
+}
+```
+- 通常用途にはこちらを推奨。
+- `attachments` や `spoiler_text` は省略可能。
+
+### Slackのblocks形式
+元々の仕様 https://api.slack.com/reference/messaging/payload
+
+これが、画像とCWを含むミニマム。
+```
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "ネタバレ注意"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "plain_text",
+        "text": "つかみ男につかまれると、体力ゲージが減少していく。"
+      }
+    },
+    {
+      "type": "image",
+      "image_url": "https://image.example.com/image.png",
+      "alt_text": "title image"
+    }
+  ]
+}
+```
+
+モロヘイヤでは、省略して良い。
+```
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "text": "ネタバレ注意"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "text": "つかみ男につかまれると、体力ゲージが減少していく。"
+      }
+    },
+    {
+      "type": "image",
+      "image_url": "https://image.example.com/image.png",
+    }
+  ]
+}
+```
