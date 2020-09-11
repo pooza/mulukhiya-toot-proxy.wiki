@@ -78,7 +78,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 }
 ```
 
-モロヘイヤでは、省略して良い。
+モロヘイヤでは、ここまで省略して良い。
 ```
 {
   "blocks": [
