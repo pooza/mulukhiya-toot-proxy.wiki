@@ -11,7 +11,7 @@
 以下の設定を行うと、GROWIからの通知をモロヘイヤで受け取ることができる。
 
 ### Slack configurationタブ
-- `Webhook URL` に、モロヘイヤの[[webhook]] URLを設定。
+- `Webhook URL` に、モロヘイヤの[[webhook]] URLを設定。リンク表記がMarkdown形式なので、Misskeyかめいすきー推奨。
 - `Slack アプリより Incoming Webhook を優先する` は、恐らくチェックしたほうがよい。
 
 ### Global notificationタブ
