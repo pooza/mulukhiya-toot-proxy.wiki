@@ -3,12 +3,12 @@
 - [[GrowiClippingCommandHandler]]
 
 ## サーバを用意する
-- [GROWI.cloud](https://growi.cloud/)から、安価なGROWIサーバ借りることができる様になった。
+- [GROWI.cloud](https://growi.cloud/)で、安価なGROWIサーバを借りることができる様になった。
 - クラウド版の利用を強くお勧めしたい。
 
 ## 通知設定
 
-GROWIに以下の設定を行うと、GROWIからの通知をモロヘイヤで受け取ることができる。
+GROWIに以下の通知設定を行うと、GROWIからの通知をモロヘイヤで受け取ることができる。
 
 ### Slack configurationタブ
 - `Webhook URL` に、モロヘイヤの[[webhook]] URLを設定。
@@ -17,7 +17,7 @@ GROWIに以下の設定を行うと、GROWIからの通知をモロヘイヤで�
 
 ### Global notificationタブ
 - 通知設定を以下の設定で追加。
-  - `トリガーパス` は `/mulukhiya/*` か `/mulukhiya/youraccount/*` で。
+  - `トリガーパス` は `/mulukhiya/*` か `/mulukhiya/your_account/*` で。
   - `通知先` は `Slack`。
   - チャンネル名は適当に `test` とでも。（モロヘイヤはこの設定を無視するので）
   - `トリガーイベント` はお好みに合わせて。
