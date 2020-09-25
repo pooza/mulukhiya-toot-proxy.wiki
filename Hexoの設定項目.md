@@ -14,7 +14,7 @@ worker:
 ### /handler/hexo_announcement/path
 - [[お知らせ]]の下書きを保存するディレクトリを指定。
 - [[Hexo]]の`_drafts`ディレクトリを指定するとよい。
-- 先頭が`/`ではないパスは、モロヘイヤのインストール先を起点とした相対パスとする。デフォルトは`tmp/announcements`。
+- 先頭が`/`ではないパスは、モロヘイヤのインストール先を起点とした相対パスとする。
 - `/`から始まっているパスは、絶対パスとする。
 
 ### /handler/hexo_announcement/category
