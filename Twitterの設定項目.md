@@ -21,3 +21,8 @@ twitter:
 ### /twitter/status/default_tags
 
 - [[TweetHandler]]使用時、ツイート時に付加するハッシュタグを配列で。
+
+### /twitter/status/appendable_tags
+
+- 配列で指定。
+- デフォルトは `実況` のみ。もし、ユーザーの固定タグに `#実況` タグが含まれていたら、ツイート末尾に `#実況タグ`を含める。

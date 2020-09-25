@@ -9,7 +9,7 @@
 - 投稿の内容がTwitterにツイートされる。
 - ツイートの字数に収まる様に、エリプサイズが行われる。
 - 末尾に[[/twitter/status/default_tags|Twitterの設定項目#twitterstatusdefault_tags]]で指定したタグが加えられる。
-- [[ユーザー任意の固定タグ|TaggingHandler#ユーザー設定]]の中に `#実況` が含まれる場合は、それを追加。
+- [[ユーザー任意の固定タグ|TaggingHandler#ユーザー設定]]の中に `#実況` が（正確には、 [[/twitter/status/appendable_tags|Twitterの設定項目#twitterstatusappendable_tags]]の内容が）含まれる場合は、それを追加。
 - 末尾にその投稿へのリンクが加えられる。
 - ツイートは[[Sidekiq]]で非同期に実行する。失敗しても、何度かはリトライする。
   - ツイート失敗の原因が、アカウント凍結のような長期にわたるものである場合、投稿は単に破棄され、ツイートされない。
