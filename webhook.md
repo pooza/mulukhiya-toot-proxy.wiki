@@ -49,7 +49,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 - `attachments` や `spoiler_text` は省略可能。
 
 ### Slackのblocks形式
-Slackとの互換性の為に、通常の形式とは別にこちらも利用可。
+Slackとの互換性の為に、通常の形式とは別にこちらも利用可。  
 元々の仕様 https://api.slack.com/reference/messaging/payload
 
 これが、画像とCWを含むミニマム。
