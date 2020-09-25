@@ -1,12 +1,10 @@
 ## 設定例
 
 ```
-worker:
-  announcement:
-    local_clipping:
-      enable: true
-      path: /usr/local/hexo/source/_drafts
-      category: ニュース
+handler:
+  hexo_announcement:
+    path: /usr/local/hexo/source/_drafts
+    category: ニュース
 ```
 
 ## 詳細
