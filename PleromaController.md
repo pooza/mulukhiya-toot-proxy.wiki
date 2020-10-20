@@ -17,9 +17,9 @@
 - [[FilterCommandHandler]]
 
 ## その他の制約
-- [[お知らせ]]対応は未実装。
-- [[タグフィード]]対応は未実装。
-- [[メディアカタログ]]対応は未実装。
+- [[お知らせ]]には非対応。
+- [[タグフィード]]には非対応。
+- [[メディアカタログ]]には非対応。
 
 ## nginxの設定例
 [標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
