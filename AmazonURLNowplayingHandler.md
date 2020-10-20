@@ -6,6 +6,14 @@
 - Amazonでのトラック名、アーティスト名を追記。
 - そのトラックが存在しない場合等は、`502`を返す。
 
+## 実験的機能
+デフォルトでは無効。有効にするには、[[設定ファイル]]に以下を記述。
+```
+handler:
+  amazon_url_nowplaying:
+    disable: false
+```
+
 ## アンダースコア名
 `amazon_url_nowplaying`
 
