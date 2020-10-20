@@ -16,10 +16,10 @@
 - [[FilterCommandHandler]]
 
 ## その他の制約
-- [[お知らせ]]対応は未実装。
-- [[webhook]]対応は未実装。
-- [[メディアカタログ]]対応は未実装。
-- チャット対応は未実装。
+- [[お知らせ]]には非対応。
+- [[webhook]]には非対応。
+- [[メディアカタログ]]には非対応。
+- チャットには非対応。
 
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
