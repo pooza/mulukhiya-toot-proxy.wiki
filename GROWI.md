@@ -1,10 +1,6 @@
-## 対象ハンドラ
-- [[GrowiBookmarkHandler]]
-- [[GrowiClippingCommandHandler]]
-
 ## サーバを用意する
 - [GROWI.cloud](https://growi.cloud/)で、安価なGROWIサーバを借りることができる様になった。
-- クラウド版の利用を強くお勧めしたい。
+- 以前は自分でサーバを立てるしかなかったが、クラウド版の利用をお勧めしたい。
 
 ## 通知設定
 
@@ -26,5 +22,4 @@ GROWIに以下の通知設定を行うと、GROWIからの通知をモロヘイ�
 
 ## 利用上の注意
 - 現状、設定値 __Line Breakを有効にする__ をオンで運用する想定。
-- [GROWI.cloud](https://growi.cloud/)以外の環境で再現しない不具合への対応は、難しい場合がある。
-- 開発者自身は、もうGROWIの運用を行っていない。
+- [GROWI.cloud](https://growi.cloud/)以外の環境で再現しない不具合への対応は、難しい場合がある。開発者自身はもう、自分のサーバでGROWIの運用を行っていない。
