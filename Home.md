@@ -72,6 +72,7 @@
   - [[AmazonURLHandler]]
   - [[AmazonURLNowplayingHandler]]
   - [[AudioFormatConvertHandler]]
+  - [[BandaiChannelImageHandler]]
   - [[CanonicalURLHandler]]
   - [[DropboxAnnouncementHandler]]
   - [[DropboxBookmarkHandler]]
