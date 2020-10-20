@@ -9,7 +9,7 @@
 - GET /api/v2/search
 
 ## その他の制約
-- Mastodonはチャットに非対応。
+- チャットには非対応。
 
 ## nginxの設定例
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
