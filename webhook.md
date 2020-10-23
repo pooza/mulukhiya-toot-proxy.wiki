@@ -1,5 +1,5 @@
 拙作[tomato-shrieker](https://github.com/pooza/tomato-shrieker)からの移植。  
-webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slackのwebhookと互換性あり。（サブセット）
+webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Incoming Webhookと下位互換。
 
 ## 利用を始める
 
@@ -18,7 +18,7 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## 投稿を行う
 
-JSONの書式は、Slackのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
+JSONの書式は、Slack Incoming Webhookのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
 いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切な投稿本文が含まれていない場合等は`422`を返す。
 
 ### テキストのみの投稿
@@ -48,38 +48,11 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 - 通常用途にはこちらを推奨。
 - `attachments` や `spoiler_text` は省略可能。
 
-### Slackのblocks形式
-Slackとの互換性の為に、通常の形式とは別にこちらも利用可。  
+### Slack Incoming Webhookのblocks形式
+Slack Incoming Webhookとの互換性の為に、通常の形式とは別にこちらも利用可。  
 元々の仕様 https://api.slack.com/reference/messaging/payload
 
-これが、画像とCWを含むミニマム。
-```
-{
-  "blocks": [
-    {
-      "type": "header",
-      "text": {
-        "type": "plain_text",
-        "text": "ネタバレ注意"
-      }
-    },
-    {
-      "type": "section",
-      "text": {
-        "type": "plain_text",
-        "text": "つかみ男につかまれると、体力ゲージが減少していく。"
-      }
-    },
-    {
-      "type": "image",
-      "image_url": "https://image.example.com/image.png",
-      "alt_text": "title image"
-    }
-  ]
-}
-```
-
-モロヘイヤでは、ここまで省略して良い。
+以下の様に、モロヘイヤではSlack Incoming Webhookの一部の必須項目を省略してよい。
 ```
 {
   "blocks": [
