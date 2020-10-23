@@ -1,5 +1,5 @@
 拙作[tomato-shrieker](https://github.com/pooza/tomato-shrieker)からの移植。  
-webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Incoming Webhookと下位互換。
+webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slack Incoming Webhookと下位互換。
 
 ## 利用を始める
 
