@@ -29,7 +29,6 @@
     proxy_set_header Upgrade $http_upgrade;
     proxy_set_header Connection $connection_upgrade;
     tcp_nodelay on;
-
     if ($http_x_mulukhiya != '') {
       proxy_pass http://localhost:3000;
     }

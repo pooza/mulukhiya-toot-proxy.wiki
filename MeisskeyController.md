@@ -33,7 +33,6 @@
     proxy_set_header X-Forwarded-Proto https;
     proxy_http_version 1.1;
     proxy_redirect off;
-
     if ($http_x_mulukhiya != '') {
       proxy_pass http://localhost:3000;
     }

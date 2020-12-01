@@ -18,7 +18,7 @@
 
 ## その他の制約
 - [[お知らせ]]には非対応。
-- [[タグフィード]]には非対応。
+- [[タグフィード]]には一部非対応。
 - [[メディアカタログ]]には非対応。
 
 ## nginxの設定例
@@ -67,11 +67,11 @@
     proxy_set_header Connection "upgrade";
     proxy_set_header Host $http_host;
     set $test "${request_method}${http_x_mulukhiya}";
-    if ($test = 'POST') {
-      proxy_pass http://localhost:3008;
-    }
     if ($test != 'POST') {
       proxy_pass http://localhost:4000;
+    }
+    if ($test = 'POST') {
+      proxy_pass http://localhost:3008;
     }
   }
   location ^~ /mulukhiya {
