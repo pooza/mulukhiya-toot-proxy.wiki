@@ -1,6 +1,6 @@
 ## 設定例
 
-```
+```yaml
 handler:
   hexo_announcement:
     path: /usr/local/hexo/source/_drafts

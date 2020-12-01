@@ -13,7 +13,7 @@ https://gahaha.xyz/category1/dropboxdevelopergetaccesstoken.html
 ## 利用上の注意
 - 各ユーザーは事前に、[[モロヘイヤHOME]]から利用設定を行う必要がある。
 - 以下の様な[[コマンドトゥート]]を実行するのでも可。
-```
+```yaml
 command: user_config
 dropbox:
   token: aaaaaaa

@@ -15,7 +15,7 @@
 - [[ハンドラの動作を止める]]事はできない。
 
 ## コマンドトゥートの例
-```
+```yaml
 command: user_config
 growi:
   url: https://growi.example.com/

@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 mastodon:
   url: https://mstdn.example.com/
   status:

@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 itunes:
   country: jp
   lang: ja_jp

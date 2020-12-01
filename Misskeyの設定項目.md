@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 misskey:
   url: https://misskey.example.com/
   status:

@@ -1,7 +1,7 @@
 ## 対象とする投稿
 - URLが書かれている投稿。
 - かつ、リンク先ページに以下のような、canonicalの記述がある投稿。
-```
+```html
 <link rel="canonical" href="https://example.com/hoge">
 ```
 - canonicalに書かれたURLが完全なものではない場合、例えば `href="/login"` 等の省略表記である場合は対象外。

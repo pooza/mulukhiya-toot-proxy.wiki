@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 slack:
   hooks:
     - https://hooks.slack.com/services/xxxxx

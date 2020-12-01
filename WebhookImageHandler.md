@@ -1,7 +1,7 @@
 ## 対象とする投稿
 - [[webhook]]からの投稿のみ対象。
 - `attachments`要素を含む。以下、JSON例。
-```
+```json
 {
   "text": "つかみ男につかまれると、体力ゲージが減少していく。",
   "attachments": [

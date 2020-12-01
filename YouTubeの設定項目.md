@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 google:
   api:
     key: xxxxx

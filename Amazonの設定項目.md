@@ -2,7 +2,7 @@
 積極的な開発が行えない為、関連機能の大半は今後「実験的機能」扱い。
 
 ## 設定例
-```
+```yaml
 amazon:
   associate_tag: hogefuga-22
   access_key: fugafuga

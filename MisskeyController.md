@@ -85,7 +85,7 @@
 
 ## 設定ファイルのサンプル
 - [[Misskeyの設定項目]]
-```
+```yaml
 environment: production
 controller: misskey
 misskey:

@@ -16,7 +16,7 @@
 ## ユーザー設定
 - 各ユーザーは事前に、[[モロヘイヤHOME]]から利用設定を行う必要がある。
 - 以下の様な[[コマンドトゥート]]を実行するのでも可。
-```
+```yaml
 command: user_config
 growi:
   url: https://growi.example.com/

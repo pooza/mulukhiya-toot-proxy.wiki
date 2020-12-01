@@ -89,7 +89,7 @@
 
 ## 設定ファイルのサンプル
 - [[めいすきーの設定項目]]
-```
+```yaml
 environment: production
 controller: meisskey
 meisskey:

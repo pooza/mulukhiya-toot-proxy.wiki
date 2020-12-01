@@ -1,5 +1,5 @@
 ## 設定例
-```
+```yaml
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2
@@ -24,7 +24,7 @@ sidekiq:
 
 - [[Sidekiq]]のダッシュボードにBASIC認証をかける場合のパスワード。
 - 平文、または以下の手順で生成したハッシュを指定する。
-```
+```sh
 ruby -e 'puts "your_password".crypt(`hostname`)'
 ```
 - BASIC認証が不要な場合は空欄 `''` にしておく。（この指定がデフォルト）

@@ -85,7 +85,7 @@
 
 ## 設定ファイルのサンプル
 - [[Pleromaの設定項目]]
-```
+```yaml
 environment: production
 controller: pleroma
 pleroma:

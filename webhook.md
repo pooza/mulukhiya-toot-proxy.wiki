@@ -5,7 +5,7 @@ webhookのURLに短文のPOSTを行うと、その短文を投稿することが
 
 [[モロヘイヤHOME]]から「トークンの登録」を行い、利用開始する。  
 以下のような[[コマンドトゥート]]で、手動でアクセストークンを登録することも可能。
-```
+```yaml
 command: user_config
 webhook:
   token: your_token
@@ -22,19 +22,19 @@ JSONの書式は、Slack Incoming Webhookのサブセット。curlを例にす�
 いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切な投稿本文が含まれていない場合等は`422`を返す。
 
 ### テキストのみの投稿
-```
+```sh
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
 ### 添付画像を含む投稿
 attachments要素に注目。
-```
+```sh
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につかまれると、体力ゲージが減少していく。","attachments":[{"image_url": "https://image.example.com/image.png"}]}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
 
 ## ペイロード詳細
 
 ### 通常形式
-```
+```json
 {
   "spoiler_text": "ネタバレ注意",
   "text": "つかみ男につかまれると、体力ゲージが減少していく。",
@@ -53,7 +53,7 @@ Slack Incoming Webhookとの互換性の為に、通常の形式とは別にこ�
 元々の仕様 https://api.slack.com/reference/messaging/payload
 
 以下の様に、モロヘイヤではSlack Incoming Webhookの一部の必須項目を省略してよい。
-```
+```json
 {
   "blocks": [
     {

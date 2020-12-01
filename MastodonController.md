@@ -81,7 +81,7 @@
 
 ## 設定ファイルのサンプル
 - [[Mastodonの設定項目]]
-```
+```yaml
 environment: production
 mastodon:
   url: https://mstdn.example.com/
@@ -153,7 +153,7 @@ crypt：
 `app/javascript/mastodon/utils/resize_image.js` の既存コードを全て削除し、
 代わりに以下のコードを貼り付け。
 （「実質何もしない」様に書き換えている）
-```
+```javascript
 export default inputFile => new Promise((resolve, reject) => {
   resolve(inputFile);
 });
