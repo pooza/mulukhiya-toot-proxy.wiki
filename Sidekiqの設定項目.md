@@ -25,6 +25,6 @@ sidekiq:
 - [[Sidekiq]]のダッシュボードにBASIC認証をかける場合のパスワード。
 - 平文、または以下の手順で生成したハッシュを指定する。
 ```sh
-ruby -e 'puts "your_password".crypt(`hostname`)'
+bin/crypt.rb your_password
 ```
 - BASIC認証が不要な場合は空欄 `''` にしておく。（この指定がデフォルト）
