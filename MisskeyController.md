@@ -82,15 +82,6 @@
   location ^~ /mulukhiya {
     proxy_pass http://localhost:3008;
   }
-  location ^~ /auth/twitter {
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto https;
-    proxy_http_version 1.1;
-    proxy_redirect off;
-    proxy_pass http://localhost:3008;
-  }
 ```
 
 ## 設定ファイルのサンプル
@@ -100,9 +91,6 @@ environment: production
 controller: misskey
 misskey:
   url: https://misskey.example.com/
-handler:
-  tweet:
-    disable: false
 agent:
   test:
     token: hogehoge
@@ -134,14 +122,6 @@ spotify:
 google:
   api:
     key: xxxxx
-twitter:
-  consumer:
-    key: xxxxx
-    secret: xxxxx
-  status:
-    tags:
-      - タグ1
-      - タグ2
 tagging:
   default_tags:
     - デフォルトタグ1

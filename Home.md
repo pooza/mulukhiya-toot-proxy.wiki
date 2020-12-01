@@ -1,10 +1,9 @@
-__4.0系の内容がまだ反映していません。順次更新します。__
+__4.0系の内容がまだ全て反映していません。順次更新します。__
 
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
 [Misskey](https://github.com/syuilo/misskey) /
-[Dolphin](https://github.com/syuilo/dolphin) /
 [Pleroma](https://git.pleroma.social/pleroma/pleroma) /
 [めいすきー](https://github.com/mei23/misskey)の投稿に対して、内容の更新等を行うプロキシ。  
 通称「モロヘイヤ」。
@@ -36,11 +35,9 @@ __4.0系の内容がまだ反映していません。順次更新します。__
   - [[Spotifyの設定項目]]
   - [[iTunesの設定項目]]
   - [[YouTubeの設定項目]]
-  - [[Twitterの設定項目]]
   - [[Annictの設定項目]]
   - [[Mastodonの設定項目]]
   - [[Misskeyの設定項目]]
-  - [[Dolphinの設定項目]]
   - [[Pleromaの設定項目]]
   - [[めいすきーの設定項目]]
   - [[タグ付けに関する設定項目]]
@@ -63,7 +60,6 @@ __4.0系の内容がまだ反映していません。順次更新します。__
 - [[コントローラー]]
   - [[MastodonController]]
   - [[MisskeyController]]
-  - [[DolphinController]]
   - [[PleromaController]]
   - [[MeisskeyController]]
 - [[ハンドラ]]

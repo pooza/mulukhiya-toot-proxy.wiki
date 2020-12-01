@@ -78,13 +78,6 @@
     proxy_redirect off;
     proxy_pass http://localhost:3008;
   }
-  location ^~ /auth/twitter {
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
-    proxy_set_header Host $http_host;
-    proxy_redirect off;
-    proxy_pass http://localhost:3008;
-  }
 ```
 
 ## 設定ファイルのサンプル
@@ -100,8 +93,6 @@ mastodon:
 handler:
   image_resize:
     pixel: 1920
-  tweet:
-    disable: false
 agent:
   test:
     token: hogehoge
@@ -128,14 +119,6 @@ spotify:
 google:
   api:
     key: xxxxx
-twitter:
-  consumer:
-    key: xxxxx
-    secret: xxxxx
-  status:
-    tags:
-      - タグ1
-      - タグ2
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2

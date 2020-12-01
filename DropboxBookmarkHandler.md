@@ -1,5 +1,5 @@
 ## 対象とする投稿
-- Mastodon/Pleromaで「ブックマーク」、Misskey/Dolphin/めいすきーで「お気に入り」された投稿。
+- Mastodon/Pleromaで「ブックマーク」、Misskey/めいすきーで「お気に入り」された投稿。
 - 公開範囲が「公開」または「パブリック」である。
 
 ## 機能

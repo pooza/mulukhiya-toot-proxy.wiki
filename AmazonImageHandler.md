@@ -16,7 +16,6 @@ handler:
 
 ## コントローラーによる制約
 - [[MisskeyController]]対応は未実装
-- [[DolphinController]]対応は未実装
 - [[MeisskeyController]]対応は未実装
 
 ## アンダースコア名
