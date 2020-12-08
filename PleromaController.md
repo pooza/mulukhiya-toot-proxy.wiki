@@ -139,7 +139,7 @@ tagging:
       type: relative
     - url: https://mstdn.example.com/dictionaries/dic4
       type: mecab
-crypt：
+crypt:
   salt: your_salt
   password: your_password
 ```
