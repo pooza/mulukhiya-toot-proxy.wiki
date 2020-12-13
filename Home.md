@@ -1,5 +1,3 @@
-__4.0系の内容がまだ全て反映していません。順次更新します。__
-
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
