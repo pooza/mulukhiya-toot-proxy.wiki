@@ -94,6 +94,7 @@
   - [[WebhookImageHandler]]
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
+- 公開API
 - [[お知らせ]]
 - [[Annict対応]]
 - [[webhook]]
