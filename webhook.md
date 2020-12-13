@@ -1,5 +1,5 @@
 拙作[tomato-shrieker](https://github.com/pooza/tomato-shrieker)からの移植。  
-webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slack Incoming Webhookと下位互換。
+webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slack Incoming Webhooksと下位互換。
 
 ## 利用を始める
 
@@ -18,7 +18,7 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## 投稿を行う
 
-JSONの書式は、Slack Incoming Webhookのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
+JSONの書式は、Slack Incoming Webhooksのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
 いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切な投稿本文が含まれていない場合等は`422`を返す。
 
 ### テキストのみの投稿
@@ -48,11 +48,11 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 - 通常用途にはこちらを推奨。
 - `attachments` や `spoiler_text` は省略可能。
 
-### Slack Incoming Webhookのblocks形式
-Slack Incoming Webhookとの互換性の為に、通常の形式とは別にこちらも利用可。  
+### Slack Incoming Webhooksのblocks形式
+Slack Incoming Webhooksとの互換性の為に、通常の形式とは別にこちらも利用可。  
 元々の仕様 https://api.slack.com/reference/messaging/payload
 
-以下の様に、モロヘイヤではSlack Incoming Webhookの一部の必須項目を省略してよい。
+以下の様に、モロヘイヤではSlack Incoming Webhooksの一部の必須項目を省略してよい。
 ```json
 {
   "blocks": [
