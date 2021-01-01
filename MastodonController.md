@@ -154,7 +154,7 @@ crypt:
 代わりに以下のコードを貼り付け。
 （「実質何もしない」様に書き換えている）
 ```javascript
-export default inputFile => new Promise((resolve, reject) => {
+export default inputFile => new Promise((resolve) => {
   resolve(inputFile);
 });
 ```
