@@ -18,7 +18,7 @@ webhookのURLは公開せず、パスワード同様の厳重な管理をする�
 
 ## 投稿を行う
 
-JSONの書式は、Slack Incoming Webhooksのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
+JSONのペイロードは、Slack Incoming Webhooksのサブセット。curlを例にすると、以下の様なPOSTで実際に投稿出来る。  
 いずれも、実在しないフックダイジェスト（ID）には`404`を、JSONに適切な投稿本文が含まれていない場合等は`422`を返す。
 
 ### テキストのみの投稿
