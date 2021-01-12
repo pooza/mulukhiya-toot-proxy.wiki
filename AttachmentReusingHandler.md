@@ -4,6 +4,11 @@
 ## 機能
 - 添付ファイルの中にmd5が一致するファイルが既に存在したら、そのファイルの添付に置き換える。
 
+## コントローラーによる制約
+- [[MastodonController]]対応は未実装
+- [[MeisskeyController]]対応は未実装
+- [[PleromaController]]対応は未実装
+
 ## アンダースコア名
 `attachment_reusing`
 
