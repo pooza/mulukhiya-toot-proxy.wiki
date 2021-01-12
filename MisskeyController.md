@@ -4,6 +4,7 @@
 - [POST /api/notes/create](https://dev.mis.b-shock.org/api-doc#operation/notes/create)
 - [POST /api/notes/favorites/create](https://dev.mis.b-shock.org/api-doc#operation/notes/favorites/create)
 - [POST /api/drive/files/create](https://dev.mis.b-shock.org/api-doc#operation/drive/files/create)
+- [POST /api/drive/files/find-by-hash](https://dev.mis.b-shock.org/api-doc#operation/drive/files/find-by-hash)
 - [POST /api/messaging/messages/create](https://dev.mis.b-shock.org/api-doc#operation/messaging/messages/create)
 
 ## ハンドラへの制約
