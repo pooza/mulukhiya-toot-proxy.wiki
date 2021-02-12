@@ -13,6 +13,8 @@
 本文中の「キュア！」は、「トゥート」と読み替えてください。
 
 - [[モロヘイヤHOME]]
+  - [[メディアカタログ]]
+- [[ユーザー設定]]
 - [URL置換](https://blog.precure.ml/articles/URL%E7%BD%AE%E6%8F%9B/)
 - [自動的に挿入されるハッシュタグ](https://blog.precure.ml/articles/%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E6%8C%BF%E5%85%A5%E3%81%95%E3%82%8C%E3%82%8B%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%B0/)
 - [メディアファイル置換](https://blog.precure.ml/articles/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E7%BD%AE%E6%8F%9B/)
@@ -96,13 +98,13 @@
   - [[WebhookImageHandler]]
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
-- 公開API
+- [[公開API]]
 - [[お知らせ]]
 - [[Annict対応]]
 - [[webhook]]
 - [[タグフィード]]
-- [[メディアカタログ]]
 - [[タスク]]
+- [[イベント]]
 
 ## その他
 - [[開発者連絡先]]
