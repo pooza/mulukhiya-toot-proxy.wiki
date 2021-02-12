@@ -9,7 +9,7 @@
 `dropbox_announce`
 
 ## 対象イベント
-- `announce`
+- [[イベント]] `announce`
 
 ## ユーザー設定
 - [[お知らせボット|エージェントボット#お知らせボット]]ユーザーは事前に、[[モロヘイヤHOME]]内のページ`/mulukhiya/app/config`から利用設定を行う必要がある。

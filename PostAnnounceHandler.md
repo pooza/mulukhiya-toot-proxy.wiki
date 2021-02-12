@@ -9,4 +9,4 @@
 `post_announce`
 
 ## 対象イベント
-- `announce`
+- [[イベント]] `announce`

@@ -12,8 +12,8 @@
 `shortened_url`
 
 ## 対象イベント
-- `pre_toot`
-- `pre_webhook`
+- [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`
 
 ## 関連する設定項目
 - [[/handler/shortened_url/domains|基本的な設定項目#handlershortened_urldomains]]

@@ -11,7 +11,7 @@
 `growi_bookmark`
 
 ## 対象イベント
-- `post_bookmark`
+- [[イベント]] `post_bookmark`
 
 ## ユーザー設定
 - 各ユーザーは事前に、[[モロヘイヤHOME]]内のページ`/mulukhiya/app/config`から利用設定を行う必要がある。

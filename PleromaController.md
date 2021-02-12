@@ -8,12 +8,12 @@
 以下の[[ハンドラ]]は実行できない。
 
 - イベントが以下のもの __以外__ である[[ハンドラ]]。
-  - `pre_toot`
-  - `post_toot`
-  - `pre_upload`
-  - `post_upload`
-  - `pre_thumbnail`
-  - `pre_thumbnail`
+  - [[イベント]] `pre_toot`
+  - [[イベント]] `post_toot`
+  - [[イベント]] `pre_upload`
+  - [[イベント]] `post_upload`
+  - [[イベント]] `pre_thumbnail`
+  - [[イベント]] `pre_thumbnail`
 - [[FilterCommandHandler]]
 
 ## その他の制約

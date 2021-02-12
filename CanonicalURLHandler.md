@@ -19,5 +19,5 @@
 `canonical_url`
 
 ## 対象イベント
-- `pre_toot`
-- `pre_webhook`
+- [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`

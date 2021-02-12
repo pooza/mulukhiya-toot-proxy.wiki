@@ -15,5 +15,5 @@
 `image_format_convert`
 
 ## 対象イベント
-- `pre_upload`
-- `pre_thumbnail`
+- [[イベント]] `pre_upload`
+- [[イベント]] `pre_thumbnail`

@@ -10,7 +10,7 @@
 `hexo_announce`
 
 ## 対象イベント
-- `announce`
+- [[イベント]] `announce`
 
 ## 関連する設定項目
 - [[/handler/hexo_announce/path|Hexoの設定項目#handlerhexo_announcepath]]

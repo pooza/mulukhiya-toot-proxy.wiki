@@ -13,8 +13,8 @@
 `filter_command`
 
 ## 対象イベント
-- `pre_toot`
-- `post_toot`
+- [[イベント]] `pre_toot`
+- [[イベント]] `post_toot`
 
 ## コマンドトゥートの例
 - 実況の表示/非表示に特化した「[実況隠すやつ](https://gist.github.com/pooza/4851a1226146508a83e9c1235de5af8a)」の利用も可。

@@ -9,7 +9,7 @@
 `slack_alert`
 
 ## 対象イベント
-- `alert`
+- [[イベント]] `alert`
 
 ## 関連する設定項目
 - [[/alert/slack/hooks|例外通知に関する設定項目#alertslackhooks]]

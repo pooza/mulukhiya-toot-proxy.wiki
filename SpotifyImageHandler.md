@@ -22,8 +22,8 @@ handler:
 `spotify_image`
 
 ## 対象イベント
-- `pre_toot`
-- `pre_webhook`
+- [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`
 
 ## 関連する設定項目
 - [[/spotify/client/id|Spotifyの設定項目#spotifyclientid]]

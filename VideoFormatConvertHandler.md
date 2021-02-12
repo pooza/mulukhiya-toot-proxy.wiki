@@ -10,4 +10,4 @@
 `video_resize`
 
 ## 対象イベント
-- `pre_upload`
+- [[イベント]] `pre_upload`

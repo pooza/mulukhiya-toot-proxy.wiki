@@ -21,8 +21,8 @@ amazon:
 `amazon_url`
 
 ## 対象イベント
-- `pre_toot`
-- `pre_webhook`
+- [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]
