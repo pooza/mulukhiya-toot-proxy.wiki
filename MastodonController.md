@@ -89,35 +89,23 @@ mastodon:
     max_length: 600
   search:
     limit: 100
-handler:
-  image_resize:
-    pixel: 1920
 agent:
   test:
-    token: hogehoge
+    token: your_token
   info:
-    token: fugafuga
+    token: your_token
 postgres:
   dsn: postgres://postgres@localhost:5432/mastodon
 user_config:
   redis:
     dsn: redis://localhost:6379/1
-slack:
-  hooks:
-    - https://hooks.slack.com/services/xxxxx
-    - https://discordapp.com/api/webhooks/xxxxx/slack
-amazon:
-  associate_tag: hoge
-  access_key: fuga
-  secret_key: piyo
-  affiliate: true
-spotify:
-  client:
-    id: hoge
-    secret: fuga
-google:
-  api:
-    key: xxxxx
+alert:
+  slack:
+    hooks:
+      - https://hooks.slack.com/services/xxxxx
+      - https://discordapp.com/api/webhooks/xxxxx/slack
+  mail:
+    to: admin@example.com
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2
@@ -130,16 +118,11 @@ tagging:
   dictionaries:
     - url: https://mstdn.example.com/dictionaries/dic1
       fields:
-        - cure_name
-        - human_name
-        - cv
-    - url: https://mstdn.example.com/dictionaries/dic2
-      fields:
         - field1
         - field2
-    - url: https://mstdn.example.com/dictionaries/dic3
+    - url: https://mstdn.example.com/dictionaries/dic2
       type: relative
-    - url: https://mstdn.example.com/dictionaries/dic4
+    - url: https://mstdn.example.com/dictionaries/dic3
       type: mecab
 crypt:
   salt: your_salt

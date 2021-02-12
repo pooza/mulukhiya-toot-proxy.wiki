@@ -93,9 +93,9 @@ meisskey:
   url: https://meisskey.example.com/
 agent:
   test:
-    token: hogehoge
+    token: your_token
   info:
-    token: fugafuga
+    token: your_token
 mongo:
   dsn: mongo://localhost:27017/misskey
 user_config:
@@ -106,22 +106,13 @@ sidekiq:
     dsn: redis://localhost:6379/2
   auth:
     password: your_password
-slack:
-  hooks:
-    - https://hooks.slack.com/services/xxxxx
-    - https://discordapp.com/api/webhooks/xxxxx/slack
-amazon:
-  associate_tag: hoge
-  access_key: fuga
-  secret_key: piyo
-  affiliate: true
-spotify:
-  client:
-    id: hoge
-    secret: fuga
-google:
-  api:
-    key: xxxxx
+alert:
+  slack:
+    hooks:
+      - https://hooks.slack.com/services/xxxxx
+      - https://discordapp.com/api/webhooks/xxxxx/slack
+  mail:
+    to: admin@example.com
 tagging:
   default_tags:
     - デフォルトタグ1
@@ -129,16 +120,11 @@ tagging:
   dictionaries:
     - url: https://mstdn.example.com/dictionaries/dic1
       fields:
-        - cure_name
-        - human_name
-        - cv
-    - url: https://mstdn.example.com/dictionaries/dic2
-      fields:
         - field1
         - field2
-    - url: https://mstdn.example.com/dictionaries/dic3
+    - url: https://mstdn.example.com/dictionaries/dic2
       type: relative
-    - url: https://mstdn.example.com/dictionaries/dic4
+    - url: https://mstdn.example.com/dictionaries/dic3
       type: mecab
 crypt:
   salt: your_salt
