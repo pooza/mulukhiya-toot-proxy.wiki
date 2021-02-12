@@ -6,7 +6,7 @@
 - 新しい[[お知らせ]]の検知は、通常2分ごとに行う。
 
 ## アンダースコア名
-`growi_announcement`
+`growi_announce`
 
 ## 対象イベント
 - `announce`
