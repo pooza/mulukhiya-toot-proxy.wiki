@@ -10,4 +10,4 @@
 - Annictに対し、[アプリケーション登録](https://annict.jp/oauth/applications)を行う。
   - リダイレクトURIは、今のところ `urn:ietf:wg:oauth:2.0:oob` で。
 - [[Annictの設定項目]]に対し、設定を行う。
-- ユーザー側も、[[モロヘイヤHOME]]にて設定が必要。
+- ユーザー側も、[[モロヘイヤHOME]] `GET /mulukhiya/app/config`にて設定が必要。
