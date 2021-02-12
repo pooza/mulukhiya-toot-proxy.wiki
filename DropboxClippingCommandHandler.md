@@ -9,7 +9,7 @@
 `dropbox_clipping_command`
 
 ## 対象イベント
-- [[イベント]] `post_toot`
+- [[イベント]] `pre_toot`
 - [[イベント]] `post_toot`
 
 ## ユーザー設定
