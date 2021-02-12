@@ -33,7 +33,7 @@ tags:
 command: user_config
 tags: null
 ```
-- [[モロヘイヤHOME]] `GET /mulukhiya/app/config`から、これらの操作を行うことも可能。
+- [[モロヘイヤHOME]]内のページ`/mulukhiya/app/config`から、これらの操作を行うことも可能。
 
 ## 例外とする宛先
 投稿がメンションである場合に、宛先がエージェントである場合はタギングを行うべきでないことがある。  

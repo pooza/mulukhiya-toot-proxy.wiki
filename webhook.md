@@ -13,7 +13,7 @@ webhook:
 
 ## URLを調べる
 
-webhookのURLは、[[モロヘイヤHOME]] `GET /mulukhiya/app/webhook`で確認する。  
+webhookのURLは、[[モロヘイヤHOME]]内のページ`/mulukhiya/app/webhook`で確認する。  
 webhookのURLは公開せず、パスワード同様の厳重な管理をすること。
 
 ## 投稿を行う
