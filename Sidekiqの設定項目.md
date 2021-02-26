@@ -23,7 +23,7 @@ sidekiq:
 ### /sidekiq/auth/password
 
 - [[Sidekiq]]のダッシュボードにBASIC認証をかける場合のパスワード。
-- 平文、または以下の手順で生成したハッシュを指定する。
+- 平文、または以下の手順で暗号化したパスワードを指定する。
 ```sh
 bin/crypt.rb your_password
 ```
