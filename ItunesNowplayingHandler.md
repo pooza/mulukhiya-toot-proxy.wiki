@@ -11,6 +11,7 @@
 ## 対象イベント
 - [[イベント]] `pre_toot`
 - [[イベント]] `pre_webhook`
+- [[イベント]] `pre_chat`
 
 ## 関連する設定項目
 - [[/itunes/country|iTunesの設定項目#itunescountry]]

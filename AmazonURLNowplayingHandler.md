@@ -20,6 +20,7 @@ handler:
 ## 対象イベント
 - [[イベント]] `pre_toot`
 - [[イベント]] `pre_webhook`
+- [[イベント]] `pre_chat`
 
 ## 関連する設定項目
 - [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]

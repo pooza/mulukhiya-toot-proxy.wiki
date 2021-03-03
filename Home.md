@@ -89,6 +89,7 @@
   - [[ResultNotificationHandler]]
   - [[ShortenedURLHandler]]
   - [[SlackAlertHandler]]
+  - [[SongwhipNowplayingHandler]]
   - [[SpotifyNowplayingHandler]]
   - [[SpotifyURLHandler]]
   - [[SpotifyURLNowplayingHandler]]

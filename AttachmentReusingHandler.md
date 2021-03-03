@@ -23,3 +23,4 @@ handler:
 ## 対象イベント
 - [[イベント]] `pre_toot`
 - [[イベント]] `pre_webhook`
+- [[イベント]] `pre_chat`
