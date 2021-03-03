@@ -45,11 +45,11 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
   ]
 }
 ```
-- 通常用途にはこちらを推奨。
+- 通常用途には通常形式を推奨。
 - `attachments` や `spoiler_text` は省略可能。
 
 ### Slack Incoming Webhooksのblocks形式
-Slack Incoming Webhooksとの互換性の為に、通常の形式とは別にこちらも利用可。  
+Slack Incoming Webhooksとの互換性の為に、通常形式とは別に利用可能な形式。  
 元々の仕様 https://api.slack.com/reference/messaging/payload
 
 以下の様に、モロヘイヤではSlack Incoming Webhooksの一部の必須項目を省略してよい。
