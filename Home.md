@@ -82,6 +82,7 @@
   - [[ItunesNowplayingHandler]]
   - [[ItunesURLHandler]]
   - [[ItunesURLNowplayingHandler]]
+  - [[LineAlertHandler]]
   - [[MailAlertHandler]]
   - [[MentionVisibilityHandler]]
   - [[PostAnnounceHandler]]
