@@ -6,6 +6,8 @@ sidekiq:
   auth:
     user: admin
     password: hogehoge
+  dashboard:
+    url: http://dev22.example.com:3008/mulukhiya/sidekiq
 ```
 
 ## 詳細
@@ -27,4 +29,9 @@ sidekiq:
 ```sh
 bin/crypt.rb your_password
 ```
-- BASIC認証が不要な場合は空欄 `''` にしておく。（この指定がデフォルト）
+- BASIC認証が不要な場合は`null`を指定、または項目自体を記述しない。
+
+### /sidekiq/dashboard/url
+
+- [[モロヘイヤHOME]]からリンクされる、ダッシュボードページのURL。
+- デフォルトでは`/mulukhiya/sidekiq`になる為、通常は指定の必要はない。ネットワーク構成上、やむを得ない場合に設定する。
