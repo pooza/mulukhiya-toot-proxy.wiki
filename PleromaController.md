@@ -7,6 +7,11 @@
 ## ハンドラへの制約
 以下の[[ハンドラ]]には対応していない。
 - [[FilterCommandHandler]]
+- [[ItunesImageHandler]]
+- [[YouTubeImageHandler]]
+- [[AmazonImageHandler]]
+- [[SpotifyImageHandler]]
+
 ## イベントへの制約
 以下の[[イベント]]には対応していない。
 - `pre_thumbnail`
