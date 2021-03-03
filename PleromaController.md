@@ -5,16 +5,16 @@
 - POST /api/v1/pleroma/chats/:chat_id/messages
 
 ## ハンドラへの制約
-以下の[[ハンドラ]]は実行できない。
-
-- イベントが以下のもの __以外__ である[[ハンドラ]]。
-  - [[イベント]] `pre_toot`
-  - [[イベント]] `post_toot`
-  - [[イベント]] `pre_upload`
-  - [[イベント]] `post_upload`
-  - [[イベント]] `pre_thumbnail`
-  - [[イベント]] `pre_thumbnail`
+以下の[[ハンドラ]]には対応していない。
 - [[FilterCommandHandler]]
+## イベントへの制約
+以下の[[イベント]]には対応していない。
+- `pre_thumbnail`
+- `post_thumbnail`
+- `post_fav`
+- `post_boost`
+- `post_search`
+- `announce`
 
 ## その他の制約
 - [[お知らせ]]には非対応。

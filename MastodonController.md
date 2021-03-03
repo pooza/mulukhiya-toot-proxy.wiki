@@ -8,8 +8,14 @@
 - PUT /api/v1/media/:id
 - GET /api/v2/search
 
-## その他の制約
-- チャットには非対応。
+## ハンドラへの制約
+以下の[[ハンドラ]]には対応していない。
+- [[FilterCommandHandler]]
+
+## イベントへの制約
+以下の[[イベント]]には対応していない。
+- `pre_chat`
+- `post_chat`
 
 ## nginxの設定例
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
