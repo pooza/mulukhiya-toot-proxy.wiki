@@ -91,6 +91,9 @@ environment: production
 controller: meisskey
 meisskey:
   url: https://meisskey.example.com/
+  attachment:
+    types:
+      image: image/jpeg
 agent:
   test:
     token: your_token

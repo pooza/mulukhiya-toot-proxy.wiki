@@ -91,6 +91,9 @@ environment: production
 controller: misskey
 misskey:
   url: https://misskey.example.com/
+  attachment:
+    types:
+      image: image/jpeg
 agent:
   test:
     token: your_token

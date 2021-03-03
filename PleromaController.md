@@ -90,6 +90,9 @@ environment: production
 controller: pleroma
 pleroma:
   url: https://pleroma.example.com/
+  attachment:
+    types:
+      image: image/jpeg
 agent:
   test:
     token: your_token
