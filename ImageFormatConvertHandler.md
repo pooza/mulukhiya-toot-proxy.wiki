@@ -1,14 +1,14 @@
 ## 対象メディアファイル
 - メディアタイプが `image` で始まる。
 - 但し、以下を除く。
-  - `image/jpeg`
   - `image/gif`
   - アルファチャンネルを含む画像
   - アニメーションを含む画像
 - [[MastodonController]]では、動画のサムネイルも対象に含まれる。
+- 対象メディアファイルであっても、同一のメディアファイルへの変換は行わない。
 
 ## 機能
-- JPEGに変換。
+- [[/:controller/attachment/type/image|メディアファイルに関する設定項目#controllerattachmenttypeimage]]で設定したメディアタイプに変換。（デフォルトは `image/jpeg`）
 - 内部的にImageMagick（`convert`コマンド）を実行している。この為、インスタンスで本来扱えないメディアタイプも変換され、扱えるようになる。
 
 ## アンダースコア名
@@ -17,3 +17,6 @@
 ## 対象イベント
 - [[イベント]] `pre_upload`
 - [[イベント]] `pre_thumbnail`
+
+## 関連する設定項目
+- [[/:controller/attachment/type/image|メディアファイルに関する設定項目#controllerattachmenttypeimage]]
