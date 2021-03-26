@@ -93,7 +93,6 @@
   - [[SlackAlertHandler]]
   - [[SongwhipNowplayingHandler]]
   - [[SpotifyNowplayingHandler]]
-  - [[SpotifyURLHandler]]
   - [[SpotifyURLNowplayingHandler]]
   - [[TaggingHandler]]
   - [[URLNormalizeHandler]]
