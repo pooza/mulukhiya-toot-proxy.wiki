@@ -20,6 +20,7 @@
 - `post_boost`
 - `post_search`
 - `announce`
+- `follow`
 
 ## その他の制約
 - [[お知らせ]]には非対応。

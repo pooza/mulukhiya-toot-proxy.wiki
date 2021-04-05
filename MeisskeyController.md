@@ -22,6 +22,7 @@
 - `post_fav`
 - `post_boost`
 - `post_search`
+- `follow`
 
 ## nginxの設定例
 [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
