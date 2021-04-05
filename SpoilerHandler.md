@@ -9,6 +9,7 @@
 
 ## 対象イベント
 - [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`
 
 ## 関連する設定項目
 - [[/spoiler/emoji|ネタバレに関する設定項目#spoileremoji]]
