@@ -106,6 +106,7 @@
   - [[YouTubeURLNowplayingHandler]]
 - [[公開API]]
 - [[お知らせ]]
+- [[ウェルカムメッセージ]]
 - [[Annict対応]]
 - [[webhook]]
 - [[タグフィード]]
