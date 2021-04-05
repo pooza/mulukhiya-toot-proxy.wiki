@@ -6,8 +6,8 @@
 ## 機能
 - Amazonの商品URLを正規化する。
   - Amazonの商品URLは、ブラウザには通常非常に長いものが表示されるが、ASINだけを残して不要な部分全てを削除する。
-- [[/amazon/affiliate|Amazonの設定項目#Amazonaffiliate]]が `true` なら、
-  [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]で設定された
+- [[/amazon/affiliate|Amazonの設定項目#amazonaffiliate]]が `true` なら、
+  [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]で設定された
   アソシエイトタグを末尾に加える。
 - 次回貼り付け分のURLに対し、一度だけ、アソシエイトタグの付加をキャンセルすることができる。
   直前に、以下のコマンドトゥートを送信。
@@ -26,8 +26,8 @@ amazon:
 - [[イベント]] `pre_chat`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]
-- [[/amazon/affiliate|Amazonの設定項目#Amazonaffiliate]]
+- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
+- [[/amazon/affiliate|Amazonの設定項目#amazonaffiliate]]
 
 ## 対象とするパターン
 AmazonのURLのうち、以下のパターンが含まれるものを対象とする。

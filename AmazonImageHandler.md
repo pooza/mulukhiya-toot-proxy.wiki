@@ -27,7 +27,7 @@ handler:
 - [[イベント]] `pre_chat`
 
 ## 関連する設定項目
-- [[/amazon/associate_tag|Amazonの設定項目#Amazonassociate_tag]]
-- [[/amazon/access_key|Amazonの設定項目#Amazonaccess_key]]
-- [[/amazon/secret_key|Amazonの設定項目#Amazonsecret_key]]
-- [[/amazon/country|Amazonの設定項目#Amazoncountry]]
+- [[/amazon/associate_tag|Amazonの設定項目#amazonassociate_tag]]
+- [[/amazon/access_key|Amazonの設定項目#amazonaccess_key]]
+- [[/amazon/secret_key|Amazonの設定項目#amazonsecret_key]]
+- [[/amazon/country|Amazonの設定項目#amazoncountry]]
