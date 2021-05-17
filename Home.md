@@ -86,6 +86,8 @@
   - [[ItunesNowplayingHandler]]
   - [[ItunesURLHandler]]
   - [[ItunesURLNowplayingHandler]]
+  - [[LemmyBookmarkHandler]]
+  - [[LemmyClippingCommandHandler]]
   - [[LineAlertHandler]]
   - [[MailAlertHandler]]
   - [[MentionVisibilityHandler]]
