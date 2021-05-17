@@ -5,6 +5,9 @@ misskey:
   status:
     max_length: 600
     label: キュア！
+  oauth:
+    callback:
+      enable: false
 ```
 ## 詳細
 ### /misskey/url
@@ -19,3 +22,8 @@ misskey:
 ### /misskey/status/label
 
 - 「ノート」を別の文言にしているインスタンスでは、要修正。
+
+### /meisskey/oauth/callback/enable
+
+- OAuth認証でコールバックURLを指定しない場合に `false`。
+- デフォルトは `true`。
