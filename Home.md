@@ -1,5 +1,7 @@
 ## mulukhiya-toot-proxyとは？
 
+__4.6系での修正分が未反映です。近日対応。__
+
 [Mastodon](https://github.com/tootsuite/mastodon) /
 [Misskey](https://github.com/syuilo/misskey) /
 [Pleroma](https://git.pleroma.social/pleroma/pleroma) /
