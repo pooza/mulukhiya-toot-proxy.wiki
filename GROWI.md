@@ -22,7 +22,7 @@ GROWIに以下の通知設定を行うと、GROWIからの通知をモロヘイ�
 
 ## 利用上の注意
 - 設定値 __Line Breakを有効にする__ をオンで運用する。
-- GROWI APIv3で、投稿APIのエンドポイントが変更されている。[APIドキュメント](https://docs.growi.org/en/api/rest-v3.html)によれば `POST /_api/v3/pages/create` が正しいエンドポイントだが、実際には以下のように変更しなければ動作しない。仕様か実装か、いずれかが変更されるまでは以下の設定を。
+- GROWI APIv3で、投稿APIのエンドポイントが変更されている。[APIドキュメント](https://docs.growi.org/en/api/rest-v3.html)によれば `POST /_api/v3/pages/create` が正しいエンドポイントだが、実際には以下のように変更しなければ動作しない。仕様か実装か、いずれかが訂正されるまでは以下の設定を。
 ```yaml
 growi:
   urls:
