@@ -24,7 +24,6 @@
 
 ## その他の制約
 - [[お知らせ]]には非対応。
-- [[ウェルカムメッセージ]]には未対応。
 
 ## nginxの設定例
 [標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
