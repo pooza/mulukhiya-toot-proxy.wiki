@@ -96,26 +96,26 @@ mastodon:
     limit: 100
 agent:
   test:
-    token: your_token
+    token: 'your_token'
   info:
-    token: your_token
+    token: 'your_token'
 postgres:
   dsn: postgres://postgres@localhost:5432/mastodon
 user_config:
   redis:
     dsn: redis://localhost:6379/1
 alert:
-  slack:
-    hooks:
-      - https://hooks.slack.com/services/xxxxx
-      - https://discordapp.com/api/webhooks/xxxxx/slack
-  mail:
-    to: admin@example.com
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
 sidekiq:
   redis:
     dsn: redis://localhost:6379/2
   auth:
     password: your_password
+  schedule:
+    announcement:
+      every: 10m
 tagging:
   default_tags:
     - デフォルトタグ1

@@ -100,9 +100,9 @@ misskey:
       image: image/jpeg
 agent:
   test:
-    token: your_token
+    token: 'your_token'
   info:
-    token: your_token
+    token: 'your_token'
 postgres:
   dsn: postgres://misskey@localhost:5432/misskey
 user_config:
@@ -114,12 +114,9 @@ sidekiq:
   auth:
     password: your_password
 alert:
-  slack:
-    hooks:
-      - https://hooks.slack.com/services/xxxxx
-      - https://discordapp.com/api/webhooks/xxxxx/slack
-  mail:
-    to: admin@example.com
+  hooks:
+    - https://hooks.slack.com/services/xxxxx
+    - https://discordapp.com/api/webhooks/xxxxx/slack
 tagging:
   default_tags:
     - デフォルトタグ1

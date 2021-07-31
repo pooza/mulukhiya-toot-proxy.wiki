@@ -11,4 +11,4 @@
 - [[ハンドラの動作を止める]]事はできない。
 
 ## 関連する設定項目
-- [[/agent/info/follow/template|基本的な設定項目#agentinfofollowtemplate]]
+- [[/agent/info/welcome/template|基本的な設定項目#agentinfowelcometemplate]]

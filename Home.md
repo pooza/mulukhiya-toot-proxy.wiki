@@ -105,7 +105,7 @@
   - [[UserConfigCommandHandler]]
   - [[VideoFormatConvertHandler]]
   - [[WebhookImageHandler]]
-  - [[WelcomeMessageFollowHandler]]
+  - [[WelcomeMentionHandler]]
   - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
 - [[公開API]]
