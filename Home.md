@@ -71,6 +71,7 @@
 - [[ハンドラ]]
   - [[AmazonURLHandler]]
   - [[AnimationImageFormatConvertHandler]]
+  - [[AnnouncementMentionHandler]]
   - [[AudioFormatConvertHandler]]
   - [[CanonicalURLHandler]]
   - [[DropboxAnnounceHandler]]
