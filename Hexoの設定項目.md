@@ -17,3 +17,6 @@ handler:
 
 ### /handler/hexo_announce/category
 - 投稿の対象とする[[Hexo]]カテゴリー。デフォルトは `お知らせ` 。
+
+### /handler/hexo_announce/comments
+- Hexo側でエントリに対するコメントを有効にするか。デフォルトは `false` 。

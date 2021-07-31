@@ -3,7 +3,8 @@
 
 ## 機能
 - 発生した例外をメールで送信する。
-- 宛先は[[/alert/mail/to|例外通知に関する設定項目#alertmailto]]で指定。
+- 宛先はSNSインスタンスの管理者のメールアドレス。nodeinfo等から取得する。
+- 宛先を[[/alert/mail/to|例外通知に関する設定項目#alertmailto]]から上書きすることもできる。
 
 ## アンダースコア名
 `slack_alert`
