@@ -1,6 +1,8 @@
 拙作[tomato-shrieker](https://github.com/pooza/tomato-shrieker)からの移植。  
 webhookのURLに短文のPOSTを行うと、その短文を投稿することができる。Slack Incoming Webhooksと下位互換。
 
+また、[[GROWI]]や[[GitHub]]に宛先として設定することも可能。
+
 ## 利用を始める
 
 [[モロヘイヤHOME]]から「トークンの登録」を行い、利用開始する。  
