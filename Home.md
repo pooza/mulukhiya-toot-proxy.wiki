@@ -3,13 +3,13 @@
 [Mastodon](https://github.com/tootsuite/mastodon) /
 [Misskey](https://github.com/syuilo/misskey) /
 [Pleroma](https://git.pleroma.social/pleroma/pleroma) /
-[めいすきー](https://github.com/mei23/misskey)の投稿に対して、内容の更新等を行うプロキシ。  
+[めいすきー](https://github.com/mei23/misskey)の投稿に対して、内容の更新等を行うプロキシ。
 通称「モロヘイヤ」。
 
 投稿送信等のAPIの実行をトリガーとして、順次[[ハンドラ]]群を実行する。
 
 ## 利用者向け
-手前味噌ですが、開発者が運営しているMastodonインスタンス[キュアスタ！](https://precure.ml)のユーザー向けの記事が含まれます。  
+手前味噌ですが、開発者が運営しているMastodonインスタンス[キュアスタ！](https://precure.ml)のユーザー向けの記事が含まれます。
 本文中の「キュア！」は、「トゥート」と読み替えてください。
 
 - [[モロヘイヤHOME]]
@@ -41,7 +41,6 @@
   - [[Misskeyの設定項目]]
   - [[Pleromaの設定項目]]
   - [[めいすきーの設定項目]]
-  - [[WebUIの設定項目]]
   - [[タグ付けに関する設定項目]]
   - [[Hexoの設定項目]]
   - [[実況に関する設定項目]]

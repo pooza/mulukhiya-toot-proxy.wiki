@@ -22,12 +22,12 @@ sidekiq:
 ### /annict/oauth/client/id
 
 - AnnictのクライアントIDを指定。
-- 要、[アプリケーション登録](https://annict.jp/oauth/applications)
+- 要、[アプリケーション登録](https://annict.com/oauth/applications)
 
 ### /annict/oauth/client/secret
 
 - Annictのクライアントシークレットを指定。
-- 要、[アプリケーション登録](https://annict.jp/oauth/applications)
+- 要、[アプリケーション登録](https://annict.com/oauth/applications)
 
 ### /annict/api/records/limit
 

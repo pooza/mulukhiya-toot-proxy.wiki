@@ -3,6 +3,7 @@
 
 ## 機能
 - [[コマンドトゥート]]に記述された個人向けの設定を、[[Redis]]に保存する。
+- `token` `password` `secret` で終わる項目は暗号化して保存。
 
 ## アンダースコア名
 `user_config_command`
