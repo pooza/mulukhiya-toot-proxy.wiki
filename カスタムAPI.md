@@ -1,5 +1,5 @@
 ## 設定例
-[mulukhiya-rubicure](https://github.com/pooza/mulukhiya-rubicure)を使用した例。
+[キュアスタ！](https://precure.ml)で実際に設定している、[mulukhiya-rubicure](https://github.com/pooza/mulukhiya-rubicure)を使用した例。
 ```yaml
 api:
   custom:
@@ -69,12 +69,15 @@ api:
       path: rubicure/livecure
 ```
 
-- `path`はURLの作成に使われる。上の例だと、 `https://mstdn.example.com/mulukhiya/feed/sample/foo` になる。
+- `path`はURLの作成に使われる。上の例、一番上のエントリでは `https://precure.ml/mulukhiya/api/rubicure/series` になる。
 - `command`は、コマンドラインを配列で。標準出力に結果を出力するコマンドを事前に用意する。（後述）
 - `description`は[[モロヘイヤHOME]]での説明文に使われる。
 
 ## コマンド
 
 - 通常は、JSONを標準出力に出力する。
-- JSON以外を返すAPIでは1行目にContent-Typeヘッダ（例 `Content-Type: application/pdf`）を、2行目に空行を記述。（CGIと同じ）
+- JSON以外を返すAPIでは以下のフォーマットで。（CGIと同じ）
+  - 1行目 Content-Typeヘッダ（`Content-Type: application/pdf` 等）
+  - 2行目 空行
+  - 3行目以降 本文
 - エラー時は0以外のエラーレベルを返す。
