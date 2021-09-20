@@ -72,6 +72,7 @@ api:
 - `path`はURLの作成に使われる。上の例、先頭のエントリでは `https://precure.ml/mulukhiya/api/rubicure/series` になる。
 - `command`は、コマンドラインを配列で。標準出力に結果を出力するコマンドを事前に用意する。（後述）
 - `description`は[[モロヘイヤHOME]]での説明文に使われる。
+- 動作例 https://precure.ml/mulukhiya/app/api
 
 ## コマンド
 
