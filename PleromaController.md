@@ -30,10 +30,6 @@
 同一ホストにモロヘイヤを置く想定で。
 ```
   location = /api/v1/statuses {
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-    proxy_set_header Host $http_host;
     if ($http_x_mulukhiya != '') {
       proxy_pass http://localhost:4000;
     }
@@ -42,10 +38,6 @@
     }
   }
   location = /api/v1/media {
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-    proxy_set_header Host $http_host;
     if ($http_x_mulukhiya != '') {
       proxy_pass http://localhost:4000;
     }
@@ -54,10 +46,6 @@
     }
   }
   location ~ ^/api/v1/statuses/[a-zA-Z0-9]+/bookmark$ {
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-    proxy_set_header Host $http_host;
     if ($http_x_mulukhiya != '') {
       proxy_pass http://localhost:4000;
     }
@@ -66,10 +54,6 @@
     }
   }
   location ~ ^/api/v1/pleroma/chats/[a-zA-Z0-9]+/messages$ {
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-    proxy_set_header Host $http_host;
     set $test "${request_method}${http_x_mulukhiya}";
     if ($test != 'POST') {
       proxy_pass http://localhost:4000;

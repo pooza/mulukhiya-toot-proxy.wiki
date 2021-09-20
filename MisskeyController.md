@@ -1,4 +1,4 @@
-[めいすきー](https://github.com/mei23/misskey)等、Misskey 10.xからのフォーク（MongoDBを使用したもの）に対しては、[[MeisskeyController]]を使用すること。
+[めいすきー](https://github.com/mei23/misskey)（及びMisskey 10.xからのフォーク）に対しては、[[MeisskeyController]]を使用すること。
 
 ## 対応API
 - [POST /api/notes/create](https://dev.mis.b-shock.org/api-doc#operation/notes/create)
@@ -83,6 +83,7 @@
     }
   }
   location ^~ /mulukhiya {
+    proxy_set_header Host $host;
     proxy_pass http://localhost:3008;
   }
 ```

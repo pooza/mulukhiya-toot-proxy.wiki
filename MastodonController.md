@@ -2,11 +2,11 @@
 - [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
 - [POST /api/v1/statuses/:id/favourite](https://docs.joinmastodon.org/methods/statuses#favourite)
 - [POST /api/v1/statuses/:id/reblog](https://docs.joinmastodon.org/methods/statuses#boost)
-- POST /api/v1/statuses/:id/bookmark
+- [POST /api/v1/statuses/:id/bookmark](https://docs.joinmastodon.org/methods/statuses#bookmark)
 - [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
-- POST /api/v2/media
-- PUT /api/v1/media/:id
-- GET /api/v2/search
+- [POST /api/v2/media](https://docs.joinmastodon.org/methods/statuses/media/)
+- [PUT /api/v1/media/:id](https://docs.joinmastodon.org/methods/statuses/media)
+- [GET /api/v2/search](https://docs.joinmastodon.org/methods/search/)
 
 ## ハンドラへの制約
 特になし
