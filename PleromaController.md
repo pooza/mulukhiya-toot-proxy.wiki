@@ -84,46 +84,50 @@
 - [[Pleromaの設定項目]]
 
 ```yaml
-environment: production
-controller: pleroma
-pleroma:
-  url: https://pleroma.example.com/
-  attachment:
-    types:
-      image: image/jpeg
 agent:
-  test:
-    token: 'your_token'
   info:
-    token: 'your_token'
-postgres:
-  dsn: postgres://pleroma@localhost:5432/pleroma
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-sidekiq:
-  redis:
-    dsn: redis://localhost:6379/2
-  auth:
-    password: your_password
+    token: your_token
+  test:
+    token: your_token
 alert:
   hooks:
     - https://hooks.slack.com/services/xxxxx
     - https://discordapp.com/api/webhooks/xxxxx/slack
-tagging:
-  default_tags:
-    - デフォルトタグ1
-    - デフォルトタグ2
-  dictionaries:
-    - url: https://mstdn.example.com/dictionaries/dic1
-      fields:
-        - field1
-        - field2
-    - url: https://mstdn.example.com/dictionaries/dic2
-      type: relative
-    - url: https://mstdn.example.com/dictionaries/dic3
-      type: mecab
+controller: pleroma
 crypt:
-  salt: your_salt
   password: your_password
+  salt: your_salt
+environment: production
+handler:
+  default_tag:
+    tags:
+      - タグ1
+      - タグ2
+  dictionary_tag:
+    dics: []
+  hexo_announce:
+    category: お知らせ
+  image_resize:
+    pixel: 1920
+  itunes_image:
+    disable: true
+  spotify_image:
+    disable: true
+  you_tube_image:
+    disable: true
+pleroma:
+  attachment:
+    types:
+      image: image/jpeg
+  url: https://pleroma.example.com/
+postgres:
+  dsn: postgres://pleroma@localhost:5432/pleroma
+sidekiq:
+  auth:
+    password: your_password
+  redis:
+    dsn: redis://localhost:6379/2
+user_config:
+  redis:
+    dsn: redis://localhost:6379/1
 ```
