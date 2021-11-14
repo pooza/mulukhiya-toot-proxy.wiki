@@ -23,6 +23,7 @@
 ## イベントへの制約
 
 以下の[[イベント]]には対応していない。
+
 - `pre_thumbnail`
 - `post_thumbnail`
 - `post_fav`

@@ -1,4 +1,5 @@
 ## 設定例
+
 ```yaml
 sidekiq:
   redis:

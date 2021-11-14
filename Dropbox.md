@@ -6,7 +6,8 @@ Dropboxを利用する為には、事前に[デベロッパサイト](https://ww
 - アプリのアクセストークンを生成
 
 ググれば多くの解説があるけど、例えばここ。
-https://gahaha.xyz/category1/dropboxdevelopergetaccesstoken.html
+
+- [Dropbox developerからアクセストークンの取得](https://gahaha.xyz/category1/dropboxdevelopergetaccesstoken.html)
 
 ## 利用上の注意
 

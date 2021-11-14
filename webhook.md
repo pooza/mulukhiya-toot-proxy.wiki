@@ -23,9 +23,11 @@ JSONのペイロードは、Slack Incoming Webhooksのサブセット。curlを�
 ```sh
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"敵が増えてきた時に仕掛けてくるフラッシュ攻撃には気をつけろ！"}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
+
 ### 添付画像を含む投稿
 
 attachments要素に注目。
+
 ```sh
 curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につかまれると、体力ゲージが減少していく。","attachments":[{"image_url": "https://image.example.com/image.png"}]}' https://mstdn.example.com/mulukhiya/webhook/xxxx
 ```
@@ -51,10 +53,9 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 
 ### Slack Incoming Webhooksのblocks形式
 
-Slack Incoming Webhooksとの互換性の為に、通常形式とは別に利用可能な形式。
-元々の仕様 https://api.slack.com/reference/messaging/payload
-
-以下の様に、モロヘイヤではSlack Incoming Webhooksの一部の必須項目を省略してよい。
+- Slack Incoming Webhooksとの互換性の為に、通常形式とは別に利用可能な形式。
+- [元々の仕様](https://api.slack.com/reference/messaging/payload)
+- 以下の様に、モロヘイヤではSlack Incoming Webhooksの一部の必須項目を省略してよい。
 
 ```json
 {

@@ -1,7 +1,6 @@
 ## 開き方
 
-設置先インスタンスの `GET /mulukhiya` を開く。
-例えばキュアスタ！なら、 https://precure.ml/mulukhiya 。
+- 設置先インスタンスの `GET /mulukhiya` を開く。 [キュアスタ！の例](https://precure.ml/mulukhiya)
 
 ## 最初にやること
 
