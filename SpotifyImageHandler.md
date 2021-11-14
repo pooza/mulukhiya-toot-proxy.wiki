@@ -5,18 +5,20 @@
 ## 機能
 - アルバム画像を添付。
 
+## 実験的機能
+
+デフォルトでは無効。有効にするには、\[[設定ファイル]]に以下を記述。
+
+```yaml
+handler:
+  spotify_image:
+    disable: false
+```
+
 ## コントローラーによる制約
 - [[MisskeyController]]対応は未実装
 - [[PleromaController]]対応は未実装
 - [[MeisskeyController]]対応は未実装
-
-## 実験的機能
-デフォルトでは無効。有効にするには、[[設定ファイル]]に以下を記述。
-```yaml
-handler:
-  amazon_image:
-    disable: false
-```
 
 ## アンダースコア名
 `spotify_image`
