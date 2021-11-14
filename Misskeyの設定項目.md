@@ -1,4 +1,5 @@
 ## 設定例
+
 ```yaml
 misskey:
   url: https://misskey.example.com/
@@ -9,7 +10,9 @@ misskey:
     callback:
       enable: false
 ```
+
 ## 詳細
+
 ### /misskey/url
 
 - インスタンスのルートURLを記述。必須。

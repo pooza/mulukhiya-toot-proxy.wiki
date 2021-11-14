@@ -1,4 +1,5 @@
 ## 対応API
+
 - [POST /api/v1/statuses](https://docs.joinmastodon.org/methods/statuses#publish-new-status)
 - [POST /api/v1/statuses/:id/favourite](https://docs.joinmastodon.org/methods/statuses#favourite)
 - [POST /api/v1/statuses/:id/reblog](https://docs.joinmastodon.org/methods/statuses#boost)
@@ -9,18 +10,22 @@
 - [GET /api/v2/search](https://docs.joinmastodon.org/methods/search/)
 
 ## ハンドラへの制約
+
 特になし
 
 ## イベントへの制約
+
 以下の[[イベント]]には対応していない。
+
 - `pre_chat`
 - `post_chat`
 
 ## nginxの設定例
+
 [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
 に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
 
-```
+```nginx
   location ~ ^/api/v[0-9]+/(statuses|media|search)$ {
     proxy_set_header Host $host;
     proxy_set_header X-Real-IP $remote_addr;
@@ -85,7 +90,9 @@
 ```
 
 ## 設定ファイルのサンプル
+
 - [[Mastodonの設定項目]]
+
 ```yaml
 environment: production
 mastodon:
@@ -137,15 +144,18 @@ crypt:
 ## 本体改造
 
 ### ファイルアップロード時の制約を回避
+
 アップロード関連の[[ハンドラ]]を利用する場合は、
 `app/javascript/mastodon/utils/resize_image.js` の既存コードを全て削除し、
 代わりに以下のコードを貼り付け。
 （「実質何もしない」様に書き換えている）
+
 ```javascript
 export default inputFile => new Promise(resolve => {
   resolve(inputFile);
 });
 ```
+
 修正後はいつもの様に、 `RAILS_ENV=production bundle exec rails assets:precompile` を実行。
 
 これを行うことにより、アップロードした全てのファイルに[[ImageMagick]]や[[ffmpeg]]を通せる様になる。

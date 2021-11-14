@@ -9,6 +9,7 @@
 投稿送信等のAPIの実行をトリガーとして、順次[[ハンドラ]]群を実行する。
 
 ## 利用者向け
+
 手前味噌ですが、開発者が運営しているMastodonインスタンス[キュアスタ！](https://precure.ml)のユーザー向けの記事が含まれます。
 本文中の「キュア！」は、「トゥート」と読み替えてください。
 
@@ -24,7 +25,9 @@
 - [Slack互換webhook](https://blog.precure.ml/articles/Slack%E4%BA%92%E6%8F%9Bwebhook/)
 
 ## 管理者向け
+
 ### セットアップ
+
 - [[動作環境]]
 - [[設置の手順]]
 - [[設定ファイル]]
@@ -53,7 +56,9 @@
 - [[カスタムフィード]]
 - [[カスタムAPI]]
 - [[番組表]]
+
 ### 外部ツール/サービス
+
 - [[Redis]]
 - [[GROWI]]
 - [[ImageMagick]]
@@ -62,7 +67,9 @@
 - [[Hexo]]
 - [[Lemmy]]
 - [[GitHub]]
+
 ### 機能
+
 - [[コマンドトゥート]]
 - [[コントローラー]]
   - [[MastodonController]]
@@ -85,7 +92,6 @@
   - [[HexoAnnounceHandler]]
   - [[ImageFormatConvertHandler]]
   - [[ImageResizeHandler]]
-  - [[ItunesImageHandler]]
   - [[ItunesNowplayingHandler]]
   - [[ItunesURLHandler]]
   - [[ItunesURLNowplayingHandler]]
@@ -108,7 +114,6 @@
   - [[VideoFormatConvertHandler]]
   - [[WebhookImageHandler]]
   - [[WelcomeMentionHandler]]
-  - [[YouTubeImageHandler]]
   - [[YouTubeURLNowplayingHandler]]
 - [[公開API]]
 - [[お知らせ]]
@@ -122,5 +127,6 @@
 - [[イベント]]
 
 ## その他
+
 - [[開発者連絡先]]
 - [[リリースを追う]]

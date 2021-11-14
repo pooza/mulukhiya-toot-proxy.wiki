@@ -1,4 +1,5 @@
 ## 設定例
+
 ```yaml
 annict:
   oauth:
@@ -19,6 +20,7 @@ sidekiq:
 ```
 
 ## 詳細
+
 ### /annict/oauth/client/id
 
 - AnnictのクライアントIDを指定。

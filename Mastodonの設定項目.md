@@ -1,4 +1,5 @@
 ## 設定例
+
 ```yaml
 mastodon:
   url: https://mstdn.example.com/
@@ -8,7 +9,9 @@ mastodon:
   search:
     limit: 100
 ```
+
 ## 詳細
+
 ### /mastodon/url
 
 - インスタンスのルートURLを記述。

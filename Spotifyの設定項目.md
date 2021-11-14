@@ -1,12 +1,15 @@
 ## 設定例
-```
+
+```yaml
 spotify:
   client:
     id: hoge
     secret: fuga
   language: ja,en-US;q=0.9,en;q=0.8
 ```
+
 ## 詳細
+
 ### /spotify/client/id
 
 - SpotifyのClient IDを指定。

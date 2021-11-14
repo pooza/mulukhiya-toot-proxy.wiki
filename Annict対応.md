@@ -1,6 +1,6 @@
-アニメ視聴記録サービス[Annict](https://annict.com)との連動が出来る。
-
 ## 機能
+
+アニメ視聴記録サービス[Annict](https://annict.com)との連動が出来る。
 
 - Annictで行った、アニメの視聴記録のまとめが、インスタンスに投稿される。
   - [サンプル](https://precure.ml/@pooza/104678450014333562)

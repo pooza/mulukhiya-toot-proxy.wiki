@@ -23,12 +23,15 @@ handler:
 - [[MeisskeyController]]対応は未実装
 
 ## アンダースコア名
+
 `you_tube_image`
 
 ## 対象イベント
+
 - [[イベント]] `pre_toot`
 - [[イベント]] `pre_webhook`
 - [[イベント]] `pre_chat`
 
 ## 関連する設定項目
+
 - [[/google/api/key|YouTubeの設定項目|googleapikey]]

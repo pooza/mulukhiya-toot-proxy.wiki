@@ -1,5 +1,7 @@
 ## 設定例
+
 [キュアスタ！](https://precure.ml)で実際に設定している、[mulukhiya-rubicure](https://github.com/pooza/mulukhiya-rubicure)を使用した例。
+
 ```yaml
 api:
   custom:

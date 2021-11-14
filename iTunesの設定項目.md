@@ -1,10 +1,13 @@
 ## 設定例
+
 ```yaml
 itunes:
   country: jp
   lang: ja_jp
 ```
+
 ## 詳細
+
 ### /itunes/country
 
 - iTunes Search APIを利用する際のパラメータ。
