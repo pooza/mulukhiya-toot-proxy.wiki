@@ -1,3 +1,5 @@
+__4.13.0までの情報が含まれません。近日更新予定。__
+
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
