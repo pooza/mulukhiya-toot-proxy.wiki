@@ -3,13 +3,13 @@
 ```yaml
 handler:
   hexo_announce:
-    path: /usr/local/hexo/source/_drafts
+    dir: /usr/local/hexo/source/_drafts
     category: ニュース
 ```
 
 ## 詳細
 
-### /handler/hexo_announce/path
+### /handler/hexo_announce/dir
 
 - [[お知らせ]]の下書きを保存するディレクトリを指定。
 - [[Hexo]]の`_drafts`ディレクトリを指定するとよい。
