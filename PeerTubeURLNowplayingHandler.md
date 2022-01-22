@@ -8,12 +8,12 @@
 
 ## 機能
 
-- YouTubeでの動画タイトル、チャンネル名を追記。
+- PeerTubeでの動画タイトル、チャンネル名を追記。
 - [[TaggingHandler]]が有効なら、チャンネル名のハッシュタグを追加。
 
 ## アンダースコア名
 
-`you_tube_url_nowplaying`
+`peer_tube_url_nowplaying`
 
 ## 対象イベント
 
