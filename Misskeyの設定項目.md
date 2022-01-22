@@ -5,9 +5,6 @@ misskey:
   url: https://misskey.example.com/
   status:
     label: キュア！
-  oauth:
-    callback:
-      enable: false
 ```
 
 ## 詳細
@@ -19,8 +16,3 @@ misskey:
 ### /misskey/status/label
 
 - 「ノート」を別の文言にしているインスタンスでは、要修正。
-
-### /meisskey/oauth/callback/enable
-
-- OAuth認証でコールバックURLを指定しない場合に `false`。
-- デフォルトは `true`。
