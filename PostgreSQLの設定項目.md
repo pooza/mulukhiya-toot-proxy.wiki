@@ -6,6 +6,7 @@ postgres:
   query_log: false
   slow_query:
     seconds: 3
+  pgroonga: true
 ```
 
 ## 詳細
@@ -26,3 +27,13 @@ postgres:
 
 - スロークエリーと判定される秒数を指定。デフォルトは `3` 。
 - 今のところはクエリーログに影響するのみ。
+
+### /postgres/pgroonga
+
+- `true`を設定すると、一部のSQLが[PGroonga](https://pgroonga.github.io/ja/)対応になる。[[MastodonControllerのみ]]
+- 以下の手順で、事前にインデックスを作成する必要あり。
+
+```sql
+CREATE INDEX pgroonga_statuses_text_index ON statuses USING pgroonga (text);
+CREATE INDEX pgroonga_media_attachments_description_index ON media_attachments USING pgroonga (description);
+```

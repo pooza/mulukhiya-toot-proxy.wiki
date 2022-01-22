@@ -3,6 +3,7 @@
 ```yaml
 bundler:
   install: false
+  did_you_mean: false
 ```
 
 ## 詳細
@@ -10,3 +11,7 @@ bundler:
 ### /bundler/install
 
 - `false`を指定すると、起動時の`bundle install`動作を行わない。デフォルトは`true`。
+
+### /bundler/did_you_mean
+
+- `false`を指定すると、Rubyを`--disable-did_you_mean`オプションを加えて起動する。デフォルトは`true`。
