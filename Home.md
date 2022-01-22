@@ -34,6 +34,7 @@
   - [[基本的な設定項目]]
   - [[PostgreSQLの設定項目]]
   - [[MongoDBの設定項目]]
+  - [[bundlerに関する設定項目]]
   - [[Sidekiqの設定項目]]
   - [[Amazonの設定項目]]
   - [[Spotifyの設定項目]]
