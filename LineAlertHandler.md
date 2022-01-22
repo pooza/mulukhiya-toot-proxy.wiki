@@ -16,5 +16,5 @@
 
 ## 関連する設定項目
 
-- [[/handler/alert_line/to|例外通知に関する設定項目#handleralert_lineto]]
-- [[/handler/alert_line/token|例外通知に関する設定項目#handleralert_linetoken]]
+- [[/handler/line_alert/to|例外通知に関する設定項目#handlerline_alertto]]
+- [[/handler/line_alert/token|例外通知に関する設定項目#handlerline_alerttoken]]
