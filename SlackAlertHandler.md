@@ -5,7 +5,7 @@
 ## 機能
 
 - 発生した例外をSlack互換webhookに送信する。
-- 宛先は[[/alert/hooks|例外通知に関する設定項目#alerthooks]]で指定。複数指定できる。
+- 宛先は[[/handler/slack_alert/hooks|例外通知に関する設定項目#handlerslack_alerthooks]]で指定。複数指定できる。
 
 ## アンダースコア名
 
@@ -17,4 +17,4 @@
 
 ## 関連する設定項目
 
-- [[/alert/hooks|例外通知に関する設定項目#alerthooks]]
+- [[/handler/slack_alert/hooks|例外通知に関する設定項目#handlerslack_alerthooks]]
