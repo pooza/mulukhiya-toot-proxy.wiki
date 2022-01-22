@@ -21,4 +21,4 @@
 
 ## 関連する設定項目
 
-- [[/google/api/key|YouTubeの設定項目|googleapikey]]
+- [[/google/api/key|YouTubeの設定項目#googleapikey]]

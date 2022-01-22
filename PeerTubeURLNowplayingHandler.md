@@ -1,0 +1,26 @@
+## 対象とする投稿
+
+- `#nowplaying PeerTubeの動画URL\n` パターンを含んだ投稿。
+- そのPeerTubeインスタンスが、[[/peer_tube/hosts|YouTubeの設定項目#peer_tubehosts]]に含まれること。
+  - デフォルトでは、[FediMovie](https://fedimovie.com/)のみ対象。
+
+- [[コマンドトゥート]]は対象外。
+
+## 機能
+
+- YouTubeでの動画タイトル、チャンネル名を追記。
+- [[TaggingHandler]]が有効なら、チャンネル名のハッシュタグを追加。
+
+## アンダースコア名
+
+`you_tube_url_nowplaying`
+
+## 対象イベント
+
+- [[イベント]] `pre_toot`
+- [[イベント]] `pre_webhook`
+- [[イベント]] `pre_chat`
+
+## 関連する設定項目
+
+- [[/peer_tube/hosts|YouTubeの設定項目#peer_tubehosts]]
