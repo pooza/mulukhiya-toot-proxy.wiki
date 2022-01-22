@@ -40,6 +40,7 @@
   - [[Spotifyの設定項目]]
   - [[iTunesの設定項目]]
   - [[YouTubeの設定項目]]
+  - [[PeerTubeの設定項目]]
   - [[Annictの設定項目]]
   - [[Mastodonの設定項目]]
   - [[Misskeyの設定項目]]

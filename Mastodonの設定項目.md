@@ -4,7 +4,6 @@
 mastodon:
   url: https://mstdn.example.com/
   status:
-    max_length: 600
     label: キュア！
   search:
     limit: 100
@@ -15,11 +14,6 @@ mastodon:
 ### /mastodon/url
 
 - インスタンスのルートURLを記述。
-
-### /mastodon/status/max_length
-
-- トゥートの最大文字長。デフォルトは`500`。
-- インスタンスを改造し、`500`より大きな数値にしている場合は要修正。
 
 ### /mastodon/status/label
 
