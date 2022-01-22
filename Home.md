@@ -1,5 +1,3 @@
-__4.13.0の情報が含まれません。近日更新予定。__
-
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
@@ -93,6 +91,7 @@ __4.13.0の情報が含まれません。近日更新予定。__
   - [[GrowiBookmarkHandler]]
   - [[GrowiClippingCommandHandler]]
   - [[HexoAnnounceHandler]]
+  - [[ImageCopyrightHandler]]
   - [[ImageFormatConvertHandler]]
   - [[ImageResizeHandler]]
   - [[ItunesNowplayingHandler]]
