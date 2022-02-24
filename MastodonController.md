@@ -23,9 +23,7 @@
 
 ## nginxの設定例
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/mastodon.nginx
-- [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
-に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/mastodon.nginx)
 
 ## 設定ファイルのサンプル
 

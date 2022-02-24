@@ -31,9 +31,7 @@
 
 ## nginxの設定例
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/misskey.nginx
-- [Misskey公式の設定例](https://github.com/syuilo/misskey/blob/develop/docs/examples/misskey.nginx)を使用し、
-同一ホストにモロヘイヤを置く想定で。
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/misskey.nginx)
 
 ## 設定ファイルのサンプル
 

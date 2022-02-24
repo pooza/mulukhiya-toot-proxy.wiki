@@ -31,9 +31,7 @@
 
 ## nginxの設定例
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/pleroma.nginx
-[標準の設定ファイル](https://git.pleroma.social/pleroma/pleroma/-/blob/develop/installation/pleroma.nginx)を使用し、
-同一ホストにモロヘイヤを置く想定で。
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/pleroma.nginx)
 
 ## 設定ファイルのサンプル
 
