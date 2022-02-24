@@ -23,126 +23,14 @@
 
 ## nginxの設定例
 
-[Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/mastodon.nginx
+- [Mastodon公式](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md)
 に載っている手順通りにnginxを設定し、同一ホストにモロヘイヤを設置する想定。
-
-```nginx
-  location ~ ^/api/v[0-9]+/(statuses|media|search)$ {
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto https;
-    proxy_set_header Proxy "";
-    proxy_pass_header Server;
-    proxy_buffering off;
-    proxy_redirect off;
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection $connection_upgrade;
-    tcp_nodelay on;
-    if ($http_x_mulukhiya != '') {
-      proxy_pass http://localhost:3000;
-    }
-    if ($http_x_mulukhiya = '') {
-      proxy_pass http://localhost:3008;
-    }
-  }
-  location ~ ^/api/v[0-9]+/statuses/[0-9]+/(favourite|reblog|bookmark)$ {
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto https;
-    proxy_set_header Proxy "";
-    proxy_pass_header Server;
-    proxy_buffering off;
-    proxy_redirect off;
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection $connection_upgrade;
-    tcp_nodelay on;
-
-    if ($http_x_mulukhiya != '') {
-      proxy_pass http://localhost:3000;
-    }
-    if ($http_x_mulukhiya = '') {
-      proxy_pass http://localhost:3008;
-    }
-  }
-  location ~ ^/api/v[0-9]+/media/[0-9]+$ {
-    proxy_pass_header Server;
-    set $test "${request_method}${http_x_mulukhiya}";
-    if ($test ~* '^PUT.+') {
-      proxy_pass http://localhost:3000;
-    }
-    if ($test = 'PUT') {
-      proxy_pass http://localhost:3008;
-    }
-    if ($test ~* '^(GET|POST)') {
-      proxy_pass http://localhost:3000;
-    }
-  }
-  location ^~ /mulukhiya {
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
-    proxy_set_header Host $http_host;
-    proxy_redirect off;
-    proxy_pass http://localhost:3008;
-  }
-```
 
 ## 設定ファイルのサンプル
 
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/local/local-mastodon.yaml
 - [[Mastodonの設定項目]]
-
-```yaml
-agent:
-  info:
-    token: your_token
-  test:
-    token: your_token
-alert:
-  hooks:
-    - https://hooks.slack.com/services/xxxxx
-    - https://discordapp.com/api/webhooks/xxxxx/slack
-crypt:
-  password: your_password
-  salt: your_salt
-environment: production
-handler:
-  default_tag:
-    tags:
-      - タグ1
-      - タグ2
-  dictionary_tag:
-    dics: []
-  hexo_announce:
-    category: お知らせ
-  image_resize:
-    pixel: 1920
-  itunes_image:
-    disable: true
-  spotify_image:
-    disable: true
-  you_tube_image:
-    disable: true
-mastodon:
-  search:
-    limit: 100
-  url: https://mstdn.example.com/
-postgres:
-  dsn: postgres://postgres@localhost:5432/mastodon
-sidekiq:
-  auth:
-    password: your_password
-  redis:
-    dsn: redis://localhost:6379/2
-  schedule:
-    announcement:
-      every: 10m
-user_config:
-  redis:
-    dsn: redis://localhost:6379/1
-```
 
 ## 本体改造
 
