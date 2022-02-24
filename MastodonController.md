@@ -19,6 +19,7 @@
 
 - `pre_chat`
 - `post_chat`
+- `post_reaction`
 
 ## nginxの設定例
 

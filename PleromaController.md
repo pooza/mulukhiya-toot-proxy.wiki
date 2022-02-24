@@ -21,8 +21,6 @@
 
 - `pre_thumbnail`
 - `post_thumbnail`
-- `post_fav`
-- `post_boost`
 - `post_search`
 - `announce`
 - `follow`
