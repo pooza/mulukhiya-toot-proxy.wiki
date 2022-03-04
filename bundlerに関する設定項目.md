@@ -10,7 +10,7 @@ bundler:
 
 ### /bundler/install
 
-- `false`を指定すると、起動時の`bundle install`動作を行わない。デフォルトは`false`。
+- `false`を指定すると、起動時の`bundle install`動作を行わない。デフォルトは`true`。
 
 ### /bundler/did_you_mean
 
