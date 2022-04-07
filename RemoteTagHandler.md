@@ -6,8 +6,8 @@
 
 ## 機能
 
-- 本文に `プリキュア` が含まれる場合は、[キュアスタ！](https://precure.ml)由来のハッシュタグと `#precure_fun` を加える。
-- 本文に `ダイの大冒険` が含まれる場合は、[デルムリン丼](https://mstdn.delmulin.com)由来のハッシュタグと `#delmulin` を加える。
+- 本文に `プリキュア` 等が含まれる場合は、[キュアスタ！](https://precure.ml)由来のハッシュタグと `#precure_fun` を加える。
+- 本文に `ダイの大冒険` 等が含まれる場合は、[デルムリン丼](https://mstdn.delmulin.com)由来のハッシュタグと `#delmulin` を加える。
 
 ## アンダースコア名
 

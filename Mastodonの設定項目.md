@@ -7,6 +7,9 @@ mastodon:
     label: キュア！
   search:
     limit: 100
+  streaming:
+    root_cert_file: /etc/ssl/cert.pem
+    verify_peer: true
 ```
 
 ## 詳細
@@ -23,3 +26,12 @@ mastodon:
 
 - 検索APIの件数上限。
 - デフォルトは`40`。（Mastodon本来のデフォルトは`20`）
+
+### /mastodon/streaming/root_cert_file
+
+- [[リスナー]]が接続に使用するルート証明書。通常は設定不要。
+
+### /mastodon/streaming/verify_peer
+
+- [[リスナー]]が接続の際に、証明書の検証を行うかどうか。デフォルトは`true`。
+- やむを得ない場合にのみ`false`に。通常は`root_cert_file`を修正してがんばってください。

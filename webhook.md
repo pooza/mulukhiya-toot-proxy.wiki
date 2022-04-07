@@ -39,6 +39,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 ```json
 {
   "spoiler_text": "ネタバレ注意",
+  "visibility": "unlisted",
   "text": "つかみ男につかまれると、体力ゲージが減少していく。",
   "attachments": [
     {
@@ -49,7 +50,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 ```
 
 - 通常用途には通常形式を推奨。
-- `attachments` や `spoiler_text` は省略可能。
+- `visibility` `attachments` `spoiler_text` は省略可能。
 
 ### Slack Incoming Webhooksのblocks形式
 
