@@ -30,7 +30,7 @@ postgres:
 
 ### /postgres/pgroonga
 
-- `true`を設定すると、一部のSQLが[PGroonga](https://pgroonga.github.io/ja/)対応になる。[[MastodonControllerのみ]]
+- `true`を設定すると、一部のSQLが[PGroonga](https://pgroonga.github.io/ja/)対応になる。[[MastodonController]]のみ
 - 以下の手順で、事前にインデックスを作成する必要あり。
 
 ```sql
