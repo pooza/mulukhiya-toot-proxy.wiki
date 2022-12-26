@@ -1,3 +1,5 @@
+__少しだけ内容が古くなっています。お正月にでも更新します。__
+
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
