@@ -34,8 +34,7 @@
 - [[ffmpeg]]
 - [[Sidekiq]]
 - [[Hexo]]
-- [[Lemmy]]
-- [[Nextcloud]]
+- [[PieFed]]
 - [[GitHub]]
 
 ### 機能

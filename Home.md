@@ -1,5 +1,3 @@
-__少しだけ内容が古くなっています。お正月にでも更新します。__
-
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/tootsuite/mastodon) /
@@ -72,8 +70,7 @@ __少しだけ内容が古くなっています。お正月にでも更新しま
 - [[ffmpeg]]
 - [[Sidekiq]]
 - [[Hexo]]
-- [[Lemmy]]
-- [[Nextcloud]]
+- [[PieFed]]
 - [[GitHub]]
 
 ### 機能
@@ -89,6 +86,7 @@ __少しだけ内容が古くなっています。お正月にでも更新しま
 - [[ハンドラ]]
   - [[AmazonURLHandler]]
   - [[AnnouncementMentionHandler]]
+  - [[AnimationImageFormatConvertHandler]] ⚠️ 廃止
   - [[AudioFormatConvertHandler]]
   - [[CanonicalURLHandler]]
   - [[DefaultTagHandler]]
@@ -104,14 +102,12 @@ __少しだけ内容が古くなっています。お正月にでも更新しま
   - [[ItunesNowplayingHandler]]
   - [[ItunesURLHandler]]
   - [[ItunesURLNowplayingHandler]]
-  - [[LemmyBookmarkHandler]]
-  - [[LemmyClippingCommandHandler]]
+  - [[PieFedBookmarkHandler]] 🆕
+  - [[PieFedClippingCommandHandler]] 🆕
   - [[LineAlertHandler]]
   - [[MailAlertHandler]]
   - [[MediaTagHandler]]
   - [[MentionVisibilityHandler]]
-  - [[NextcloudBookmarkHandler]]
-  - [[NextcloudClippingCommandHandler]]
   - [[PeerTubeURLNowplayingHandler]]
   - [[PostAnnounceHandler]]
   - [[RemoteTagHandler]]
