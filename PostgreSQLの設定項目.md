@@ -2,7 +2,7 @@
 
 ```yaml
 postgres:
-  dsn: postgres://misskey:passowrd@localhost:5432/misskey
+  dsn: postgres://misskey:password@localhost:5432/misskey
   query_log: false
   slow_query:
     seconds: 3

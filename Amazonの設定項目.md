@@ -6,29 +6,32 @@
 ## 設定例
 
 ```yaml
-amazon:
-  associate_tag: hogefuga-22
-  access_key: fugafuga
-  secret_key: piyopiyo
-  affiliate: true
+service:
+  amazon:
+    associate_tag: hogefuga-22
+    access_key: fugafuga
+    secret_key: piyopiyo
+    affiliate: true
 ```
+
+> **Note:** 5.0で `amazon:` から `service/amazon` 配下に移動しました。
 
 ## 詳細
 
-### /amazon/associate_tag
+### /service/amazon/associate_tag
 
 - Amazonのアソシエイトタグを指定。
 
-### /amazon/access_key
+### /service/amazon/access_key
 
 - Amazonアソシエイトのアクセスキーを指定。
 
-### /amazon/secret_key
+### /service/amazon/secret_key
 
 - Amazonアソシエイトのシークレットキーを指定。
 
-### /amazon/affiliate
+### /service/amazon/affiliate
 
 - Amazonのアフィリエイトを使用する場合は `true` を指定。
 - デフォルトは`false`、アフィリエイトを使用しない場合は指定不要。
-- URLの末尾に `/amazon/associate_tag` で設定したタグが、上記の例で言えば `?tag=hogefuga-22` の形式で追加される。
+- URLの末尾に `/service/amazon/associate_tag` で設定したタグが、上記の例で言えば `?tag=hogefuga-22` の形式で追加される。
