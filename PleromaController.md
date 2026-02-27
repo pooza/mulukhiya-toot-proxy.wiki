@@ -1,3 +1,7 @@
+> **Note:** Pleroma対応は5.0で未対応となりました。v4ブランチでは引き続き利用できます。
+
+以下は4.xでの情報です。
+
 ## 対応API
 
 - POST /api/v1/statuses
@@ -9,10 +13,8 @@
 
 以下の[[ハンドラ]]には対応していない。
 
-- [[FilterCommandHandler]]
 - [[ItunesImageHandler]]
 - [[YouTubeImageHandler]]
-- [[AmazonImageHandler]]
 - [[SpotifyImageHandler]]
 
 ## イベントへの制約
@@ -29,11 +31,6 @@
 
 - [[お知らせ]]には非対応。
 
-## nginxの設定例
-
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/pleroma.nginx)
-
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/local/local-pleroma.yaml
 - [[Pleromaの設定項目]]

@@ -1,23 +1,21 @@
 ## 概要
 
-- [めいすきー](https://github.com/mei23/misskey)（及びMisskey 10.xからのフォーク）に対しては、[[MeisskeyController]]を使用すること。
+- Misskey 12.x以降のフォーク（Sharkey, Firefish, CherryPick等）にも対応。
+- めいすきー（Misskey 10.xフォーク）に対しては、4.xの[[MeisskeyController]]を使用すること。（5.0で未対応）
 
 ## 対応API
 
-- [POST /api/notes/create](https://dev.mis.b-shock.org/api-doc#operation/notes/create)
-- [POST /api/notes/favorites/create](https://dev.mis.b-shock.org/api-doc#operation/notes/favorites/create)
-- [POST /api/drive/files/create](https://dev.mis.b-shock.org/api-doc#operation/drive/files/create)
-- [POST /api/drive/files/find-by-hash](https://dev.mis.b-shock.org/api-doc#operation/drive/files/find-by-hash)
-- [POST /api/messaging/messages/create](https://dev.mis.b-shock.org/api-doc#operation/messaging/messages/create)
+- POST /api/notes/create
+- POST /api/notes/favorites/create
+- POST /api/drive/files/create
+- POST /api/drive/files/find-by-hash
 
 ## ハンドラへの制約
 
 以下の[[ハンドラ]]には対応していない。
 
-- [[FilterCommandHandler]]
 - [[ItunesImageHandler]]
 - [[YouTubeImageHandler]]
-- [[AmazonImageHandler]]
 - [[SpotifyImageHandler]]
 
 ## イベントへの制約
@@ -26,14 +24,12 @@
 
 - `pre_thumbnail`
 - `post_thumbnail`
-- `post_fav`
-- `post_search`
 
 ## nginxの設定例
 
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/misskey.nginx)
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/nginx/misskey.nginx)
 
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/local/local-misskey.yaml
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/local/local-misskey.yaml
 - [[Misskeyの設定項目]]

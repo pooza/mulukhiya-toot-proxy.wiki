@@ -1,3 +1,7 @@
+> **Note:** めいすきー対応は5.0で未対応となりました。v4ブランチでは引き続き利用できます。
+
+以下は4.xでの情報です。
+
 ## 概要
 
 [めいすきー](https://github.com/mei23/misskey)等、Misskey 10.xからのフォーク（MongoDBを使用したもの）に対するコントローラー。
@@ -5,19 +9,17 @@
 
 ## 対応API
 
-- [POST /api/notes/create](https://dev.mis.b-shock.org/api-doc#operation/notes/create)
-- [POST /api/notes/favorites/create](https://dev.mis.b-shock.org/api-doc#operation/notes/favorites/create)
-- [POST /api/drive/files/create](https://dev.mis.b-shock.org/api-doc#operation/drive/files/create)
-- [POST /api/messaging/messages/create](https://dev.mis.b-shock.org/api-doc#operation/messaging/messages/create)
+- POST /api/notes/create
+- POST /api/notes/favorites/create
+- POST /api/drive/files/create
+- POST /api/messaging/messages/create
 
 ## ハンドラへの制約
 
 以下の[[ハンドラ]]には対応していない。
 
-- [[FilterCommandHandler]]
 - [[ItunesImageHandler]]
 - [[YouTubeImageHandler]]
-- [[AmazonImageHandler]]
 - [[SpotifyImageHandler]]
 
 ## イベントへの制約
@@ -29,11 +31,6 @@
 - `post_fav`
 - `post_search`
 
-## nginxの設定例
-
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/meisskey.nginx)
-
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/local/local-meisskey.yaml
 - [[めいすきーの設定項目]]

@@ -17,17 +17,16 @@
 
 以下の[[イベント]]には対応していない。
 
-- `pre_chat`
-- `post_chat`
+- `pre_draft`
 - `post_reaction`
 
 ## nginxの設定例
 
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/nginx/mastodon.nginx)
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/nginx/mastodon.nginx)
 
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/master/config/sample/local/local-mastodon.yaml
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/local/local-mastodon.yaml
 - [[Mastodonの設定項目]]
 
 ## 本体改造
@@ -47,4 +46,4 @@ export default inputFile => new Promise(resolve => {
 
 修正後はいつもの様に、 `RAILS_ENV=production bundle exec rails assets:precompile` を実行。
 
-これを行うことにより、アップロードした全てのファイルに[[ImageMagick]]や[[ffmpeg]]を通せる様になる。
+これを行うことにより、アップロードした全てのファイルにlibvipsや[[ffmpeg]]を通せる様になる。
