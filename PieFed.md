@@ -14,7 +14,6 @@ PieFedは、Lemmyと同様の機能を提供しつつ、より軽量で効率的
 
 - [[PieFedBookmarkHandler]] - ブックマークされた投稿をPieFedに保存
 - [[PieFedClippingCommandHandler]] - コマンドトゥートでPieFedに保存
-- [[PieFedAnnounceHandler]] - 新着お知らせをPieFedに投稿
 
 ## 設定
 
@@ -25,8 +24,9 @@ PieFedとの連携には、事前に設定が必要です。詳細は[[PieFedの
 PieFedのAPIバージョンは設定ファイルで指定できます：
 
 ```yaml
-piefed:
-  api_version: alpha  # 既定値はalpha
+service:
+  piefed:
+    api_version: alpha  # 既定値はalpha
 ```
 
 通常はデフォルトのまま変更不要です。
