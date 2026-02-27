@@ -1,7 +1,7 @@
 ## 対象とする投稿
 
 - `#nowplaying PeerTubeの動画URL\n` パターンを含んだ投稿。
-- そのPeerTubeインスタンスが、[[/peer_tube/hosts|PeerTubeの設定項目#peer_tubehosts]]に含まれること。
+- そのPeerTubeインスタンスが、[[/service/peer_tube/hosts|PeerTubeの設定項目#servicepeer_tubehosts]]に含まれること。
   - デフォルトでは、[FediMovie](https://fedimovie.com/)のみ対象。
 
 - [[コマンドトゥート]]は対象外。
@@ -23,4 +23,4 @@
 
 ## 関連する設定項目
 
-- [[/peer_tube/hosts|PeerTubeの設定項目#peer_tubehosts]]
+- [[/service/peer_tube/hosts|PeerTubeの設定項目#servicepeer_tubehosts]]

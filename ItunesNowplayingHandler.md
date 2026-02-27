@@ -19,5 +19,5 @@
 
 ## 関連する設定項目
 
-- [[/itunes/country|iTunesの設定項目#itunescountry]]
-- [[/itunes/lang|iTunesの設定項目#ituneslang]]
+- [[/service/itunes/country|iTunesの設定項目#serviceitunescountry]]
+- [[/service/itunes/lang|iTunesの設定項目#serviceituneslang]]

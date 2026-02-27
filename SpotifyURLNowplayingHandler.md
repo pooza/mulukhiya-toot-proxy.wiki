@@ -22,6 +22,6 @@
 
 ## 関連する設定項目
 
-- [[/spotify/client/id|Spotifyの設定項目#spotifyclientid]]
-- [[/spotify/client/secret|Spotifyの設定項目#spotifyclientsecret]]
-- [[/spotify/language|Spotifyの設定項目#spotifylanguage]]
+- [[/service/spotify/client/id|Spotifyの設定項目#servicespotifyclientid]]
+- [[/service/spotify/client/secret|Spotifyの設定項目#servicespotifyclientsecret]]
+- [[/service/spotify/language|Spotifyの設定項目#servicespotifylanguage]]

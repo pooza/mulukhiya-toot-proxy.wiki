@@ -17,7 +17,6 @@ handler:
 ## コントローラーによる制約
 
 - [[MisskeyController]]対応は未実装
-- [[MeisskeyController]]対応は未実装
 
 ## アンダースコア名
 
@@ -31,5 +30,5 @@ handler:
 
 ## 関連する設定項目
 
-- [[/itunes/country|iTunesの設定項目#itunescountry]]
-- [[/itunes/lang|iTunesの設定項目#ituneslang]]
+- [[/service/itunes/country|iTunesの設定項目#serviceitunescountry]]
+- [[/service/itunes/lang|iTunesの設定項目#serviceituneslang]]

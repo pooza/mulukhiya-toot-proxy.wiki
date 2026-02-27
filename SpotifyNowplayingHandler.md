@@ -20,5 +20,5 @@
 
 ## 関連する設定項目
 
-- [[/spotify/client/id|Spotifyの設定項目#spotifyclientid]]
-- [[/spotify/client/secret|Spotifyの設定項目#spotifyclientsecret]]
+- [[/service/spotify/client/id|Spotifyの設定項目#servicespotifyclientid]]
+- [[/service/spotify/client/secret|Spotifyの設定項目#servicespotifyclientsecret]]
