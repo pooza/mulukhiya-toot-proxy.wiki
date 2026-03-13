@@ -28,6 +28,7 @@
 | POST | `/mastodon/auth` | MastodonのOAuth認証コールバック |
 | POST | `/misskey/auth` | MisskeyのOAuth認証コールバック |
 | POST | `/annict/auth` | [[Annict対応]]のOAuth認証コールバック |
+| GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 
 ## 番組表関連
 
