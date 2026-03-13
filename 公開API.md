@@ -1,5 +1,7 @@
 モロヘイヤが提供するJSON APIの一覧。ベースパスは `/mulukhiya/api`。
 
+パラメータ・レスポンス例等の詳細は [API リファレンス](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/docs/api.md) を参照。
+
 ## 認証不要
 
 | メソッド | パス | 説明 |
@@ -7,6 +9,7 @@
 | GET | `/about` | サーバー情報を返す |
 | GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
+| GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 
 ## 認証必要（ユーザー）
 
@@ -28,7 +31,6 @@
 | POST | `/mastodon/auth` | MastodonのOAuth認証コールバック |
 | POST | `/misskey/auth` | MisskeyのOAuth認証コールバック |
 | POST | `/annict/auth` | [[Annict対応]]のOAuth認証コールバック |
-| GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 
 ## 番組表関連
 
@@ -71,6 +73,15 @@
 | ---- | ---- | ---- |
 | GET | `/tagging/favorites` | 人気タグの一覧を返す |
 | POST | `/tagging/tag/search` | [[ハッシュタグ辞書]]からタグを検索する |
+
+## 診断
+
+| メソッド | パス | 説明 |
+| ---- | ---- | ---- |
+| GET | `/api/v1/mulukhiya/diag` (Mastodon) | トークン診断。プロキシ経由のトークン伝達を確認する |
+| GET | `/api/mulukhiya/diag` (Misskey) | 同上 |
+
+> **Note:** デフォルト無効。`/diag/enable` を `true` に設定すると有効になる。
 
 ## カスタムAPI
 
