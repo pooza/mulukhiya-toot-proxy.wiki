@@ -23,6 +23,8 @@
 | POST | `/status/tags` | 投稿のタグを編集して再投稿する |
 | DELETE | `/status/nowplaying` | 投稿からNowPlaying情報を除去して再投稿する |
 | PUT | `/status/poipiku` | 投稿をPoipiku向けにwebhookで再投稿する |
+| PUT | `/scheduled_status/:id/tags` | 予約投稿のタグを編集する（Mastodonのみ、5.12.0〜） |
+| POST | `/decoration/restore` | デコレーションを保存された状態に復元する（Misskeyのみ、5.12.0〜） |
 
 ## 認証必要（ユーザー） — SNS認証
 

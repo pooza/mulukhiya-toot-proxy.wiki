@@ -28,13 +28,15 @@
 
 [[/handler/shortened_url/domains|基本的な設定項目#handlershortened_urldomains]] を設定することで、対象を変更できる。
 
-- t.co
 - goo.gl
 - bit.ly
 - ow.ly
 - amzn.to
 - amzn.asia
-- youtu.be
 - git.io
 - spoti.fi
 - apple.co
+
+### 特別扱いされるドメイン
+
+- **t.co** — ホワイトリストの設定に関わらず、常に短縮URL展開の対象となる（5.12.0〜）。Twitterの短縮URLは非常に多く出回っており、設定漏れで展開されないことを防ぐため。
