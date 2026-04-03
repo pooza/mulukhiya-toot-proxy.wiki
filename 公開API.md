@@ -6,9 +6,10 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
-| GET | `/about` | サーバー情報を返す |
+| GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url` を含む） |
 | GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
+| GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 
 ## 認証必要（ユーザー）
@@ -68,6 +69,7 @@
 | POST | `/admin/handler/config` | ハンドラの有効/無効を切り替える |
 | POST | `/admin/agent/config` | エージェントボットのトークンを設定する |
 | POST | `/admin/puma/restart` | Pumaを再起動する |
+| GET | `/admin/config/audit` | 設定監査。バリデーションエラーと不明キーを検出する（5.14.0〜） |
 
 ## タグ検索
 
