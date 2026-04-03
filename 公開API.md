@@ -65,7 +65,7 @@
 | GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す |
 | POST | `/tagging/usertag/clear` | 全ユーザーの固定タグを初期化する |
 | POST | `/feed/update` | [[タグフィード]]を更新する |
-| GET | `/admin/handler/list` | ハンドラの一覧と有効/無効状態を返す |
+| GET | `/admin/handler/list` | ハンドラの一覧と有効/無効状態を返す（5.13.0〜 label/description メタデータを含む） |
 | POST | `/admin/handler/config` | ハンドラの有効/無効を切り替える |
 | POST | `/admin/agent/config` | エージェントボットのトークンを設定する |
 | POST | `/admin/puma/restart` | Pumaを再起動する |
