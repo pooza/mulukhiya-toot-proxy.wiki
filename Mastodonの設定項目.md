@@ -27,6 +27,17 @@ mastodon:
 - 検索APIの件数上限。
 - デフォルトは`40`。（Mastodon本来のデフォルトは`20`）
 
+### /mastodon/attachment/base_url
+
+- S3互換ストレージ（`S3_ALIAS_HOST`）を使用している環境で、メディアファイルのベースURLを指定する。（5.16.0〜）
+- 未設定の場合はインスタンス本体ドメインからURLを生成する（従来動作）。
+
+```yaml
+mastodon:
+  attachment:
+    base_url: https://media.example.com
+```
+
 ### /mastodon/streaming/root_cert_file
 
 - [[リスナー]]が接続に使用するルート証明書。通常は設定不要。
