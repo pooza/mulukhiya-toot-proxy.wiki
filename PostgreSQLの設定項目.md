@@ -7,6 +7,9 @@ postgres:
   slow_query:
     seconds: 3
   pgroonga: true
+  pool:
+    size: 4
+    timeout: 5
 ```
 
 ## 詳細
@@ -14,6 +17,17 @@ postgres:
 ### /postgres/dsn
 
 - PostgreSQLへの接続情報をDSN（`postgres://user:password@localhost:5432/dbname` 形式）で指定。
+
+### /postgres/pool/size
+
+- Sequel コネクションプールの最大接続数（`max_connections`）。デフォルトは `4`。範囲は 1〜64。
+- Sidekiq ワーカーや puma スレッドがプールから同時に接続を取得するため、繁忙時に `Sequel::PoolTimeout` が発生する場合は増やす。
+- 目安: Sidekiq の concurrency（デフォルト 5）や puma の threads 数以上の余裕を持たせる。大規模インスタンスでは `16` 以上が妥当（5.17.0〜）。
+
+### /postgres/pool/timeout
+
+- Sequel コネクションプールの待機タイムアウト秒数。デフォルトは `5`。範囲は 1〜60。
+- プールからコネクションが取得できないまま指定秒数が経過すると `Sequel::PoolTimeout` が発生する（5.17.0〜）。
 
 ### /postgres/query_log
 
