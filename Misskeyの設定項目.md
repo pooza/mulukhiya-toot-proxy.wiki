@@ -3,6 +3,8 @@
 ```yaml
 misskey:
   url: https://misskey.example.com/
+  redis:
+    dsn: redis://localhost:6379/0
   status:
     label: キュア！
   streaming:
@@ -23,6 +25,19 @@ handler:
 ### /misskey/url
 
 - インスタンスのルートURLを記述。必須。
+
+### /misskey/redis/dsn
+
+- Misskey 本体が使用する Redis への接続 DSN。5.19.0 で追加。
+- デフォルトは `redis://localhost:6379/0`。
+- Web Push 登録プロキシ API (`/mulukhiya/api/sw/register`) でキャッシュ `kvcache:userSwSubscriptions:{userId}` を無効化する際に使用する。
+- Misskey 本体の `.config/default.yml` で `redis.db` や `redis.host` を変更しているサーバーは、この設定を合わせて上書きする。
+
+### /misskey/redis/prefix
+
+- Misskey Redis キャッシュキーの prefix。5.19.0 で追加。
+- 未設定の場合、`/misskey/url` のホスト名から自動導出される（Misskey 本家の既定挙動と一致）。
+- Misskey の `.config/default.yml` で `redis.prefix` を明示設定している場合のみ、この設定を上書きする必要がある。
 
 ### /misskey/status/label
 
