@@ -8,7 +8,7 @@ postgres:
     seconds: 3
   pgroonga: true
   pool:
-    size: 4
+    size: 10
     timeout: 5
 ```
 
@@ -20,14 +20,27 @@ postgres:
 
 ### /postgres/pool/size
 
-- Sequel コネクションプールの最大接続数（`max_connections`）。デフォルトは `4`。範囲は 1〜64。
+- Sequel コネクションプールの最大接続数（`max_connections`）。デフォルトは `10`（5.18.0 で 4 → 10 に変更）。範囲は 1〜64。
 - Sidekiq ワーカーや puma スレッドがプールから同時に接続を取得するため、繁忙時に `Sequel::PoolTimeout` が発生する場合は増やす。
-- 目安: Sidekiq の concurrency（デフォルト 5）や puma の threads 数以上の余裕を持たせる。大規模インスタンスでは `16` 以上が妥当（5.17.0〜）。
+- 目安: Sidekiq の concurrency（デフォルト 5）や puma の threads 数以上の余裕を持たせる。大規模サーバーでは `16` 以上が妥当（5.17.0〜）。
 
 ### /postgres/pool/timeout
 
 - Sequel コネクションプールの待機タイムアウト秒数。デフォルトは `5`。範囲は 1〜60。
 - プールからコネクションが取得できないまま指定秒数が経過すると `Sequel::PoolTimeout` が発生する（5.17.0〜）。
+
+## ヘルスチェック
+
+`GET /mulukhiya/api/health` の PostgreSQL 判定は `SELECT 1` で接続可否を確認する。5.18.0 以降、結果を以下 3 段階に分類する。
+
+| status | 判定 | 条件 |
+| --- | --- | --- |
+| `OK` | 正常 | `SELECT 1` 成功 |
+| `WARN` | 警告 | `Sequel::PoolTimeout`（プール枯渇）— 接続自体は維持されている想定 |
+| `NG` | 異常 | その他の例外（`PG::ConnectionBad` 等） |
+
+- 管理者への状態変化通知 (`StartupNotificationWorker`) にはヒステリシスを設けており、`NG` が **2 回連続**で観測されたときのみ通知する。`WARN` はカウント対象外（プール一時枯渇による単発誤報を抑制するため）。
+- `/postgres/pool/size` を増やすと `WARN` の頻度を減らせる。
 
 ### /postgres/query_log
 
