@@ -52,6 +52,21 @@ handler:
 - [[リスナー]]が接続の際に、証明書の検証を行うかどうか。デフォルトは`true`。
 - やむを得ない場合にのみ`false`に。通常は`root_cert_file`を修正してがんばってください。
 
+### /misskey/sw_subscription/allowed_hosts
+
+- Web Push 登録プロキシ API (`/mulukhiya/api/sw/register`) で受け付ける `endpoint` のホスト allowlist。5.20.0 で追加。
+- 配列で記述し、リスト外のホストは `422` で拒否される。空配列（既定）＝制限なし。
+- capsicum 等の特定リレーサーバーに固定する運用で SSRF 攻撃面を限定する用途。
+
+### /misskey/sw_subscription/rate_limit/max
+
+- `/mulukhiya/api/sw/register` のユーザー単位レート制限の上限回数。5.20.0 で追加。デフォルトは `30`。
+
+### /misskey/sw_subscription/rate_limit/window
+
+- レート制限のウィンドウ秒数。5.20.0 で追加。デフォルトは `3600`（1 時間）。
+- ウィンドウ内に `max` を超える登録要求は `429 Too Many Requests` を返す。
+
 ### /handler/channel_notification/disable
 
 - チャンネル投稿時の管理人通知機能の有効/無効を設定。デフォルトは`false`（有効）。
