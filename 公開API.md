@@ -28,6 +28,7 @@
 | POST | `/account/is_cat` | リモートアカウントのisCat判定を返す（5.15.0〜） |
 | POST | `/sw/register` | Web Push 登録プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/sw/unregister` | Web Push 購読解除プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
+| POST | `/annict/record` | Annict 視聴記録（感想付き）を投稿する（5.22.0〜、要再認可: scope `[read, write]`） |
 
 ## 認証必要（ユーザー） — SNS認証
 

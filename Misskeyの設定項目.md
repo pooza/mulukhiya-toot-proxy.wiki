@@ -55,8 +55,9 @@ handler:
 ### /misskey/sw_subscription/allowed_hosts
 
 - Web Push 登録プロキシ API (`/mulukhiya/api/sw/register`) で受け付ける `endpoint` のホスト allowlist。5.20.0 で追加。
-- 配列で記述し、リスト外のホストは `422` で拒否される。空配列（既定）＝制限なし。
+- 配列で記述し、リスト外のホストは `422` で拒否される。空配列（既定）＝制限なし（allow-all）。
 - capsicum 等の特定リレーサーバーに固定する運用で SSRF 攻撃面を限定する用途。
+- 5.22.0 から、ホスト名は **DNS 解決後の IP がプライベートレンジ / loopback でないこと** も検証される。IDN（国際化ドメイン名）の punycode 正規化も適用。
 
 ### /misskey/sw_subscription/rate_limit/max
 
