@@ -11,6 +11,7 @@
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
 | GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
+| GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
 
 ## 認証必要（ユーザー）
 
