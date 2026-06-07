@@ -5,6 +5,7 @@
 - Annictで行った、アニメの視聴記録のまとめが、インスタンスに投稿される。
   - [サンプル](https://precure.ml/@pooza/104678450014333562)
 - 5.22.0〜: クライアント（capsicum 等）から `POST /mulukhiya/api/annict/record` を経由して、視聴記録（感想付き）を投稿できる。
+- 5.25.0〜: クライアントから `POST /mulukhiya/api/annict/review` を経由して、作品全体の感想（review）を投稿できる（エピソード単位の記録とは別に、作品まるごとへの感想）。
 
 ## 設定
 
