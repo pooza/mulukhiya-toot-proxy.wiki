@@ -12,6 +12,7 @@
 | GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 | GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
+| GET | `/word/suggest` | 読み付き単語サジェスト候補を返す（[[公開されている辞書]]の読み辞書を参照、`word_suggest` 有効時、5.26.0〜） |
 
 ## 認証必要（ユーザー）
 
@@ -30,6 +31,7 @@
 | POST | `/sw/register` | Web Push 登録プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/sw/unregister` | Web Push 購読解除プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/annict/record` | Annict 視聴記録（感想付き）を投稿する（5.22.0〜、要再認可: scope `[read, write]`） |
+| POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜） |
 
 ## 認証必要（ユーザー） — SNS認証
 
