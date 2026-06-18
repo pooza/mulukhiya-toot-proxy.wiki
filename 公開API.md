@@ -13,6 +13,7 @@
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 | GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
 | GET | `/word/suggest` | 読み付き単語サジェスト候補を返す（[[公開されている辞書]]の読み辞書を参照、`word_suggest` 有効時、5.26.0〜） |
+| GET | `/spotify/oauth_uri` | Spotify OAuth認可URIを返す（`spotify_enabled` 有効時、5.27.0〜） |
 
 ## 認証必要（ユーザー）
 
@@ -32,6 +33,8 @@
 | POST | `/sw/unregister` | Web Push 購読解除プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/annict/record` | Annict 視聴記録（感想付き）を投稿する（5.22.0〜、要再認可: scope `[read, write]`） |
 | POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜） |
+| POST | `/nowplaying/resolve-url` | 共有URL（Spotify/Apple Music）からメタデータ・正規化URLを解決する（`/nowplaying/resolve` の逆方向、5.27.0〜） |
+| GET | `/spotify/currently_playing` | 現在再生中トラックの共有URLを返す（`spotify_enabled` 有効時、5.27.0〜） |
 
 ## 認証必要（ユーザー） — SNS認証
 
@@ -40,6 +43,8 @@
 | POST | `/mastodon/auth` | MastodonのOAuth認証コールバック |
 | POST | `/misskey/auth` | MisskeyのOAuth認証コールバック |
 | POST | `/annict/auth` | [[Annict対応]]のOAuth認証コールバック |
+| POST | `/spotify/auth` | SpotifyのOAuth認証コールバック（認可コードをトークンに交換し保管、`spotify_enabled` 有効時、5.27.0〜） |
+| DELETE | `/spotify/auth` | Spotify連携を解除する（保管トークンを破棄、5.27.0〜） |
 
 ## 番組表関連
 
