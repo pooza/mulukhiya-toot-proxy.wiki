@@ -21,6 +21,10 @@
 | ---- | ---- | ---- |
 | GET | `/config` | 現在のユーザー設定を返す |
 | POST | `/config/update` | [[ユーザー設定]]を更新する |
+| GET | `/compose/templates` | 投稿テンプレート（定形投稿）の一覧を返す（端末をまたいで共有、5.29.0〜） |
+| POST | `/compose/templates` | 投稿テンプレートを作成する（`name` 必須・`body`・`cw`、上限50件、5.29.0〜） |
+| PUT | `/compose/templates/:id` | 投稿テンプレートを更新する（5.29.0〜） |
+| DELETE | `/compose/templates/:id` | 投稿テンプレートを削除する（5.29.0〜） |
 | GET | `/piefed/communities` | PieFedのコミュニティ一覧を返す |
 | GET | `/status/list` | アカウントのタイムラインを返す |
 | GET | `/status/:id` | 指定した投稿の詳細を返す |
