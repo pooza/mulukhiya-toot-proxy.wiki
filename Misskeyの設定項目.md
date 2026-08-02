@@ -4,7 +4,7 @@
 misskey:
   url: https://misskey.example.com/
   redis:
-    dsn: redis://localhost:6379/0
+    dsn: redis://127.0.0.1:6379/0
   status:
     label: キュア！
   streaming:
@@ -29,7 +29,7 @@ handler:
 ### /misskey/redis/dsn
 
 - Misskey 本体が使用する Redis への接続 DSN。5.19.0 で追加。
-- デフォルトは `redis://localhost:6379/0`。
+- デフォルトは `redis://127.0.0.1:6379/0`。
 - Web Push 登録プロキシ API (`/mulukhiya/api/sw/register`) でキャッシュ `kvcache:userSwSubscriptions:{userId}` を無効化する際に使用する。
 - Misskey 本体の `.config/default.yml` で `redis.db` や `redis.host` を変更しているサーバーは、この設定を合わせて上書きする。
 

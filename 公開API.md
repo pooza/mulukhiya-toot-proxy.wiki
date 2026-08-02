@@ -7,7 +7,7 @@
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
 | GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at` を含む） |
-| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す |
+| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Rubyのバージョンと YJIT の状態を含む） |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
 | GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |

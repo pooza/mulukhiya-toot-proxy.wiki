@@ -3,7 +3,7 @@
 ```yaml
 sidekiq:
   redis:
-    dsn: redis://localhost:6379/2
+    dsn: redis://127.0.0.1:6379/2
   auth:
     user: admin
     password: hogehoge

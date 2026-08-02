@@ -2,7 +2,7 @@
 
 ```yaml
 postgres:
-  dsn: postgres://misskey:password@localhost:5432/misskey
+  dsn: postgres://misskey:password@127.0.0.1:5432/misskey
   query_log: false
   slow_query:
     seconds: 3
@@ -16,7 +16,7 @@ postgres:
 
 ### /postgres/dsn
 
-- PostgreSQLへの接続情報をDSN（`postgres://user:password@localhost:5432/dbname` 形式）で指定。
+- PostgreSQLへの接続情報をDSN（`postgres://user:password@127.0.0.1:5432/dbname` 形式）で指定。
 
 ### /postgres/pool/size
 

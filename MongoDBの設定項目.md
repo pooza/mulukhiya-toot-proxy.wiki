@@ -2,7 +2,7 @@
 
 ```yaml
 mongodb:
-  dsn: mongo://user:password@localhost:27017/misskey
+  dsn: mongo://user:password@127.0.0.1:27017/misskey
   query_log: false
 ```
 
@@ -10,7 +10,7 @@ mongodb:
 
 ### /mongo/dsn
 
-- MongoDBへの接続情報をDSN（`mongo://user:password@localhost:27017/dbname` 形式）で指定。
+- MongoDBへの接続情報をDSN（`mongo://user:password@127.0.0.1:27017/dbname` 形式）で指定。
 
 ### /mongo/query_log
 
