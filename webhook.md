@@ -52,11 +52,30 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 - 通常用途には通常形式を推奨。
 - `visibility` `attachments` `spoiler_text` は省略可能。
 
+#### 公開範囲（`visibility`）
+
+- 省略すると、WebUI「Slack互換webhook」セクションで設定した**アカウントの既定**が使われる。
+- **5.34.0 から blocks 形式でも指定できる**（従来は通常形式のみ）。blocks と併記する。
+- 指定できるのは次の 4 つ。Mastodon / Misskey のどちらでも同じ語で書ける。
+
+| 指定 | Mastodon | Misskey |
+|------|----------|---------|
+| `public` | 公開 | パブリック |
+| `unlisted` | 未収載 | ホーム |
+| `private` | フォロワー限定 | フォロワー |
+| `direct` | ダイレクト | ダイレクト |
+
+- **表に無い値を書いた場合は、アカウントの既定へ倒れる**（5.34.0 から。それ以前は
+  **公開になっていた**ので、`private` のつもりが公開されることがあった）。綴りを誤ると
+  意図した公開範囲にならないので、syslog に `unknown visibility` が出ていないか確認するとよい。
+- `direct` は宛先を指定できないため、実質「自分だけが見える投稿」になる。
+
 ### Slack Incoming Webhooksのblocks形式
 
 - Slack Incoming Webhooksとの互換性の為に、通常形式とは別に利用可能な形式。
 - [元々の仕様](https://api.slack.com/reference/messaging/payload)
 - 以下の様に、モロヘイヤではSlack Incoming Webhooksの一部の必須項目を省略してよい。
+- **5.34.0 から `visibility` を併記できる**（`blocks` と同じ階層に置く）。
 
 ```json
 {
