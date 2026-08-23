@@ -6,7 +6,7 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
-| GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at` を含む） |
+| GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at`、5.35.0〜 `config.features.media_update` を含む） |
 | GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Rubyのバージョンと YJIT の状態を含む） |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
 | GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
@@ -122,3 +122,29 @@
 | Misskey | オブジェクト | `{"error": {"code": "NO_SUCH_NOTE", "message": "...", "id": "..."}}` |
 
 クライアントは `error` が文字列とオブジェクトのどちらでも壊れないように扱うこと。あわせて `favorites/create` の冪等な丸め（エラーを 200 + `{}` にする挙動）が **`ALREADY_FAVORITED` の場合だけ**に絞られた。それ以外の上流エラーは、以前は成功として偽られていたが、5.31.0 からは正しくエラーとして返る。
+
+## `config.features.media_update`（5.35.0〜）
+
+ALT（代替テキスト）編集の PUT を**このサーバーで実際に通してよいか**を表します。
+クライアント（capsicum 等）は導線を出すかどうかの判定にこの値を使ってください。
+
+⚠ **モロヘイヤの版番号では判定できません。**同じ `5.35.0` でも、刺している
+`ginseng-fediverse` のピンと nginx の経路次第で動いたり動かなかったりし、
+クライアントからは観測できないためです。
+
+`true` になる条件は 2 つで、**両方**が要ります。
+
+1. `ginseng-fediverse` が **1.8.30 以降**
+2. サーバーの `config/local.yaml` に opt-in があること
+
+```yaml
+mastodon:
+  capabilities:
+    media_update: true
+```
+
+⚠ **既定は `false`** です（分からないときは通らない側へ倒します）。
+⚠ **Misskey では常に `false`** です（ALT 編集の経路が Mastodon 側にしかないため）。
+
+⚠ **`config.capabilities.media_update` は opt-in の生値**で gem の版を見ていません。
+クライアントは必ず `config.features.media_update` を見てください。
