@@ -19,7 +19,7 @@
 
 ## 関連する設定項目
 
-- [[/handler/channel_notification/channels|Misskeyの設定項目#handlerchannelnotificationchannels]]
+- [[/handler/channel_notification/channels|Misskeyの設定項目#handlerchannel_notificationchannels]]
 
 ## 設定例
 

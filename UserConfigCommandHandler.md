@@ -31,4 +31,4 @@ growi:
 
 ## 関連する設定項目
 
-- [[/user_config/redis/dsn|基本的な設定項目#userconfigredisdsn]]
+- [[/user_config/redis/dsn|基本的な設定項目#user_configredisdsn]]
