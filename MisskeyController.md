@@ -6,9 +6,12 @@
 ## 対応API
 
 - POST /api/notes/create
+- POST /api/notes/drafts/create
+- POST /api/notes/drafts/update
 - POST /api/notes/favorites/create
+- POST /api/notes/reactions/create
 - POST /api/drive/files/create
-- POST /api/drive/files/find-by-hash
+- GET /api/mulukhiya/diag（モロヘイヤ固有の診断）
 
 ## ハンドラへの制約
 
@@ -17,6 +20,7 @@
 - [[ItunesImageHandler]]
 - [[YouTubeImageHandler]]
 - [[SpotifyImageHandler]]
+- [[EmojiSpacingHandler]]
 
 ## イベントへの制約
 

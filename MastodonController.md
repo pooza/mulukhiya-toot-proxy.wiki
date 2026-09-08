@@ -7,7 +7,8 @@
 - [POST /api/v1/media](https://docs.joinmastodon.org/methods/statuses/media)
 - [POST /api/v2/media](https://docs.joinmastodon.org/methods/statuses/media/)
 - [PUT /api/v1/media/:id](https://docs.joinmastodon.org/methods/statuses/media)
-- [GET /api/v2/search](https://docs.joinmastodon.org/methods/search/)
+- [PUT /api/v1/statuses/:id](https://docs.joinmastodon.org/methods/statuses/#edit)（投稿の編集。ALT 編集はこの経路）
+- GET /api/v1/mulukhiya/diag（モロヘイヤ固有の診断）
 
 ## ハンドラへの制約
 

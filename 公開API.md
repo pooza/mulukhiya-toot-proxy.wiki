@@ -7,9 +7,8 @@
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
 | GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at`、5.35.0〜 `config.features.media_update` を含む） |
-| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Rubyのバージョンと YJIT の状態を含む） |
+| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Ruby と YJIT の状態、5.34.0〜 `postgres.pool`、5.36.0〜 pgbouncer 越しなら `postgres.pgbouncer` を含む。`status` は OK / WARN / NG） |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
-| GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 | GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
 | GET | `/word/suggest` | 読み付き単語サジェスト候補を返す（[[公開されている辞書]]の読み辞書を参照、`word_suggest` 有効時、5.26.0〜） |
@@ -19,6 +18,7 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
+| GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜）。⚠ **認証必須**（アカウントが引けないと 401） |
 | GET | `/config` | 現在のユーザー設定を返す |
 | POST | `/config/update` | [[ユーザー設定]]を更新する |
 | GET | `/compose/templates` | 投稿テンプレート（定形投稿）の一覧を返す（端末をまたいで共有、5.29.0〜） |
@@ -40,14 +40,16 @@
 | POST | `/nowplaying/resolve-url` | 共有URL（Spotify/Apple Music）からメタデータ・正規化URLを解決する（`/nowplaying/resolve` の逆方向、5.27.0〜） |
 | GET | `/spotify/currently_playing` | 現在再生中トラックの共有URLを返す（`spotify_enabled` 有効時、5.27.0〜） |
 
-## 認証必要（ユーザー） — SNS認証
+## SNS認証
 
-| メソッド | パス | 説明 |
-| ---- | ---- | ---- |
-| POST | `/mastodon/auth` | MastodonのOAuth認証コールバック |
-| POST | `/misskey/auth` | MisskeyのOAuth認証コールバック |
-| POST | `/annict/auth` | [[Annict対応]]のOAuth認証コールバック |
-| POST | `/spotify/auth` | SpotifyのOAuth認証コールバック（認可コードをトークンに交換し保管、`spotify_enabled` 有効時、5.27.0〜） |
+⚠ **`/mastodon/auth` / `/misskey/auth` は認証不要**（これから認証してトークンを得るための入口なので、当然ながら認証済みである必要がない）。`/annict/auth` と `/spotify/auth` は**モロヘイヤのユーザー認証が要る**。
+
+| メソッド | パス | 認証 | 説明 |
+| ---- | ---- | ---- | ---- |
+| POST | `/mastodon/auth` | ⚠ **不要** | MastodonのOAuth認証コールバック |
+| POST | `/misskey/auth` | ⚠ **不要** | MisskeyのOAuth認証コールバック |
+| POST | `/annict/auth` | 必要 | [[Annict対応]]のOAuth認証コールバック |
+| POST | `/spotify/auth` | 必要 | SpotifyのOAuth認証コールバック（認可コードをトークンに交換し保管、`spotify_enabled` 有効時、5.27.0〜） |
 | DELETE | `/spotify/auth` | Spotify連携を解除する（保管トークンを破棄、5.27.0〜） |
 
 ## 番組表関連
@@ -69,7 +71,7 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
-| GET | `/media` | メディアカタログの一覧を返す（5.16.0〜 `cursor`パラメータ対応） |
+| GET | `/media` | メディアカタログの一覧を返す（5.16.0〜 `cursor`パラメータ対応）。⚠ **無効時は 404 ではなく 503 ＋ `{"available": false, ...}`** |
 
 ## 認証必要（管理者）
 
@@ -79,7 +81,7 @@
 | POST | `/media/metadata/clear` | メディアメタデータのキャッシュをクリア |
 | POST | `/announcement/update` | [[お知らせ]]を更新する |
 | POST | `/tagging/dic/update` | [[ハッシュタグ辞書]]を更新する |
-| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す |
+| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す。⚠ **管理者チェックは無い**（お知らせボットの Annict 連携が有効かどうかだけを見る） |
 | POST | `/tagging/usertag/clear` | 全ユーザーの固定タグを初期化する |
 | POST | `/feed/update` | [[タグフィード]]を更新する |
 | GET | `/admin/handler/list` | ハンドラの一覧と有効/無効状態を返す（5.13.0〜 label/description メタデータを含む） |
