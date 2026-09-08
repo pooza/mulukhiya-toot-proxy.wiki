@@ -27,9 +27,9 @@
 
 ## nginxの設定例
 
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/nginx/misskey.nginx)
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/misskey/mulukhiya.nginx)
 
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/local/local-misskey.yaml
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/misskey/local.yaml
 - [[Misskeyの設定項目]]

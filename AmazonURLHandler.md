@@ -8,17 +8,10 @@
 
 - Amazonの商品URLを正規化する。
   - Amazonの商品URLは、ブラウザには通常非常に長いものが表示されるが、ASINだけを残して不要な部分全てを削除する。
-- [[/service/amazon/affiliate|Amazonの設定項目#serviceamazonaffiliate]]が `true` なら、
-  [[/service/amazon/associate_tag|Amazonの設定項目#serviceamazonassociate_tag]]で設定された
-  アソシエイトタグを末尾に加える。
-- 次回貼り付け分のURLに対し、一度だけ、アソシエイトタグの付加をキャンセルすることができる。
-  直前に、以下のコマンドトゥートを送信。
 
-```yaml
-command: user_config
-amazon:
-  affiliate: false
-```
+⚠⚠ **アフィリエイト（アソシエイトタグ付加）機能は廃止されました**（#4097 で実装ごと削除）。
+`affiliate` / `associate_tag` の設定も、コマンドトゥートでの付加キャンセルも**もう存在しません**。
+現在このハンドラが行うのは**正規化（短縮）だけ**です。
 
 ## アンダースコア名
 
@@ -31,8 +24,7 @@ amazon:
 
 ## 関連する設定項目
 
-- [[/service/amazon/associate_tag|Amazonの設定項目#serviceamazonassociate_tag]]
-- [[/service/amazon/affiliate|Amazonの設定項目#serviceamazonaffiliate]]
+- [[Amazonの設定項目]]
 
 ## 対象とするパターン
 

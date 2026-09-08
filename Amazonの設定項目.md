@@ -1,37 +1,32 @@
-## 注意
+# Amazonの設定項目
 
-- 開発者は現在、アマゾンアソシエイトのアカウントを所有していない。
-- 積極的な開発が行えない為、関連機能の大半は今後「実験的機能」扱い。
+⚠⚠ **アフィリエイト（アソシエイト）関連の設定は廃止されました**（#4097 で実装ごと削除）。
+かつてこのページにあった `associate_tag` / `access_key` / `secret_key` / `affiliate` は**もう存在しません**。
+現在の [[AmazonURLHandler]] は **URL の正規化（短縮）だけ**を行います。
 
 ## 設定例
 
 ```yaml
 service:
   amazon:
-    associate_tag: hogefuga-22
-    access_key: fugafuga
-    secret_key: piyopiyo
-    affiliate: true
+    urls:
+      jp: https://www.amazon.co.jp/
+    patterns:
+      - pattern: /dp/([[:alnum:]]+)
+        shortenable: true
+      - pattern: /gp/product/([[:alnum:]]+)
+        shortenable: true
 ```
 
 > **Note:** 5.0で `amazon:` から `service/amazon` 配下に移動しました。
 
 ## 詳細
 
-### /service/amazon/associate_tag
+### /service/amazon/urls/jp
 
-- Amazonのアソシエイトタグを指定。
+- 正規化後の URL の組み立てに使うベース URL。既定は `https://www.amazon.co.jp/`。
 
-### /service/amazon/access_key
+### /service/amazon/patterns
 
-- Amazonアソシエイトのアクセスキーを指定。
-
-### /service/amazon/secret_key
-
-- Amazonアソシエイトのシークレットキーを指定。
-
-### /service/amazon/affiliate
-
-- Amazonのアフィリエイトを使用する場合は `true` を指定。
-- デフォルトは`false`、アフィリエイトを使用しない場合は指定不要。
-- URLの末尾に `/service/amazon/associate_tag` で設定したタグが、上記の例で言えば `?tag=hogefuga-22` の形式で追加される。
+- 正規化の対象とする URL パターンの配列。`pattern`（ASIN を取り出す正規表現）と `shortenable`（短縮対象か）の組。
+- 既定で対象になるパターンは [[AmazonURLHandler]] を参照。

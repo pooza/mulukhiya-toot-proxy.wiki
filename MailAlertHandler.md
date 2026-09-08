@@ -10,7 +10,7 @@
 
 ## アンダースコア名
 
-`slack_alert`
+`mail_alert`
 
 ## 対象イベント
 

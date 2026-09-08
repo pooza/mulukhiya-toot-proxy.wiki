@@ -22,11 +22,11 @@
 
 ## nginxの設定例
 
-- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/nginx/mastodon.nginx)
+- [インスタンスと同一ホストに設置する設定例](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/mastodon/mulukhiya.nginx)
 
 ## 設定ファイルのサンプル
 
-- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/local/local-mastodon.yaml
+- https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/mastodon/local.yaml
 - [[Mastodonの設定項目]]
 
 ## 本体改造

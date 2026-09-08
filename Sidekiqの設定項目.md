@@ -8,7 +8,7 @@ sidekiq:
     user: admin
     password: hogehoge
   dashboard:
-    url: http://dev22.example.com:3008/mulukhiya/sidekiq
+    url: http://mulukhiya.example.com:3008/mulukhiya/sidekiq
 ```
 
 ## 詳細
