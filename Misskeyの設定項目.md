@@ -70,8 +70,8 @@ handler:
 
 ### /handler/channel_notification/disable
 
-- チャンネル投稿時の管理人通知機能の有効/無効を設定。デフォルトは`false`（有効）。
-- `true`にすると、この機能を無効化できます。
+- チャンネル投稿時の管理人通知機能の有効/無効を設定。⚠ **デフォルトは `true`（＝この機能は既定で無効）。**
+- 使うには `false` を明示すること（上の設定例のとおり）。
 
 ### /handler/channel_notification/channels
 

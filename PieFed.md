@@ -22,9 +22,11 @@ PieFedとの連携には、事前に設定が必要です。詳細は[[PieFedの
 PieFedのAPIバージョンは設定ファイルで指定できます：
 
 ```yaml
-service:
-  piefed:
-    api_version: alpha  # 既定値はalpha
+piefed:
+  api:
+    version: alpha
 ```
+
+⚠⚠ **`service:` 配下ではなくトップレベルの `piefed:`。**5.0 で他のサービスが `service/` 配下へ移った際も PieFed は移動していません。
 
 通常はデフォルトのまま変更不要です。
