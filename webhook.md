@@ -99,3 +99,39 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
   ]
 }
 ```
+
+## 応答（5.36.0〜）
+
+応答は**上流（Mastodon / Misskey）が返した投稿そのまま**だが、**落ちた添付があるときだけ** `mulukhiya` キーが足される。
+
+```json
+{
+  "id": "114514",
+  "content": "<p>ほげ</p>",
+  "media_attachments": [],
+
+  "mulukhiya": {
+    "attachment_errors": [
+      {
+        "url": "https://image.example.com/big.png",
+        "message": "file too large (41.2MiB > 32MiB)"
+      }
+    ],
+    "missing_attachments": 1
+  }
+}
+```
+
+| キー | 型 | 説明 |
+| --- | --- | --- |
+| `mulukhiya.attachment_errors[].url` | string | 落ちた添付の `image_url`（送信側が送った URL そのまま） |
+| `mulukhiya.attachment_errors[].message` | string | 落ちた理由。⚠ **人間向けの文言で、機械判定用の安定した識別子ではない** |
+| `mulukhiya.missing_attachments` | integer | 上流へ渡したのに、返ってきた投稿に載っていない添付の本数 |
+
+- ⚠ **どちらのキーも、該当が無ければ付かない。**`mulukhiya` キー自体も同様なので、**`mulukhiya` の有無だけで「全部通った / 何かおかしい」を判定できる。**
+- ⚠⚠ **`mulukhiya` 以外のキーは上流の応答そのままで、1 バイトも変えていない。**未知のキーを無視するクライアントは従来どおり動く。
+- 🔴 **`missing_attachments` は主に `Idempotency-Key` の再送で出る。**添付の取得に失敗した投稿を**同じ `Idempotency-Key`** で送り直しても、上流は最初の投稿を返すだけで添付は増えない。⚠ **`missing_attachments` が付いていたら `Idempotency-Key` を変えて送り直すこと。**
+- ⚠ 上流が JSON オブジェクト以外（配列・エラーページの HTML など）を返した場合は素通しするので、その形では `mulukhiya` キーは付かない。
+- ⚠ **突き合わせを `attachments` の要素数でしないこと。**モロヘイヤが取り込むのは**画像 URL の本数**で、`attachments` の要素数とは一致しない。
+
+詳細は [docs/api.md](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/docs/api.md) を参照。
