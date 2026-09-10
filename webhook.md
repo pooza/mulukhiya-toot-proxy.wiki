@@ -114,7 +114,7 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
     "attachment_errors": [
       {
         "url": "https://image.example.com/big.png",
-        "message": "file too large (41.2MiB > 32MiB)"
+        "message": "Too large content"
       }
     ],
     "missing_attachments": 1
@@ -124,8 +124,8 @@ curl -H 'Content-Type: application/json' -X POST -d '{"text":"つかみ男につ
 
 | キー | 型 | 説明 |
 | --- | --- | --- |
-| `mulukhiya.attachment_errors[].url` | string | 落ちた添付の `image_url`（送信側が送った URL そのまま） |
-| `mulukhiya.attachment_errors[].message` | string | 落ちた理由。⚠ **人間向けの文言で、機械判定用の安定した識別子ではない** |
+| `mulukhiya.attachment_errors[].url` | string | 落ちた添付の `image_url`（送信側が送った URL そのまま）。⚠ **`image_url` を持たない添付では、このキーごと付かない**（5.37.0〜。それ以前は `null` が入りうる） |
+| `mulukhiya.attachment_errors[].message` | string | 落ちた理由。⚠ **人間向けの文言で、機械判定用の安定した識別子ではない**。⚠ 5.37.0〜 モロヘイヤ内部の例外は `attachment could not be processed` に丸める（サーバー内のパスや内部ホストを返さないため。原文は syslog に残る） |
 | `mulukhiya.missing_attachments` | integer | 上流へ渡したのに、返ってきた投稿に載っていない添付の本数 |
 
 - ⚠ **どちらのキーも、該当が無ければ付かない。**`mulukhiya` キー自体も同様なので、**`mulukhiya` の有無だけで「全部通った / 何かおかしい」を判定できる。**

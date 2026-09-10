@@ -12,7 +12,6 @@
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 | GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
 | GET | `/word/suggest` | 読み付き単語サジェスト候補を返す（[[公開されている辞書]]の読み辞書を参照、`word_suggest` 有効時、5.26.0〜） |
-| GET | `/spotify/oauth_uri` | Spotify OAuth認可URIを返す（`spotify_enabled` 有効時、5.27.0〜） |
 
 ## 認証必要（ユーザー）
 
@@ -39,6 +38,7 @@
 | POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜） |
 | POST | `/nowplaying/resolve-url` | 共有URL（Spotify/Apple Music）からメタデータ・正規化URLを解決する（`/nowplaying/resolve` の逆方向、5.27.0〜） |
 | GET | `/spotify/currently_playing` | 現在再生中トラックの共有URLを返す（`spotify_enabled` 有効時、5.27.0〜） |
+| GET | `/spotify/oauth_uri` | Spotify OAuth認可URIを返す（`spotify_enabled` 有効時、5.27.0〜）。⚠ **5.37.0〜 認証必須**（無いと 403）。URI に載る `state` を保持し、`POST /spotify/auth` へ戻すこと |
 
 ## SNS認証
 
@@ -49,7 +49,7 @@
 | POST | `/mastodon/auth` | ⚠ **不要** | MastodonのOAuth認証コールバック |
 | POST | `/misskey/auth` | ⚠ **不要** | MisskeyのOAuth認証コールバック |
 | POST | `/annict/auth` | 必要 | [[Annict対応]]のOAuth認証コールバック |
-| POST | `/spotify/auth` | 必要 | SpotifyのOAuth認証コールバック（認可コードをトークンに交換し保管、`spotify_enabled` 有効時、5.27.0〜） |
+| POST | `/spotify/auth` | 必要 | SpotifyのOAuth認証コールバック（認可コードをトークンに交換し保管、`spotify_enabled` 有効時、5.27.0〜）。⚠ **5.37.0〜 `state` 必須**（無いと 422。`GET /spotify/oauth_uri` を呼んだ本人のアカウントでしか通らず、一度しか使えない） |
 | DELETE | `/spotify/auth` | Spotify連携を解除する（保管トークンを破棄、5.27.0〜） |
 
 ## 番組表関連
@@ -113,6 +113,17 @@
 ## レスポンス形式
 
 全エンドポイントが `application/json; charset=UTF-8` で応答する。エラー時は適切なHTTPステータスコードと `{error: "メッセージ"}` を返す。
+
+### 404 の本文 (5.37.0〜)
+
+5.36.0 までは、ルートが組み立てた 404 の本文が毎回上書きされ、**すべての 404 が `{"package", "class", "message"}` の形**になっていた（`error` キーを持たないので、キーの有無で分岐できなかった）。5.37.0 からは次の 2 つが区別できる。
+
+| 404 の種類 | 本文 |
+| --- | --- |
+| ルートが返した 404（投稿が無い・機能が無効） | `{"error": "Not Found"}` など、`error` キーを持つ |
+| ルート自体が存在しない | `{"package": "ginseng-core", "class": "Ginseng::NotFoundError", "message": "Resource /path not found."}` |
+
+⚠ 他人の投稿は 404 ではなく 403。詳細は [API リファレンス](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/docs/api.md) の「Not Found (404)」。
 
 ### 上流エラーの透過 (5.31.0〜)
 
