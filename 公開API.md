@@ -35,7 +35,7 @@
 | POST | `/sw/register` | Web Push 登録プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/sw/unregister` | Web Push 購読解除プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/annict/record` | Annict 視聴記録（感想付き）を投稿する（5.22.0〜、要再認可: scope `[read, write]`） |
-| POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜） |
+| POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜）。5.39.0 からジャケット画像の URL（`artwork_url`）も返す（キーは常にあり、取れなければ `null`） |
 | POST | `/nowplaying/resolve-url` | 共有URL（Spotify/Apple Music）からメタデータ・正規化URLを解決する（`/nowplaying/resolve` の逆方向、5.27.0〜） |
 | GET | `/spotify/currently_playing` | 現在再生中トラックの共有URLを返す（`spotify_enabled` 有効時、5.27.0〜） |
 | GET | `/spotify/oauth_uri` | Spotify OAuth認可URIを返す（`spotify_enabled` 有効時、5.27.0〜）。⚠ **5.37.0〜 認証必須**（無いと 403）。URI に載る `state` を保持し、`POST /spotify/auth` へ戻すこと |
@@ -129,8 +129,10 @@
 | `duplicate_key` | 番組表のキーが既にある | 無駄（入力を変える） | 付かない |
 | `template_limit` | 投稿テンプレートが上限（50 件） | 無駄（どれかを消すまで通らない） | 付かない |
 | `duplicate_request` | Annict の同じ記録・レビューが直前に送られている | ⚠ そのまま送り直さない | 付かない |
+| `annict_not_found` | 番組表の「話数 ＋」で、Annict にその話数がまだ無い（5.39.0〜） | 時間を置いてから（Annict に登録されるまで通らない） | 付かない |
 
 ⚠ **`duplicate_request` は一過性ではない。**先の要求が成功していると、待って送り直すと二重に記録される。先の要求の結果を確かめてから判断すること。
+⚠ **`annict_not_found` は話数を進めていない。**ほかの `annict` の値（`applied` / `untitled` / `failed` など）は 200 で返り、話数は進んでいる。
 `code` の無い 409（5.37.x 以前、または上流の SNS が返した 409 の透過）は、「再試行は無駄」と扱うのが安全。詳細は [API リファレンス](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/docs/api.md) の「競合 (409)」。
 
 ### 404 の本文 (5.37.0〜)
@@ -180,3 +182,11 @@ mastodon:
 
 ⚠ **`config.capabilities.media_update` は opt-in の生値**で gem の版を見ていません。
 クライアントは必ず `config.features.media_update` を見てください。
+
+### 上流のレート制限 (429) の待ち時間 (5.39.0〜)
+
+上流の SNS が 429 を返したとき、モロヘイヤはそのまま 429 を返し、`Retry-After` / `X-RateLimit-Limit` / `X-RateLimit-Remaining` / `X-RateLimit-Reset` を中継する。クライアントはこれを読んで待つこと（5.38.x まではヘッダが落ちていた）。
+
+- 上流が示した待ち時間が `/http/retry/max_seconds`（既定 5 秒）以内なら、モロヘイヤが待ってから叩き直す。それを超える待ちは叩き直さず、429 を返す
+- モロヘイヤ自身が作った 502 などには付かない
+
