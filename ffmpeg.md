@@ -27,3 +27,12 @@ ffmpeg:
 - ハンドラの外（rake・CLI など）では、この上限だけが効く。
 - ⚠ **0 以下にしないこと。**上限が無効になる（5.37.0 時点では schema で弾いていない）。
 - ⚠ ハンドラの timeout を 95 秒より上に上げても、ffmpeg はこの上限（既定 90 秒）で切られる。長い動画を許すなら両方を上げる。
+
+### 締切で子プロセスを止める（5.40.0〜）
+
+締切が来た時点で、ffmpeg / ffprobe のプロセスを実際に止める（[#4794](https://github.com/pooza/mulukhiya-toot-proxy/issues/4794)）。
+5.39.x までは、締切が来ても子プロセスの終了を待っていたため、締切を超えた変換は最後まで走り続け、締切の後に間に合った変換が失敗扱いになっていた。
+
+- 止め方は TERM → 2 秒待つ → KILL。ffmpeg は TERM で出力を閉じて終わる
+- 締切で止めるたびに、syslog に error が 1 行出る（`message: 'timed out'`）
+- 同じ仕組みが `/ffmpeg/probe/timeout`（既定 30 秒）と、WebUI からの再起動の締切 `/daemon/restart/timeout/seconds`（既定 60 秒）にも効く

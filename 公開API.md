@@ -81,7 +81,7 @@
 | POST | `/media/metadata/clear` | メディアメタデータのキャッシュをクリア |
 | POST | `/announcement/update` | [[お知らせ]]を更新する |
 | POST | `/tagging/dic/update` | [[ハッシュタグ辞書]]を更新する |
-| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す。⚠ **管理者チェックは無い**（お知らせボットの Annict 連携が有効かどうかだけを見る） |
+| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す。5.40.0〜 直近の成功結果を返し、Annict が失敗していても 200 になる（[[Annictの設定項目]]の `dictionary/cache`）。⚠ **管理者チェックは無い**（お知らせボットの Annict 連携が有効かどうかだけを見る） |
 | POST | `/tagging/usertag/clear` | 全ユーザーの固定タグを初期化する |
 | POST | `/feed/update` | [[タグフィード]]を更新する |
 | GET | `/admin/handler/list` | ハンドラの一覧と有効/無効状態を返す（5.13.0〜 label/description メタデータを含む） |
@@ -190,3 +190,15 @@ mastodon:
 - 上流が示した待ち時間が `/http/retry/max_seconds`（既定 5 秒）以内なら、モロヘイヤが待ってから叩き直す。それを超える待ちは叩き直さず、429 を返す
 - モロヘイヤ自身が作った 502 などには付かない
 
+### 不正な UTF-8 (400) (5.40.0〜)
+
+リクエストに UTF-8 として読めないバイト列が含まれていると、**どのルートでも** 400 を返す（[#4600](https://github.com/pooza/mulukhiya-toot-proxy/issues/4600)）。
+`/mulukhiya/api/*` だけでなく、モロヘイヤが中継している Mastodon / Misskey の API パスと webhook も対象。
+
+```json
+{"error": "リクエストに不正な UTF-8 バイト列が含まれています。"}
+```
+
+- JSON の本文は全体を、フォーム・multipart は値とキーを検査する。**アップロードするファイルの中身とファイル名は検査しない**
+- 同じ内容を送り直しても直らない（クライアント側で文字列の切り方を直すこと）
+- 5.39.x までは 500 になるか、JSON の本文が丸ごと捨てられて「内容が空の投稿」として扱われていた
