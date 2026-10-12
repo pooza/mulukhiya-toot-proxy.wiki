@@ -26,4 +26,4 @@ fedibirdユーザーからの報告（[投稿1](https://fedibird.com/@superKaryu
 
 ## 関連する設定項目
 
-なし（共通の `disabled` / `timeout` のみ）。
+なし（共通の `disable` / `timeout` のみ）。
