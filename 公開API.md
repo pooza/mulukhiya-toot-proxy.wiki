@@ -7,7 +7,7 @@
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
 | GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at`、5.35.0〜 `config.features.media_update` を含む） |
-| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Ruby と YJIT の状態、5.34.0〜 `postgres.pool`、5.36.0〜 pgbouncer 越しなら `postgres.pgbouncer` を含む。`status` は OK / WARN / NG） |
+| GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Ruby と YJIT の状態、5.34.0〜 `postgres.pool`、5.36.0〜 pgbouncer 越しなら `postgres.pgbouncer` を含む。5.42.0〜 pgbouncer のクライアント数が上限に近いと `postgres` が WARN。`status` は OK / WARN / NG） |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
 | GET | `/announcement/list` | サーバーの[[お知らせ]]一覧を返す（Redisキャッシュ参照、5.24.0〜） |
@@ -71,7 +71,7 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
-| GET | `/media` | メディアカタログの一覧を返す（5.16.0〜 `cursor`パラメータ対応）。⚠ **無効時は 404 ではなく 503 ＋ `{"available": false, ...}`** |
+| GET | `/media` | メディアカタログの一覧を返す（5.16.0〜 `cursor`パラメータ対応。`next_cursor` は中身を解釈せずそのまま渡す。5.42.0〜 Misskey は `<ノート ID>.<添付の位置>` の形）。⚠ **無効時は 404 ではなく 503 ＋ `{"available": false, ...}`** |
 
 ## 認証必要（管理者）
 

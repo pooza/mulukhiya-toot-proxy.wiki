@@ -10,6 +10,8 @@ postgres:
   pgbouncer:
     enable: auto
     timeout: 2
+    warn:
+      clients_ratio: 0.8
   pool:
     size: 10
     timeout: 5
@@ -34,6 +36,13 @@ postgres:
 - ⚠ **接続の確立だけでなく、問い合わせ全体に掛かる**（5.36.0 で是正）。pgbouncer が「TCP は受けるが応答しない」状態でも `/health` は必ずこの秒数で返る。
 - 期限切れのときは `pgbouncer` が `{"error": "..."}` になるだけで、**`status` は動かない**（観測が取れないこと自体では health を落とさない）。
 
+### /postgres/pgbouncer/warn/clients_ratio
+
+- pgbouncer のクライアント数（`clients_used / clients_max`）がこの割合以上になると、`/mulukhiya/api/health` の `postgres` を `WARN` にする（5.42.0〜）。デフォルトは `0.8`。
+- 0 より大きく 1 以下の数値。⚠ `1` にすると、上限に達するまで `WARN` にならない（近づいたことは見えなくなる）。
+- `WARN` は HTTP 200 のまま。お知らせボットを設定していれば、`WARN` になったときと戻ったときに、管理者へ「ヘルスステータス変更」が届く。⚠ 割合の境目を行き来している間は 5 分ごとに届くので、平常時のクライアント数が割合に近いサーバーは値を上げる。
+- ⚠ 数値として読めない値（文字列など）を書くと、`WARN`（`reason: pgbouncer_warn_config`）になる。
+
 ### /postgres/pool/size
 
 - Sequel コネクションプールの最大接続数（`max_connections`）。デフォルトは `10`（5.18.0 で 4 → 10 に変更）。範囲は 1〜64。
@@ -55,7 +64,7 @@ postgres:
 | `WARN` | 警告 | `Sequel::PoolTimeout`（プール枯渇）— 接続自体は維持されている想定 |
 | `NG` | 異常 | その他の例外（`PG::ConnectionBad` 等） |
 
-- 管理者への状態変化通知 (`StartupNotificationWorker`) にはヒステリシスを設けており、`NG` が **2 回連続**で観測されたときのみ通知する。`WARN` はカウント対象外（プール一時枯渇による単発誤報を抑制するため）。
+- 管理者への状態変化通知 (`StartupNotificationWorker`) にはヒステリシスを設けており、`NG` は **2 回連続**で観測されたときのみ通知する。`WARN` は 1 回の観測で通知する（5.42.0〜 理由を `postgres: OK → WARN (pool_exhausted)` のように添える）。
 - `/postgres/pool/size` を増やすと `WARN` の頻度を減らせる。
 
 ### pgbouncer の待ち行列（5.36.0〜）
@@ -80,7 +89,11 @@ postgres:
 - **`cl_waiting`** = サーバー接続を待ってブロックしているクライアント数。0 を超えていればプールが要求に足りていない。
 - **`clients_used` / `clients_max`** = 箱全体のクライアント数と上限（`max_client_conn`）。⚠ 過去の障害はプールごとの待ちではなく**こちらの枯渇**だった。
 - ⚠⚠ **`cl_waiting` と `maxwait` は「いまキューに居る人」の値**で、キューが捌けば 0 に戻る。**スクレイプの合間に起きて終わった詰まりは `total_wait_time_us`（起動からの累計・マイクロ秒）にしか残らない。**差分を取って使う。⚠ pgbouncer を再起動すると 0 に戻るので、負の差分は「再起動した」と読む。
-- ⚠ **`pgbouncer` は `status` を持たず、`/health` の OK / WARN / NG 判定には影響しない。**閾値による自動判定はまだ無いので、人が見る前提の指標。
+- **クライアント数が上限に近づくと、`postgres` が `WARN` になる**（5.42.0〜）。`reason` は次の 3 つ。HTTP ステータスは 200 のまま。
+  - `pgbouncer_clients_high`: `clients_used / clients_max` が [[/postgres/pgbouncer/warn/clients_ratio|PostgreSQLの設定項目#postgrespgbouncerwarnclients_ratio]]（既定 0.8）以上
+  - `pgbouncer_clients_exhausted`: 上限に達していて、観測の接続自体が `no more connections allowed` で断られた
+  - `pgbouncer_warn_config`: 割合の設定が数値として読めない
+- ⚠ それ以外の観測の失敗（pgbouncer の停止など）は、`pgbouncer` が `{"error": "..."}` になるだけで `status` は動かない。
 - 該当プールがまだ作られていない（誰も繋いでいない）ときは、値の代わりに `"absent": true` が入る。**0 と「不明」は違う。**
 
 ### /postgres/query_log
