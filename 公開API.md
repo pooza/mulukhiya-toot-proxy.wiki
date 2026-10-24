@@ -15,6 +15,8 @@
 
 ## 認証必要（ユーザー）
 
+⚠ **5.43.0〜 書き込みの要求（GET / HEAD / OPTIONS 以外）では、`write` か `write:*` のスコープを 1 つも持たないトークンは 403 になる**（#4845）。読み取りの意味しかない `POST /account/is_cat`・`POST /nowplaying/resolve`・`POST /nowplaying/resolve-url` は対象外。Misskey の本人のトークン（ログインで得たもの）は通る。読み取り専用のトークンで `GET /config` を読んでも、保存済みのトークン（Webhook などが使うもの）は置き換わらない。
+
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
 | GET | `/emoji/palettes` | 絵文字パレットを返す（Misskeyのみ、5.14.0〜）。⚠ **認証必須**（アカウントが引けないと 401） |
