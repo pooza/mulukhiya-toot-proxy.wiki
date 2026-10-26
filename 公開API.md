@@ -62,8 +62,8 @@
 | ---- | ---- | ---- |
 | GET | `/program` | 現在の番組表データを返す |
 | POST | `/program/update` | 番組表を更新する |
-| GET | `/program/works` | Annictの作品を検索する |
-| GET | `/program/works/:id/episodes` | 指定作品のエピソード一覧を返す |
+| GET | `/program/works` | Annictの作品を検索する。5.44.0〜 **SNS のトークンが必要**（無ければ 403） |
+| GET | `/program/works/:id/episodes` | 指定作品のエピソード一覧を返す。5.44.0〜 **SNS のトークンが必要**（無ければ 403） |
 
 > **5.33.0〜** 番組表エディタの書き込みルート（`/admin/program/entry` 系）は、編集の重なりを防ぐためサーバー側で直列化されている。競合すると **409 Conflict** が返るので、クライアントは再試行できるようにしておくこと。詳細と、再試行しても通らない側の 409 との見分け方は [[番組表#書き込みの排他制御-5330]] と下の「競合 (409) の `code`」を参照（5.38.0 から `code` で区別できる）。
 
@@ -83,7 +83,7 @@
 | POST | `/media/metadata/clear` | メディアメタデータのキャッシュをクリア |
 | POST | `/announcement/update` | [[お知らせ]]を更新する |
 | POST | `/tagging/dic/update` | [[ハッシュタグ辞書]]を更新する |
-| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す。5.40.0〜 直近の成功結果を返し、Annict が失敗していても 200 になる（[[Annictの設定項目]]の `dictionary/cache`）。⚠ **管理者チェックは無い**（お知らせボットの Annict 連携が有効かどうかだけを見る） |
+| GET | `/tagging/dic/annict/episodes` | Annict辞書のエピソードデータを返す。5.40.0〜 直近の成功結果を返し、Annict が失敗していても 200 になる（[[Annictの設定項目]]の `dictionary/cache`）。⚠ **5.44.0〜 `?key=` が必要**（[[Annictの設定項目]]の `dictionary/keys`。無い・違う鍵は 403）。管理者チェックは無い |
 | POST | `/tagging/usertag/clear` | 全ユーザーの固定タグを初期化する |
 | POST | `/feed/update` | [[タグフィード]]を更新する |
 | GET | `/admin/handler/list` | ハンドラの一覧と有効/無効状態を返す（5.13.0〜 label/description メタデータを含む） |
