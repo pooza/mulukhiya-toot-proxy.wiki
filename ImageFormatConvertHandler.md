@@ -28,7 +28,8 @@
 {"error":"HEIF 形式（.heic / .heif）の画像は、セキュリティ上の理由で現在受け付けていません。JPEG・PNG・WebP のいずれかで保存し直してからお試しください。"}
 ```
 
-- 判定の結果は、起動時に 1 回だけログへ出ます（例: `{"libheif":{"version":"1.23.6","loader":true,"enabled":false}}`）。`enabled` が false なら HEIF は閉じています。
+- 判定の結果は、起動時に 1 回だけログへ出ます（例: `{"libheif":{"version":"1.23.6","loader":true,"safe_version":"1.23.7","enabled":false}}`）。`enabled` が false なら HEIF は閉じています。`safe_version` はそのとき使った基準の版です（5.48.0 から）。
+- 5.48.0 からは、新しい勧告が出たときにリリースを待たずに、設定 `/media/heif/safe_version` で基準の版を上げられます（例: `media: {heif: {safe_version: 1.23.8}}`）。**コードの基準（1.23.7）より下げることはできません。**下げる値を書いても、コードの基準が使われます。
 - 開くには、libheif 1.23.7 以上を入れてモロヘイヤを再起動してください。設定の変更は要りません。⚠ 2026-11-18 時点では、FreeBSD の quarterly の pkg は 1.23.6、Ubuntu 26.04 LTS は 1.21.2 です（LTS は修正を版の番号を変えずに取り込むので、版の判定では開きません）。
 - ⚠ 判定は**マジックバイト**で行っています（拡張子や `Content-Type` ではありません）。
 
