@@ -6,7 +6,7 @@
 
 | メソッド | パス | 説明 |
 | ---- | ---- | ---- |
-| GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at`、5.35.0〜 `config.features.media_update` を含む） |
+| GET | `/about` | サーバー情報を返す（5.14.0〜 `/status_url`、5.28.0〜 設立日 `founded_at` / プレ公開日 `preopened_at`、5.35.0〜 `config.features.media_update`、5.49.0〜 利用者向けのハンドラの切り替え（`/handler/list`・`/handler/config`）が使えるかの `config.features.user_handler_config` を含む） |
 | GET | `/health` | ヘルスチェック。ステータスコードで正常/異常を返す（5.30.0〜 Ruby と YJIT の状態、5.34.0〜 `postgres.pool`、5.36.0〜 pgbouncer 越しなら `postgres.pgbouncer` を含む。5.42.0〜 pgbouncer のクライアント数が上限に近いと `postgres` が WARN。`status` は OK / WARN / NG） |
 | GET | `/feed/list` | タグフィードの一覧を返す（認証時はユーザーのタグも含む） |
 | GET | `/annict/oauth_uri` | Annict OAuth認可URIを返す（5.6.0〜） |
@@ -39,7 +39,7 @@
 | POST | `/sw/register` | Web Push 登録プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/sw/unregister` | Web Push 購読解除プロキシ（Misskeyのみ、`write:account` 要、5.19.0〜） |
 | POST | `/annict/record` | Annict 視聴記録（感想付き）を投稿する（5.22.0〜、要再認可: scope `[read, write]`） |
-| POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜）。5.39.0 からジャケット画像の URL（`artwork_url`）も返す（キーは常にあり、取れなければ `null`） |
+| POST | `/nowplaying/resolve` | NowPlayingメタデータ（曲名・アーティスト・アルバム）からSpotify/iTunesの共有可能URLを解決する（5.26.0〜）。5.39.0 からジャケット画像の URL（`artwork_url`）も返す（キーは常にあり、取れなければ `null`）。5.49.0 から、検索の先頭の曲の曲名が `title` と合わなければヒットなしとして扱う（無関係な曲の URL を返さないため。表記ゆれは落として比べるが、ローマ字とカナのように別の文字で書かれた曲名は返らない） |
 | POST | `/nowplaying/resolve-url` | 共有URL（Spotify/Apple Music）からメタデータ・正規化URLを解決する（`/nowplaying/resolve` の逆方向、5.27.0〜） |
 | GET | `/spotify/currently_playing` | 現在再生中トラックの共有URLを返す（`spotify_enabled` 有効時、5.27.0〜） |
 | GET | `/spotify/oauth_uri` | Spotify OAuth認可URIを返す（`spotify_enabled` 有効時、5.27.0〜）。⚠ **5.37.0〜 認証必須**（無いと 403）。URI に載る `state` を保持し、`POST /spotify/auth` へ戻すこと |
