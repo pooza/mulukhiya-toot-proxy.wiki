@@ -23,7 +23,7 @@
 | GET | `/config` | 現在のユーザー設定を返す |
 | POST | `/config/update` | [[ユーザー設定]]を更新する |
 | GET | `/handler/list` | 利用者が切り替えられるハンドラの一覧と、自分の設定での有効/無効を返す（5.47.0〜）。サーバー全体で無効なもの・このサーバーでは動かないもの・通知（alert）のハンドラは含めない。自分で止めたものは含める |
-| POST | `/handler/config` | ハンドラを 1 つ切り替える（5.47.0〜・本文は `{"handler": "<名前>", "disable": true}`）。`toggleable: false` のものは 422 |
+| POST | `/handler/config` | ハンドラを 1 つ切り替える（5.47.0〜・本文は `{"handler": "<名前>", "disable": true}`）。`toggleable: false` のものは 422（5.50.0〜 仕組みの前提になっているハンドラは止められない。[[基本的な設定項目#handlertoggleable]]） |
 | GET | `/compose/templates` | 投稿テンプレート（定形投稿）の一覧を返す（端末をまたいで共有、5.29.0〜） |
 | POST | `/compose/templates` | 投稿テンプレートを作成する（`name` 必須・`body`・`cw`、上限50件、5.29.0〜） |
 | PUT | `/compose/templates/:id` | 投稿テンプレートを更新する（5.29.0〜） |
@@ -31,8 +31,8 @@
 | GET | `/piefed/communities` | PieFedのコミュニティ一覧を返す |
 | GET | `/status/list` | アカウントのタイムラインを返す |
 | GET | `/status/:id` | 指定した投稿の詳細を返す |
-| POST | `/status/tags` | 投稿のタグを編集して再投稿する |
-| DELETE | `/status/nowplaying` | 投稿からNowPlaying情報を除去して再投稿する |
+| POST | `/status/tags` | 投稿のタグを編集して再投稿する（5.50.0〜 Pleroma 系にも対応。アンケート付きの投稿は 422、Pleroma 系で投稿のもとの本文が読めないときは 502） |
+| DELETE | `/status/nowplaying` | 投稿からNowPlaying情報を除去して再投稿する（5.50.0〜 末尾のタグを残す・Pleroma 系にも対応。アンケート付きの投稿は 422） |
 | PUT | `/scheduled_status/:id/tags` | 予約投稿のタグを編集する（Mastodonのみ、5.12.0〜） |
 | POST | `/decoration/restore` | デコレーションを保存された状態に復元する（Misskeyのみ、5.12.0〜） |
 | POST | `/account/is_cat` | リモートアカウントのisCat判定を返す（5.15.0〜） |
@@ -183,6 +183,10 @@ mastodon:
 
 ⚠ **既定は `false`** です（分からないときは通らない側へ倒します）。
 ⚠ **Misskey では常に `false`** です（ALT 編集の経路が Mastodon 側にしかないため）。
+
+**5.50.0〜 Pleroma 系（Akkoma）も同じ opt-in** で使えます（`pleroma:` の下に `capabilities: media_update: true`）。
+Akkoma は投稿の編集で添付の説明を読まないので、モロヘイヤが先に添付の説明を書き換えてから投稿を編集します。
+nginx が `X-Mulukhiya-Purpose` 付きの `PUT /api/vN/statuses/:id` をモロヘイヤへ回していることが前提です（Mastodon と同じ）。
 
 ⚠ **`config.capabilities.media_update` は opt-in の生値**で gem の版を見ていません。
 クライアントは必ず `config.features.media_update` を見てください。
