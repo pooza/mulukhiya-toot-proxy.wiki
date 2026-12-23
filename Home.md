@@ -1,12 +1,13 @@
 ## mulukhiya-toot-proxyとは？
 
 [Mastodon](https://github.com/mastodon/mastodon) /
-[Misskey](https://github.com/misskey-dev/misskey)の投稿に対して、内容の更新等を行うプロキシ。
+[Misskey](https://github.com/misskey-dev/misskey) /
+[Akkoma](https://akkoma.dev/AkkomaGang/akkoma)の投稿に対して、内容の更新等を行うプロキシ。
 通称「モロヘイヤ」。
 
 投稿送信等のAPIの実行をトリガーとして、順次[[ハンドラ]]群を実行する。
 
-> **Note:** Pleroma / めいすきーは5.0で未対応となりました。v4ブランチでは引き続き利用できます。
+> **Note:** めいすきーは5.0で未対応となりました。v4ブランチでは引き続き利用できます。Pleroma系は、5.43.0からAkkomaを対象に対応を再開しています（[[PleromaController]]）。
 
 ## 利用者向け
 
@@ -34,6 +35,7 @@
 
 - [[Mastodonの設定項目]]
 - [[Misskeyの設定項目]]
+- [[Pleromaの設定項目]]
 
 ### 外部サービス設定
 
@@ -81,6 +83,7 @@
 - [[コントローラー]]
   - [[MastodonController]]
   - [[MisskeyController]]
+  - [[PleromaController]]
 - [[ハンドラ]]（全ハンドラの一覧と詳細へのリンク）
 
 ## 運用
@@ -110,4 +113,4 @@
 
 ---
 
-> 5.0未対応: [[Pleromaの設定項目]] / [[めいすきーの設定項目]] / [[PleromaController]] / [[MeisskeyController]] / [[MongoDBの設定項目]]
+> 5.0未対応: [[めいすきーの設定項目]] / [[MeisskeyController]] / [[MongoDBの設定項目]]

@@ -1,16 +1,18 @@
-> **Note:** Pleroma対応は5.0で未対応となりました。v4ブランチでは引き続き利用できます。
+> **Note:** 5.0で未対応としましたが、5.43.0からAkkomaを対象に対応を再開しています。5.0.0〜5.42.xでは利用できません。対応している機能は[[PleromaController]]を参照。
 
 ## 設定例
 
 ```yaml
 pleroma:
-  url: https://pleroma.example.com/
+  url: https://akkoma.example.com/
   status:
     label: キュア！
   streaming:
     root_cert_file: /etc/ssl/cert.pem
     verify_peer: true
 ```
+
+[設定ファイルのサンプル](https://github.com/pooza/mulukhiya-toot-proxy/blob/main/config/sample/pleroma/local.yaml)
 
 ## 詳細
 
